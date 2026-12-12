@@ -111,7 +111,7 @@
     var rows = s.standings.map(function (st) {
       var p = playersById[st.player_id] || { name: st.player_id, aliases: [] };
       var search = [p.name].concat(p.aliases || []).join(" ").toLowerCase();
-      return '<tr data-search="' + esc(search) + '">' +
+      return '<tr class="clickable" data-href="' + href("player/" + encodeURIComponent(st.player_id)) + '" data-search="' + esc(search) + '">' +
         '<td class="rank">' + esc(st.rank) + "</td>" +
         '<td class="player">' + plink(st.player_id) + "</td>" +
         '<td class="num">' + fmt(st.points, 1) + "</td>" +
@@ -120,8 +120,8 @@
     app.innerHTML = sampleBanner() +
       '<div class="page-head"><div><h1>Rankings</h1><div class="muted">' + esc(s.name) +
       " &middot; " + fmtDate(s.start_date) + " to " + fmtDate(s.end_date) + "</div></div>" + seasonPicker() + "</div>" +
-      '<p><input type="search" id="q" placeholder="Find a player" aria-label="Find a player"></p>' +
-      '<div class="card table-wrap"><table><thead><tr>' +
+      '<p><input type="search" id="q" placeholder="Find a player" aria-label="Find a player"> <span class="muted small hint">Tap a player for their record, head-to-head and tournaments.</span></p>' +
+      '<div class="card table-wrap"><table id="ranktable"><thead><tr>' +
       '<th>Rank</th><th>Player</th><th class="num">Placement points</th><th class="num">Events</th>' +
       "</tr></thead><tbody>" + (rows || '<tr><td colspan="4" class="muted">No results yet this season.</td></tr>') +
       "</tbody></table></div>" +
@@ -129,11 +129,12 @@
       ". Ties are broken by Swiss wins, then head-to-head, then Elo. Click a player for full stats. " +
       '<a href="' + href("about") + '">How the rankings work</a></p>';
     wireSeasonPicker();
-    var q = document.getElementById("q");
-    q.addEventListener("input", function () {
-      var v = q.value.trim().toLowerCase();
-      app.querySelectorAll("tbody tr[data-search]").forEach(function (tr) {
-        tr.style.display = !v || tr.getAttribute("data-search").indexOf(v) !== -1 ? "" : "none";
+    wireFilter("q", "#ranktable");
+    // the whole row opens the player's page
+    app.querySelectorAll("#ranktable tbody tr[data-href]").forEach(function (tr) {
+      tr.addEventListener("click", function (e) {
+        if (e.target.closest("a")) return;
+        location.hash = tr.getAttribute("data-href").slice(1);
       });
     });
   }
@@ -204,6 +205,34 @@
         '<td class="num">' + signed(h.rating_after - h.rating_before, 1) + "</td></tr>";
     }).join("");
 
+    // head-to-head against each opponent (matches that counted; forfeits excluded)
+    var h2h = {};
+    s.events.forEach(function (ev) {
+      (ev.matches || []).forEach(function (m) {
+        if (!m.counted || !m.winner_id) return;
+        var me1 = m.player1_id === id, me2 = m.player2_id === id;
+        if (!me1 && !me2) return;
+        var opp = me1 ? m.player2_id : m.player1_id;
+        var r = h2h[opp] || (h2h[opp] = { w: 0, l: 0, gw: 0, gl: 0, last: "" });
+        if (m.winner_id === id) r.w++; else r.l++;
+        var mine = me1 ? m.player1_games : m.player2_games;
+        var theirs = me1 ? m.player2_games : m.player1_games;
+        if (mine != null && theirs != null) { r.gw += mine; r.gl += theirs; }
+        if (ev.date > r.last) r.last = ev.date;
+      });
+    });
+    var hRows = Object.keys(h2h).map(function (k) { return [k, h2h[k]]; }).sort(function (a, b) {
+      return (b[1].w + b[1].l) - (a[1].w + a[1].l) || (b[1].w - a[1].w) || pname(a[0]).localeCompare(pname(b[0]));
+    }).map(function (e) {
+      var r = e[1], n = r.w + r.l;
+      var cls = r.w > r.l ? "up" : r.w < r.l ? "down" : "";
+      return '<tr data-search="' + esc(pname(e[0]).toLowerCase()) + '"><td class="player">' + plink(e[0]) + "</td>" +
+        '<td class="num"><span class="' + cls + '">' + r.w + "-" + r.l + "</span></td>" +
+        '<td class="num">' + pct(r.w, n) + "</td>" +
+        '<td class="num">' + r.gw + "-" + r.gl + "</td>" +
+        "<td>" + fmtDate(r.last) + "</td></tr>";
+    }).join("");
+
     // match history for this player in this season
     var mRows = [];
     s.events.slice().reverse().forEach(function (ev) {
@@ -230,11 +259,28 @@
       '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th class="num">Players</th><th>Place</th>' +
       '<th class="num">Points</th><th>Best ' + esc(D.elo_config.points_best_n || "") + '</th><th class="num">Swiss wins</th><th class="num">Elo change</th></tr></thead><tbody>' +
       tRows + "</tbody></table></div>" +
+      (hRows ? "<h2>Head-to-head</h2>" +
+        '<p class="muted small">Record against each opponent this season. Forfeits are not included.</p>' +
+        '<p><input type="search" id="hq" placeholder="Find an opponent" aria-label="Find an opponent"></p>' +
+        '<div class="card table-wrap"><table id="h2h"><thead><tr><th>Opponent</th><th class="num">Record</th><th class="num">Win %</th><th class="num">Games</th><th>Last played</th></tr></thead><tbody>' +
+        hRows + "</tbody></table></div>" : "") +
       "<h2>Elo over the season</h2>" + eloChart(st) +
       (mRows.length ? "<h2>Matches</h2>" +
         '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th>Round</th><th>Opponent</th><th>Result</th><th class="num">Elo</th></tr></thead><tbody>' +
         mRows.join("") + "</tbody></table></div>" : "");
     wireSeasonPicker();
+    wireFilter("hq", "#h2h");
+  }
+
+  function wireFilter(inputId, scope) {
+    var q = document.getElementById(inputId);
+    if (!q) return;
+    q.addEventListener("input", function () {
+      var v = q.value.trim().toLowerCase();
+      app.querySelectorAll(scope + " tbody tr[data-search]").forEach(function (tr) {
+        tr.style.display = !v || tr.getAttribute("data-search").indexOf(v) !== -1 ? "" : "none";
+      });
+    });
   }
 
   function roundLabel(r) {

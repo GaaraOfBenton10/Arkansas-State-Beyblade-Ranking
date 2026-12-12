@@ -106,3 +106,5 @@ tr.not-counted td a { color: var(--muted); }
   th, td { padding: 8px 10px; }
   h1 { font-size: 1.35rem; }
 }
+tr.clickable { cursor: pointer; }
+.hint { display: inline-block; margin-left: 8px; }
