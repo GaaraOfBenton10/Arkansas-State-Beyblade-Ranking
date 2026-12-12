@@ -136,7 +136,7 @@ Matches are listed in the order they were processed for Elo.
   "multiplier_cap": 2.0,
   "unscored_match_policy": "2-0",
   "points_tiers": [["Minimum", 3], ["Small", 8], ["Average", 17], ["Above Average", 25], ["Large", 33],
-                   ["X Large", 41], ["XXL", 71], ["Holy Moly", 101], ["Holy Shit", 151]],
+                   ["X Large", 41], ["XXL", 71], ["Holy Moly", 101], ["Too Many", 151]],
   "points_min_tier_first": 100, "points_tier_ratio": 1.25,
   "points_curve": [[1, 1.0], [2, 0.9], [4, 0.7], [8, 0.55], [16, 0.4], [32, 0.28], [64, 0.18], [100000, 0.1]],
   "points_elo_top_n": 8, "points_elo_divisor": 500, "points_elo_min": 0.8, "points_elo_max": 1.5,
@@ -162,7 +162,7 @@ The Rankings order is by **season placement points**. For each event:
    | X Large | 41-70 | 305.2 |
    | XXL | 71-100 | 381.5 |
    | Holy Moly | 101-150 | 476.8 |
-   | Holy Shit | 151+ | 596.0 |
+   | Too Many | 151+ | 596.0 |
 
 2. **Placement share** of that base: 1st 100%, 2nd 90%, 3rd 80% (= 1/1.25, so winning a tier equals
    3rd place one tier up), 4th 70%, 5th-8th 55%, 9th-16th 40%, 17th-32nd 28%, 33rd-64th 18%, lower 10%.

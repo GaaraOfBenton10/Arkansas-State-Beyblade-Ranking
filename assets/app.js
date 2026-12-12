@@ -484,7 +484,15 @@
     return s ? s.id : null;
   }
 
+  // Old tier names from earlier app versions -> current display names.
+  var TIER_RENAMES = { "Holy Shit": "Too Many" };
+  function tierName(n) { return TIER_RENAMES[n] || n; }
+
   function index() {
+    (D.elo_config.points_tiers || []).forEach(function (t) { t[0] = tierName(t[0]); });
+    (D.seasons || []).forEach(function (s) {
+      (s.events || []).forEach(function (e) { if (e.points_tier) e.points_tier = tierName(e.points_tier); });
+    });
     playersById = {};
     (D.players || []).forEach(function (p) { playersById[p.id] = p; });
     eventsById = {};
