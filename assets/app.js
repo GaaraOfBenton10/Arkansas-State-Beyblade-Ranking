@@ -432,8 +432,20 @@
       "<h2>3. Field strength</h2><p>Points are multiplied by <code>1 + (average Elo of the " + esc(c.points_elo_top_n || 8) +
       " highest-rated players there - " + start + ") / " + fmt(c.points_elo_divisor || 500) + "</code>, kept between " +
       fmt(c.points_elo_min, 1) + "x and " + fmt(c.points_elo_max, 1) + "x. The smallest tier (" + esc(tiers[0] ? tiers[0][0] : "Minimum") + ") always uses 1.0x.</p>" +
-      "<h2>Ties</h2><ol><li><strong>Swiss wins</strong> in the same best " + esc(c.points_best_n || "") + " events (all wins in a Swiss event, or group-stage wins in a two-stage event).</li>" +
-      "<li><strong>Head-to-head</strong> record among the tied players.</li><li><strong>Elo</strong> rating.</li></ol>" +
+      "<h2>Tiebreakers</h2>" +
+      "<p>When two or more players have exactly the same placement points, they are ordered by these rules, one at a time. " +
+      "A rule only matters if the players are still tied after the rule before it.</p>" +
+      "<ol>" +
+      "<li><strong>Swiss wins.</strong> The player with more Swiss-round wins goes higher. Only the same best " + esc(c.points_best_n || "") +
+      " events that count for points are used. In a Swiss tournament every win counts; in a two-stage tournament only group-stage wins count; " +
+      "elimination-only events (single or double elimination) add no Swiss wins.</li>" +
+      "<li><strong>Head-to-head.</strong> If they are still tied, the player with the better win % in matches against the other tied players this season goes higher. " +
+      "With three or more players tied, each player's wins and losses against <em>all</em> of the other tied players are added together, " +
+      "so a circle like A beat B, B beat C, C beat A can't go round forever. Players who never played each other count as 50%. Forfeits don't count.</li>" +
+      "<li><strong>Elo.</strong> If head-to-head is even, or they never played each other, the player with the higher Elo rating goes higher.</li>" +
+      "</ol>" +
+      "<p>On a player's page, the Swiss wins box shows which tiebreaker decided their spot when it was needed " +
+      "(for example \"H2H 2-1\" means they went 2-1 against the players they were tied with).</p>" +
       "<h2>Elo rating</h2><p>Every player also has an Elo skill rating, shown on their page. Everyone starts each season at " + start +
       ". A 2-0 win is worth more than a 2-1 win, bigger and stronger events move ratings more, and new players' ratings move faster for their first " +
       esc(c.provisional_matches || 10) + " matches. Elo does not decide the ranking order except as the last tiebreaker.</p></div>";
