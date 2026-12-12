@@ -108,3 +108,5 @@ tr.not-counted td a { color: var(--muted); }
 }
 tr.clickable { cursor: pointer; }
 .hint { display: inline-block; margin-left: 8px; }
+details.matches { margin-top: 28px; }
+details.matches summary { cursor: pointer; font-weight: 600; color: var(--accent); margin-bottom: 10px; }

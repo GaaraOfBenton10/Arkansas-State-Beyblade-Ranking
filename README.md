@@ -44,8 +44,8 @@ After that, every update is:
 ## Pages on the site
 
 - **Rankings**: rank, player, placement points, events played. Search by name or alias.
-- **Player page**: rank, placement points, Swiss wins, tiebreak, Elo, peak Elo, match and game record, head-to-head record against each opponent,
-  sweeps, every tournament (marking which of the best 12 count), Elo chart and match list.
+- **Player page**: rank, placement points, Swiss wins, tiebreak, Elo, peak Elo, match and game record, all-time wins, losses and win % against every opponent,
+  sweeps, every tournament (marking which of the best 12 count), Elo chart, and every match (collapsed).
 - **Events**: every tournament in the season, with placements, points and matches.
 - **How it works**: the points and tiebreak rules, built from the settings in the data file.
 

@@ -166,8 +166,9 @@
       app.innerHTML = head + '<div class="notice">' + esc(p.name) + " has no results in " + esc(s ? s.name : "this season") + "." +
         (other.length ? " Seasons played: " + other.map(function (x) {
           return '<a href="#/player/' + encodeURIComponent(id) + "?season=" + encodeURIComponent(x.id) + '">' + esc(x.name) + "</a>";
-        }).join(", ") + "." : "") + "</div>";
+        }).join(", ") + "." : "") + "</div>" + h2hSection(id);
       wireSeasonPicker();
+      wireFilter("hq", "#h2h");
       return;
     }
 
@@ -205,33 +206,6 @@
         '<td class="num">' + signed(h.rating_after - h.rating_before, 1) + "</td></tr>";
     }).join("");
 
-    // head-to-head against each opponent (matches that counted; forfeits excluded)
-    var h2h = {};
-    s.events.forEach(function (ev) {
-      (ev.matches || []).forEach(function (m) {
-        if (!m.counted || !m.winner_id) return;
-        var me1 = m.player1_id === id, me2 = m.player2_id === id;
-        if (!me1 && !me2) return;
-        var opp = me1 ? m.player2_id : m.player1_id;
-        var r = h2h[opp] || (h2h[opp] = { w: 0, l: 0, gw: 0, gl: 0, last: "" });
-        if (m.winner_id === id) r.w++; else r.l++;
-        var mine = me1 ? m.player1_games : m.player2_games;
-        var theirs = me1 ? m.player2_games : m.player1_games;
-        if (mine != null && theirs != null) { r.gw += mine; r.gl += theirs; }
-        if (ev.date > r.last) r.last = ev.date;
-      });
-    });
-    var hRows = Object.keys(h2h).map(function (k) { return [k, h2h[k]]; }).sort(function (a, b) {
-      return (b[1].w + b[1].l) - (a[1].w + a[1].l) || (b[1].w - a[1].w) || pname(a[0]).localeCompare(pname(b[0]));
-    }).map(function (e) {
-      var r = e[1], n = r.w + r.l;
-      var cls = r.w > r.l ? "up" : r.w < r.l ? "down" : "";
-      return '<tr data-search="' + esc(pname(e[0]).toLowerCase()) + '"><td class="player">' + plink(e[0]) + "</td>" +
-        '<td class="num"><span class="' + cls + '">' + r.w + "-" + r.l + "</span></td>" +
-        '<td class="num">' + pct(r.w, n) + "</td>" +
-        '<td class="num">' + r.gw + "-" + r.gl + "</td>" +
-        "<td>" + fmtDate(r.last) + "</td></tr>";
-    }).join("");
 
     // match history for this player in this season
     var mRows = [];
@@ -254,22 +228,60 @@
 
     app.innerHTML = head +
       '<div class="stats">' + stats + "</div>" +
+      h2hSection(id) +
       "<h2>Tournaments</h2>" +
       '<p class="muted small">' + counted + " of " + st.history.length + " events count toward placement points (best " + bestN() + "). Greyed rows do not count.</p>" +
       '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th class="num">Players</th><th>Place</th>' +
       '<th class="num">Points</th><th>Best ' + esc(D.elo_config.points_best_n || "") + '</th><th class="num">Swiss wins</th><th class="num">Elo change</th></tr></thead><tbody>' +
       tRows + "</tbody></table></div>" +
-      (hRows ? "<h2>Head-to-head</h2>" +
-        '<p class="muted small">Record against each opponent this season. Forfeits are not included.</p>' +
-        '<p><input type="search" id="hq" placeholder="Find an opponent" aria-label="Find an opponent"></p>' +
-        '<div class="card table-wrap"><table id="h2h"><thead><tr><th>Opponent</th><th class="num">Record</th><th class="num">Win %</th><th class="num">Games</th><th>Last played</th></tr></thead><tbody>' +
-        hRows + "</tbody></table></div>" : "") +
       "<h2>Elo over the season</h2>" + eloChart(st) +
-      (mRows.length ? "<h2>Matches</h2>" +
+      (mRows.length ? '<details class="matches"><summary>Show every match this season (' + mRows.length + ")</summary>" +
         '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th>Round</th><th>Opponent</th><th>Result</th><th class="num">Elo</th></tr></thead><tbody>' +
-        mRows.join("") + "</tbody></table></div>" : "");
+        mRows.join("") + "</tbody></table></div></details>" : "");
     wireSeasonPicker();
     wireFilter("hq", "#h2h");
+  }
+
+  // All-time head-to-head: every opponent this player has ever played, across all seasons.
+  // Uses matches that counted (forfeits excluded).
+  function h2hSection(id) {
+    var h2h = {};
+    D.seasons.forEach(function (s) {
+      s.events.forEach(function (ev) {
+        (ev.matches || []).forEach(function (m) {
+          if (!m.counted || !m.winner_id) return;
+          var me1 = m.player1_id === id, me2 = m.player2_id === id;
+          if (!me1 && !me2) return;
+          var opp = me1 ? m.player2_id : m.player1_id;
+          var r = h2h[opp] || (h2h[opp] = { w: 0, l: 0, gw: 0, gl: 0 });
+          if (m.winner_id === id) r.w++; else r.l++;
+          var mine = me1 ? m.player1_games : m.player2_games;
+          var theirs = me1 ? m.player2_games : m.player1_games;
+          if (mine != null && theirs != null) { r.gw += mine; r.gl += theirs; }
+        });
+      });
+    });
+    var keys = Object.keys(h2h);
+    if (!keys.length) return "";
+    var tw = 0, tl = 0;
+    var rows = keys.map(function (k) { return [k, h2h[k]]; }).sort(function (a, b) {
+      return (b[1].w + b[1].l) - (a[1].w + a[1].l) || (b[1].w - a[1].w) || pname(a[0]).localeCompare(pname(b[0]));
+    }).map(function (e) {
+      var r = e[1], n = r.w + r.l;
+      tw += r.w; tl += r.l;
+      var cls = r.w > r.l ? "up" : r.w < r.l ? "down" : "";
+      return '<tr data-search="' + esc(pname(e[0]).toLowerCase()) + '"><td class="player">' + plink(e[0]) + "</td>" +
+        '<td class="num">' + r.w + "</td>" +
+        '<td class="num">' + r.l + "</td>" +
+        '<td class="num"><span class="' + cls + '">' + pct(r.w, n) + "</span></td>" +
+        '<td class="num muted">' + r.gw + "-" + r.gl + "</td></tr>";
+    }).join("");
+    return "<h2>Record vs. every opponent</h2>" +
+      '<p class="muted small">All-time: ' + keys.length + " opponents, " + tw + " wins, " + tl + " losses (" + pct(tw, tw + tl) +
+      "). Forfeits are not included.</p>" +
+      '<p><input type="search" id="hq" placeholder="Find an opponent" aria-label="Find an opponent"></p>' +
+      '<div class="card table-wrap"><table id="h2h"><thead><tr><th>Opponent</th><th class="num">Wins</th><th class="num">Losses</th>' +
+      '<th class="num">Win %</th><th class="num">Games</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
   }
 
   function wireFilter(inputId, scope) {
