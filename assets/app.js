@@ -541,7 +541,7 @@
       '<th class="num">Points</th><th class="num">Members</th></tr></thead><tbody>' +
       (rows || '<tr><td colspan="5" class="muted">No clubs yet.</td></tr>') + "</tbody></table></div>" +
       (fa ? "<h2>Free agents</h2>" +
-        '<p class="muted small">Players with RVBA points who are not on a club. Their points count for a club if they join one.</p>' +
+        '<p class="muted small">Players with RVBA points who are not in a club. Their points count for a club if they join one.</p>' +
         '<div class="card table-wrap"><table><thead><tr><th>Player</th><th class="num">Points</th></tr></thead><tbody>' + fa + "</tbody></table></div>" : "") +
       '<p class="muted small">Ties on points are broken by 1st place finishes, then 2nd, 3rd, 4th, 5th, then top 8 finishes. ' +
       '<a href="' + href("clubs/about") + '">How club points work</a></p>';
