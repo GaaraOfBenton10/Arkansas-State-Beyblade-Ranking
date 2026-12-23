@@ -749,6 +749,9 @@
     if (wanted && D.seasons.some(function (s) { return s.id === wanted; })) seasonId = wanted;
     else seasonId = defaultSeason();
     var p = r.path;
+    // older links used "teams"/"team"
+    if (p[0] === "teams") p[0] = "clubs";
+    if (p[0] === "team") p[0] = "club";
     if (p[0] === "player" && p[1]) renderPlayer(p[1]);
     else if (p[0] === "events") renderEvents();
     else if (p[0] === "event" && p[1]) renderEvent(p[1]);

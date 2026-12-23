@@ -63,3 +63,8 @@ Add `?sample` to the address to preview it with made-up players (`data/sample.js
 - `data/rankings.json`: the published rankings (written by the app)
 - `data/sample.json`: made-up example data for previews
 - `DATA_FORMAT.md`: the JSON format the app publishes
+
+## Editing the site files
+
+Browsers keep `assets/app.js` and `assets/style.css` for a few minutes. When you change either one,
+bump the `?v=...` number after them in `index.html` so visitors get the new version right away.
