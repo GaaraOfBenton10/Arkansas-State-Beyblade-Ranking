@@ -391,7 +391,7 @@
     app.innerHTML = sampleBanner() + '<a class="back" href="' + href("events") + '">&larr; Events</a>' +
       '<div class="page-head"><div><h1>' + esc(ev.name) + "</h1>" +
       '<div class="muted small">' + esc(s.name) + (ev.region ? " &middot; " + esc(ev.region) : "") +
-      (isRvba ? " &middot; " + esc(EVENT_TYPE_LABEL[ev.club_event_type] || ev.club_event_type) + " event" : "") + (src.tournament_type ? " &middot; " + esc(src.tournament_type) : "") +
+      (isRvba ? " &middot; " + esc(EVENT_TYPE_LABEL[ev.club_event_type] || ev.club_event_type) : "") + (src.tournament_type ? " &middot; " + esc(src.tournament_type) : "") +
       (src.url && /^https:\/\//.test(src.url) ? ' &middot; <a href="' + esc(src.url) + '" rel="noopener" target="_blank">View bracket</a>' : "") +
       "</div></div></div>" +
       '<div class="stats">' + info + "</div>" +
@@ -472,7 +472,7 @@
     plain_multipliers: { silly: 1, "1x": 1, "2x": 2 },
     free_agent_tier: 0
   };
-  var EVENT_TYPE_LABEL = { "2x": "2x", "1x": "1x", silly: "Silly" };
+  var EVENT_TYPE_LABEL = { "2x": "River Valley Showdown", "1x": "Saturday Showdown", silly: "Silly" };
 
   function clubCfg() {
     var c = {}, k;
@@ -657,7 +657,7 @@
   function tierMultText(t) {
     var m = (clubCfg().tier_multipliers || {})[String(t)];
     if (!m) return "";
-    return "1x events x" + fmtPts(m["1x"]) + ", 2x events x" + fmtPts(m["2x"]);
+    return "Saturday Showdown x" + fmtPts(m["1x"]) + ", River Valley Showdown x" + fmtPts(m["2x"]);
   }
 
   function renderTeamsAbout() {
@@ -691,8 +691,8 @@
       return '<div class="tier-card"><div class="tier-card-head">' + tierBadge(t) + ' <span class="muted small">' + tierDesc[t] + "</span></div>" +
         '<table><tbody>' +
         '<tr><td>Silly tournament</td><td class="num">x' + fmtX(m.silly) + "</td></tr>" +
-        '<tr><td>1x Tournament</td><td class="num">x' + fmtX(m["1x"]) + "</td></tr>" +
-        '<tr><td>2x Tournament</td><td class="num">x' + fmtX(m["2x"]) + "</td></tr>" +
+        '<tr><td>Saturday Showdown</td><td class="num">x' + fmtX(m["1x"]) + "</td></tr>" +
+        '<tr><td>River Valley Showdown</td><td class="num">x' + fmtX(m["2x"]) + "</td></tr>" +
         "</tbody></table></div>";
     }).join("");
     app.innerHTML = sampleBanner() +
@@ -704,12 +704,12 @@
       "<h2>1. Points for your finish</h2>" +
       "<p>Everyone gets " + fmtPts(part) + " point" + (part === 1 ? "" : "s") + " for entering. The top 8 also get a bonus for where they finished. " +
       "At a Silly tournament the bonus is cut in half.</p>" +
-      '<div class="card table-wrap"><table><thead><tr><th>Finish</th><th class="num">1x and 2x events</th><th class="num">Silly events</th></tr></thead><tbody>' +
+      '<div class="card table-wrap"><table><thead><tr><th>Finish</th><th class="num">Saturday Showdown and River Valley Showdown</th><th class="num">Silly tournament</th></tr></thead><tbody>' +
       baseRows + "</tbody></table></div>" +
       "<h2>2. Club tier multipliers</h2>" +
       '<div class="tier-cards">' + tierCards + "</div>" +
-      '<p class="muted small">Free agents, and everyone at the season\'s first RVBA event: Silly x' + fmtX(pm.silly) +
-      ", 1x x" + fmtX(pm["1x"]) + ", 2x x" + fmtX(pm["2x"]) + ".</p>" +
+      '<p class="muted small">Free agents, and everyone at the season\'s first RVBA event: Silly tournament x' + fmtX(pm.silly) +
+      ", Saturday Showdown x" + fmtX(pm["1x"]) + ", River Valley Showdown x" + fmtX(pm["2x"]) + ".</p>" +
       "<h2>3. Club totals</h2>" +
       "<ul><li>A club's total is the sum of the season points of its <strong>current</strong> members.</li>" +
       "<li>Points follow the player. If a player switches clubs, their points go with them. A free agent keeps their points, and they count for a club once the player joins it.</li></ul>" +
