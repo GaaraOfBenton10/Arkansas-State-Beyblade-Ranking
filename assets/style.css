@@ -110,3 +110,13 @@ tr.clickable { cursor: pointer; }
 .hint { display: inline-block; margin-left: 8px; }
 details.matches { margin-top: 28px; }
 details.matches summary { cursor: pointer; font-weight: 600; color: var(--accent); margin-bottom: 10px; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: middle; border: 1px solid rgba(0,0,0,0.15); }
+h1 .dot { width: 16px; height: 16px; margin-right: 10px; }
+.tier { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; color: #3a2f00; }
+.tier.t1 { background: #ffe680; }
+.tier.t2 { background: #d9d9d9; color: #222; }
+.tier.t3 { background: #f0c08a; color: #3d2200; }
+.subnav { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 0 0 16px; }
+.subnav a { padding: 8px 14px; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
+.subnav a:hover { text-decoration: none; color: var(--text); }
+.subnav a.active { color: var(--accent); border-bottom-color: var(--accent); }

@@ -1,8 +1,8 @@
 {
  "schema": "arkansas-beyblade-ranking",
  "schema_version": 1,
- "generated_at": "2026-12-12T00:35:11Z",
- "generator": "ArkansasBeyRank Windows 1.9.0",
+ "generated_at": "2026-12-23T05:21:55Z",
+ "generator": "ArkansasBeyRank Windows 1.11.1",
  "league": {
   "name": "Arkansas State Beyblade Ranking"
  },
@@ -125,96 +125,250 @@
   "points_best_n": 12,
   "config_rev": 2
  },
+ "regions": [
+  "NWAX",
+  "RVBA"
+ ],
+ "clubs": [
+  {
+   "id": "club-blade-breakers",
+   "name": "Blade Breakers",
+   "color": "#45818e"
+  },
+  {
+   "id": "club-iron-tops",
+   "name": "Iron Tops",
+   "color": "#e69138"
+  },
+  {
+   "id": "club-low-spin-club",
+   "name": "Low Spin Club",
+   "color": "#999999"
+  },
+  {
+   "id": "club-night-spinners",
+   "name": "Night Spinners",
+   "color": "#3d3d8f"
+  },
+  {
+   "id": "club-pocket-rockets",
+   "name": "Pocket Rockets",
+   "color": "#c27ba0"
+  },
+  {
+   "id": "club-spin-kings",
+   "name": "Spin Kings",
+   "color": "#4a86e8"
+  },
+  {
+   "id": "club-stadium-wolves",
+   "name": "Stadium Wolves",
+   "color": "#8e7cc3"
+  },
+  {
+   "id": "club-team-thunder",
+   "name": "Team Thunder",
+   "color": "#e8554a"
+  },
+  {
+   "id": "club-vortex-crew",
+   "name": "Vortex Crew",
+   "color": "#6aa84f"
+  }
+ ],
+ "club_config": {
+  "participation": 1.0,
+  "placement_bonus": {
+   "1": 5,
+   "2": 4,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1
+  },
+  "tier_size": 4,
+  "tier_multipliers": {
+   "1": {
+    "silly": 1.0,
+    "1x": 1.0,
+    "2x": 1.5
+   },
+   "2": {
+    "silly": 1.0,
+    "1x": 1.25,
+    "2x": 2.0
+   },
+   "3": {
+    "silly": 1.0,
+    "1x": 1.5,
+    "2x": 2.5
+   }
+  },
+  "plain_multipliers": {
+   "silly": 1.0,
+   "1x": 1.0,
+   "2x": 2.0
+  },
+  "free_agent_tier": 0
+ },
  "players": [
   {
    "id": "alice",
    "name": "Alice",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-team-thunder"
   },
   {
    "id": "bob",
    "name": "Bob",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-spin-kings"
   },
   {
    "id": "carl",
    "name": "Carl",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-vortex-crew"
   },
   {
    "id": "dana",
    "name": "Dana",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-stadium-wolves"
   },
   {
    "id": "eli",
    "name": "Eli",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-iron-tops"
   },
   {
    "id": "fay",
    "name": "Fay",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-blade-breakers"
   },
   {
    "id": "gus",
    "name": "Gus",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-night-spinners"
   },
   {
    "id": "hana",
    "name": "Hana",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-pocket-rockets"
   },
   {
    "id": "ivan",
    "name": "Ivan",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-low-spin-club"
   },
   {
    "id": "jo",
    "name": "Jo",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-team-thunder"
   },
   {
    "id": "kai",
    "name": "Kai",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-spin-kings"
   },
   {
    "id": "lee",
    "name": "Lee",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-vortex-crew"
   },
   {
    "id": "max",
    "name": "Max",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-stadium-wolves"
   },
   {
    "id": "nia",
    "name": "Nia",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-iron-tops"
   },
   {
    "id": "oz",
    "name": "Oz",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-blade-breakers"
   },
   {
    "id": "pat",
    "name": "Pat",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-night-spinners"
   },
   {
    "id": "quin",
    "name": "Quin",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-pocket-rockets"
   },
   {
    "id": "ray",
    "name": "Ray",
-   "aliases": []
+   "aliases": [],
+   "club_id": "club-low-spin-club"
+  },
+  {
+   "id": "sam",
+   "name": "Sam",
+   "aliases": [],
+   "club_id": "club-team-thunder"
+  },
+  {
+   "id": "tess",
+   "name": "Tess",
+   "aliases": [],
+   "club_id": "club-spin-kings"
+  },
+  {
+   "id": "uma",
+   "name": "Uma",
+   "aliases": [],
+   "club_id": "club-vortex-crew"
+  },
+  {
+   "id": "vic",
+   "name": "Vic",
+   "aliases": [],
+   "club_id": "club-stadium-wolves"
+  },
+  {
+   "id": "wes",
+   "name": "Wes",
+   "aliases": [],
+   "club_id": "club-iron-tops"
+  },
+  {
+   "id": "xan",
+   "name": "Xan",
+   "aliases": [],
+   "club_id": null
+  },
+  {
+   "id": "yara",
+   "name": "Yara",
+   "aliases": [],
+   "club_id": null
+  },
+  {
+   "id": "zed",
+   "name": "Zed",
+   "aliases": [],
+   "club_id": null
   }
  ],
  "seasons": [
@@ -226,859 +380,1711 @@
    "standings": [
     {
      "rank": 1,
-     "player_id": "carl",
-     "points": 366.7,
-     "swiss_wins": 0,
+     "player_id": "uma",
+     "points": 894.2,
+     "swiss_wins": 21,
      "tiebreak": null,
-     "rating": 540.9,
+     "rating": 722.8,
      "elo_rank": 1,
-     "peak_rating": 559.7,
-     "matches": 11,
-     "wins": 7,
-     "losses": 4,
-     "games_won": 16,
-     "games_lost": 12,
-     "sweeps": 3,
-     "events": 4,
-     "best_finish": 2,
+     "peak_rating": 724.2,
+     "matches": 24,
+     "wins": 21,
+     "losses": 3,
+     "games_won": 43,
+     "games_lost": 14,
+     "sweeps": 13,
+     "events": 6,
+     "best_finish": 1,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 6,
-       "points": 68.8,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 3,
+       "points": 129.4,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 3,
        "rating_before": 500.0,
-       "rating_after": 500.0
+       "rating_after": 529.2
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 4,
-       "points": 111.8,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 500.0,
-       "rating_after": 499.8
-      },
-      {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
-       "placement": 5,
-       "points": 70.2,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 499.8,
-       "rating_after": 510.2
-      },
-      {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
        "placement": 2,
-       "points": 115.9,
+       "points": 147.6,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 510.2,
-       "rating_after": 540.9
+       "swiss_wins": 3,
+       "rating_before": 529.2,
+       "rating_after": 561.4
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 1,
+       "points": 134.4,
+       "counts_for_points": true,
+       "swiss_wins": 4,
+       "rating_before": 561.4,
+       "rating_after": 612.6
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 1,
+       "points": 175.3,
+       "counts_for_points": true,
+       "swiss_wins": 4,
+       "rating_before": 612.6,
+       "rating_after": 673.1
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 1,
+       "points": 176.1,
+       "counts_for_points": true,
+       "swiss_wins": 4,
+       "rating_before": 673.1,
+       "rating_after": 718.7
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 2,
+       "points": 131.4,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 718.7,
+       "rating_after": 722.8
       }
      ]
     },
     {
      "rank": 2,
-     "player_id": "lee",
-     "points": 345.4,
-     "swiss_wins": 0,
+     "player_id": "carl",
+     "points": 576.6,
+     "swiss_wins": 14,
      "tiebreak": null,
-     "rating": 516.2,
-     "elo_rank": 5,
-     "peak_rating": 539.3,
-     "matches": 4,
-     "wins": 2,
-     "losses": 2,
-     "games_won": 6,
-     "games_lost": 5,
-     "sweeps": 1,
-     "events": 3,
+     "rating": 583.1,
+     "elo_rank": 6,
+     "peak_rating": 583.1,
+     "matches": 20,
+     "wins": 14,
+     "losses": 6,
+     "games_won": 29,
+     "games_lost": 20,
+     "sweeps": 6,
+     "events": 5,
      "best_finish": 1,
      "history": [
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 1,
-       "points": 159.8,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 6,
+       "points": 68.8,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 2,
        "rating_before": 500.0,
-       "rating_after": 539.3
+       "rating_after": 489.1
       },
       {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 6,
+       "points": 88.9,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 489.1,
+       "rating_after": 466.1
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 1,
+       "points": 164.0,
+       "counts_for_points": true,
+       "swiss_wins": 4,
+       "rating_before": 466.1,
+       "rating_after": 538.3
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 6,
+       "points": 96.4,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 538.3,
+       "rating_after": 541.5
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
        "placement": 2,
-       "points": 114.8,
+       "points": 158.5,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 539.3,
-       "rating_after": 527.9
-      },
-      {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
-       "placement": 7,
-       "points": 70.8,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 527.9,
-       "rating_after": 516.2
+       "swiss_wins": 4,
+       "rating_before": 541.5,
+       "rating_after": 583.1
       }
      ]
     },
     {
      "rank": 3,
-     "player_id": "quin",
-     "points": 342.9,
-     "swiss_wins": 0,
+     "player_id": "ray",
+     "points": 561.2,
+     "swiss_wins": 14,
      "tiebreak": null,
-     "rating": 521.6,
-     "elo_rank": 4,
-     "peak_rating": 551.1,
-     "matches": 8,
-     "wins": 5,
-     "losses": 3,
-     "games_won": 11,
-     "games_lost": 8,
-     "sweeps": 3,
+     "rating": 680.7,
+     "elo_rank": 2,
+     "peak_rating": 694.4,
+     "matches": 16,
+     "wins": 14,
+     "losses": 2,
+     "games_won": 30,
+     "games_lost": 9,
+     "sweeps": 9,
      "events": 4,
      "best_finish": 1,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
        "placement": 1,
        "points": 125.0,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 4,
        "rating_before": 500.0,
-       "rating_after": 551.1
+       "rating_after": 566.7
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 18,
-       "points": 44.7,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 1,
+       "points": 161.7,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 551.1,
-       "rating_after": 522.6
+       "swiss_wins": 4,
+       "rating_before": 566.7,
+       "rating_after": 644.2
       },
       {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
-       "placement": 8,
-       "points": 70.2,
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 2,
+       "points": 157.7,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 522.6,
-       "rating_after": 499.5
+       "swiss_wins": 3,
+       "rating_before": 644.2,
+       "rating_after": 660.4
       },
       {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
        "placement": 3,
-       "points": 103.0,
+       "points": 116.8,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 499.5,
-       "rating_after": 521.6
+       "swiss_wins": 3,
+       "rating_before": 660.4,
+       "rating_after": 680.7
       }
      ]
     },
     {
      "rank": 4,
-     "player_id": "max",
-     "points": 316.8,
-     "swiss_wins": 0,
+     "player_id": "sam",
+     "points": 537.4,
+     "swiss_wins": 15,
      "tiebreak": null,
-     "rating": 489.7,
-     "elo_rank": 13,
-     "peak_rating": 523.5,
-     "matches": 7,
-     "wins": 3,
-     "losses": 4,
-     "games_won": 8,
-     "games_lost": 9,
-     "sweeps": 2,
-     "events": 4,
-     "best_finish": 4,
+     "rating": 637.3,
+     "elo_rank": 3,
+     "peak_rating": 660.4,
+     "matches": 20,
+     "wins": 15,
+     "losses": 5,
+     "games_won": 34,
+     "games_lost": 15,
+     "sweeps": 10,
+     "events": 5,
+     "best_finish": 2,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 5,
-       "points": 68.8,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 3,
+       "points": 100.0,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 3,
        "rating_before": 500.0,
-       "rating_after": 500.0
+       "rating_after": 546.6
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 7,
-       "points": 87.9,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 2,
+       "points": 145.5,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 500.0,
-       "rating_after": 511.3
+       "swiss_wins": 4,
+       "rating_before": 546.6,
+       "rating_after": 616.5
       },
       {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
        "placement": 4,
-       "points": 89.3,
+       "points": 114.8,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 511.3,
-       "rating_after": 509.9
+       "swiss_wins": 3,
+       "rating_before": 616.5,
+       "rating_after": 629.9
       },
       {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
-       "placement": 8,
-       "points": 70.8,
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 5,
+       "points": 96.8,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 509.9,
-       "rating_after": 489.7
+       "swiss_wins": 3,
+       "rating_before": 629.9,
+       "rating_after": 655.6
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 5,
+       "points": 80.3,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 655.6,
+       "rating_after": 637.3
       }
      ]
     },
     {
      "rank": 5,
-     "player_id": "oz",
-     "points": 312.3,
-     "swiss_wins": 0,
+     "player_id": "wes",
+     "points": 520.3,
+     "swiss_wins": 13,
      "tiebreak": null,
-     "rating": 502.5,
-     "elo_rank": 8,
-     "peak_rating": 525.6,
-     "matches": 7,
-     "wins": 4,
+     "rating": 602.5,
+     "elo_rank": 4,
+     "peak_rating": 602.5,
+     "matches": 16,
+     "wins": 13,
      "losses": 3,
-     "games_won": 9,
-     "games_lost": 9,
-     "sweeps": 1,
+     "games_won": 26,
+     "games_lost": 14,
+     "sweeps": 5,
      "events": 4,
      "best_finish": 1,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 10,
-       "points": 50.0,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 2,
+       "points": 112.5,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 3,
        "rating_before": 500.0,
-       "rating_after": 480.0
+       "rating_after": 546.6
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 11,
-       "points": 63.9,
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 2,
+       "points": 120.9,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 480.0,
-       "rating_after": 469.0
+       "swiss_wins": 3,
+       "rating_before": 546.6,
+       "rating_after": 552.6
       },
       {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 3,
+       "points": 140.9,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 552.6,
+       "rating_after": 557.5
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
        "placement": 1,
-       "points": 127.6,
+       "points": 146.0,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 469.0,
-       "rating_after": 525.6
-      },
-      {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
-       "placement": 6,
-       "points": 70.8,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 525.6,
-       "rating_after": 502.5
+       "swiss_wins": 4,
+       "rating_before": 557.5,
+       "rating_after": 602.5
       }
      ]
     },
     {
      "rank": 6,
-     "player_id": "ivan",
-     "points": 266.6,
-     "swiss_wins": 0,
+     "player_id": "fay",
+     "points": 497.1,
+     "swiss_wins": 12,
      "tiebreak": null,
-     "rating": 525.7,
-     "elo_rank": 3,
-     "peak_rating": 525.7,
-     "matches": 4,
-     "wins": 2,
-     "losses": 2,
-     "games_won": 6,
-     "games_lost": 4,
-     "sweeps": 2,
-     "events": 3,
-     "best_finish": 1,
+     "rating": 475.8,
+     "elo_rank": 15,
+     "peak_rating": 525.0,
+     "matches": 24,
+     "wins": 12,
+     "losses": 12,
+     "games_won": 27,
+     "games_lost": 33,
+     "sweeps": 3,
+     "events": 6,
+     "best_finish": 4,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 12,
-       "points": 50.0,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 5,
+       "points": 68.8,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 3,
        "rating_before": 500.0,
-       "rating_after": 490.0
+       "rating_after": 523.3
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 13,
+       "points": 64.7,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 523.3,
+       "rating_after": 468.3
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
        "placement": 8,
-       "points": 87.9,
+       "points": 90.2,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 490.0,
-       "rating_after": 502.2
+       "swiss_wins": 2,
+       "rating_before": 468.3,
+       "rating_after": 450.1
       },
       {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
-       "placement": 1,
-       "points": 128.7,
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 4,
+       "points": 122.7,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 502.2,
-       "rating_after": 525.7
+       "swiss_wins": 3,
+       "rating_before": 450.1,
+       "rating_after": 504.0
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 14,
+       "points": 70.4,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 504.0,
+       "rating_after": 472.5
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 7,
+       "points": 80.3,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 472.5,
+       "rating_after": 475.8
       }
      ]
     },
     {
      "rank": 7,
-     "player_id": "dana",
-     "points": 266.0,
-     "swiss_wins": 0,
+     "player_id": "nia",
+     "points": 492.1,
+     "swiss_wins": 12,
      "tiebreak": null,
-     "rating": 498.9,
-     "elo_rank": 12,
-     "peak_rating": 520.0,
-     "matches": 7,
-     "wins": 4,
-     "losses": 3,
-     "games_won": 10,
-     "games_lost": 10,
-     "sweeps": 0,
-     "events": 3,
+     "rating": 591.4,
+     "elo_rank": 5,
+     "peak_rating": 609.5,
+     "matches": 16,
+     "wins": 12,
+     "losses": 4,
+     "games_won": 24,
+     "games_lost": 13,
+     "sweeps": 7,
+     "events": 4,
      "best_finish": 3,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 3,
-       "points": 100.0,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 4,
+       "points": 113.2,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 3,
        "rating_before": 500.0,
-       "rating_after": 501.2
+       "rating_after": 516.1
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 12,
-       "points": 63.9,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 501.2,
-       "rating_after": 488.6
-      },
-      {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
        "placement": 3,
-       "points": 102.1,
+       "points": 131.2,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 488.6,
-       "rating_after": 498.9
+       "swiss_wins": 3,
+       "rating_before": 516.1,
+       "rating_after": 542.8
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 3,
+       "points": 107.5,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 542.8,
+       "rating_after": 573.5
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 3,
+       "points": 140.2,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 573.5,
+       "rating_after": 591.4
       }
      ]
     },
     {
      "rank": 8,
-     "player_id": "alice",
-     "points": 249.6,
-     "swiss_wins": 0,
+     "player_id": "max",
+     "points": 431.9,
+     "swiss_wins": 11,
      "tiebreak": null,
-     "rating": 514.8,
-     "elo_rank": 6,
-     "peak_rating": 563.6,
-     "matches": 7,
-     "wins": 4,
-     "losses": 3,
-     "games_won": 8,
-     "games_lost": 7,
-     "sweeps": 3,
-     "events": 3,
-     "best_finish": 3,
+     "rating": 524.9,
+     "elo_rank": 9,
+     "peak_rating": 550.2,
+     "matches": 20,
+     "wins": 11,
+     "losses": 9,
+     "games_won": 26,
+     "games_lost": 23,
+     "sweeps": 6,
+     "events": 5,
+     "best_finish": 4,
      "history": [
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 3,
-       "points": 127.8,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 8,
+       "points": 88.9,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 2,
        "rating_before": 500.0,
-       "rating_after": 536.3
+       "rating_after": 499.8
       },
       {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
-       "placement": 9,
-       "points": 51.0,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 536.3,
-       "rating_after": 514.2
-      },
-      {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
        "placement": 5,
-       "points": 70.8,
+       "points": 73.9,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 514.2,
-       "rating_after": 514.8
+       "swiss_wins": 3,
+       "rating_before": 499.8,
+       "rating_after": 525.3
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 12,
+       "points": 70.1,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 525.3,
+       "rating_after": 491.7
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 8,
+       "points": 96.8,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 491.7,
+       "rating_after": 497.7
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 4,
+       "points": 102.2,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 497.7,
+       "rating_after": 524.9
       }
      ]
     },
     {
      "rank": 9,
-     "player_id": "nia",
-     "points": 246.6,
-     "swiss_wins": 0,
+     "player_id": "xan",
+     "points": 415.7,
+     "swiss_wins": 13,
      "tiebreak": null,
-     "rating": 499.6,
-     "elo_rank": 11,
-     "peak_rating": 558.8,
-     "matches": 6,
-     "wins": 3,
-     "losses": 3,
-     "games_won": 7,
-     "games_lost": 6,
-     "sweeps": 3,
-     "events": 3,
-     "best_finish": 2,
+     "rating": 548.8,
+     "elo_rank": 8,
+     "peak_rating": 574.3,
+     "matches": 20,
+     "wins": 13,
+     "losses": 7,
+     "games_won": 27,
+     "games_lost": 22,
+     "sweeps": 5,
+     "events": 5,
+     "best_finish": 5,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 2,
-       "points": 112.5,
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 6,
+       "points": 90.2,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 3,
        "rating_before": 500.0,
-       "rating_after": 537.2
+       "rating_after": 518.0
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 14,
-       "points": 63.9,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 537.2,
-       "rating_after": 509.6
-      },
-      {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
        "placement": 7,
-       "points": 70.2,
+       "points": 73.9,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 509.6,
-       "rating_after": 499.6
+       "swiss_wins": 2,
+       "rating_before": 518.0,
+       "rating_after": 492.6
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 5,
+       "points": 96.4,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 492.6,
+       "rating_after": 527.4
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 6,
+       "points": 96.8,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 527.4,
+       "rating_after": 560.8
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 9,
+       "points": 58.4,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 560.8,
+       "rating_after": 548.8
       }
      ]
     },
     {
      "rank": 10,
-     "player_id": "hana",
-     "points": 245.3,
-     "swiss_wins": 0,
+     "player_id": "bob",
+     "points": 379.2,
+     "swiss_wins": 6,
      "tiebreak": null,
-     "rating": 508.9,
-     "elo_rank": 7,
-     "peak_rating": 558.3,
-     "matches": 7,
-     "wins": 4,
-     "losses": 3,
-     "games_won": 9,
-     "games_lost": 9,
-     "sweeps": 1,
-     "events": 3,
-     "best_finish": 2,
+     "rating": 450.0,
+     "elo_rank": 17,
+     "peak_rating": 500.0,
+     "matches": 22,
+     "wins": 6,
+     "losses": 16,
+     "games_won": 23,
+     "games_lost": 33,
+     "sweeps": 5,
+     "events": 6,
+     "best_finish": 10,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 11,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 12,
        "points": 50.0,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 1,
        "rating_before": 500.0,
-       "rating_after": 490.0
+       "rating_after": 450.1
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 2,
-       "points": 143.8,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 15,
+       "points": 64.7,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 490.0,
-       "rating_after": 530.0
+       "swiss_wins": 1,
+       "rating_before": 450.1,
+       "rating_after": 438.0
       },
       {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
-       "placement": 9,
-       "points": 51.5,
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 13,
+       "points": 65.6,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 438.0,
+       "rating_after": 430.5
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 13,
+       "points": 70.1,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 430.5,
+       "rating_after": 428.2
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 10,
+       "points": 70.4,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 428.2,
+       "rating_after": 462.7
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 14,
+       "points": 58.4,
        "counts_for_points": true,
        "swiss_wins": 0,
-       "rating_before": 530.0,
-       "rating_after": 508.9
+       "rating_before": 462.7,
+       "rating_after": 450.0
       }
      ]
     },
     {
      "rank": 11,
      "player_id": "gus",
-     "points": 175.4,
-     "swiss_wins": 0,
-     "tiebreak": null,
-     "rating": 538.6,
-     "elo_rank": 2,
-     "peak_rating": 553.8,
-     "matches": 5,
-     "wins": 3,
-     "losses": 2,
-     "games_won": 8,
-     "games_lost": 5,
-     "sweeps": 2,
-     "events": 2,
-     "best_finish": 4,
+     "points": 374.5,
+     "swiss_wins": 8,
+     "tiebreak": "H2H 2-1",
+     "rating": 406.3,
+     "elo_rank": 24,
+     "peak_rating": 500.0,
+     "matches": 24,
+     "wins": 8,
+     "losses": 16,
+     "games_won": 25,
+     "games_lost": 36,
+     "sweeps": 4,
+     "events": 6,
+     "best_finish": 9,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 4,
-       "points": 87.5,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 15,
+       "points": 50.0,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 1,
        "rating_before": 500.0,
-       "rating_after": 500.6
+       "rating_after": 465.0
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 5,
-       "points": 87.9,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 12,
+       "points": 64.7,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 465.0,
+       "rating_after": 479.7
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 16,
+       "points": 65.6,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 479.7,
+       "rating_after": 452.5
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 9,
+       "points": 53.7,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 452.5,
+       "rating_after": 462.6
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 16,
+       "points": 70.1,
        "counts_for_points": true,
        "swiss_wins": 0,
-       "rating_before": 500.6,
-       "rating_after": 538.6
+       "rating_before": 462.6,
+       "rating_after": 397.8
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 12,
+       "points": 70.4,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 397.8,
+       "rating_after": 406.3
       }
      ]
     },
     {
      "rank": 12,
-     "player_id": "ray",
-     "points": 154.0,
-     "swiss_wins": 0,
-     "tiebreak": null,
-     "rating": 478.1,
-     "elo_rank": 14,
-     "peak_rating": 500.0,
-     "matches": 3,
-     "wins": 1,
-     "losses": 2,
-     "games_won": 2,
-     "games_lost": 4,
-     "sweeps": 1,
-     "events": 2,
-     "best_finish": 4,
+     "player_id": "kai",
+     "points": 374.5,
+     "swiss_wins": 8,
+     "tiebreak": "H2H 1-2",
+     "rating": 395.6,
+     "elo_rank": 25,
+     "peak_rating": 513.7,
+     "matches": 23,
+     "wins": 8,
+     "losses": 15,
+     "games_won": 22,
+     "games_lost": 35,
+     "sweeps": 3,
+     "events": 6,
+     "best_finish": 10,
      "history": [
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 15,
-       "points": 63.9,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 10,
+       "points": 50.0,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 2,
        "rating_before": 500.0,
-       "rating_after": 474.3
+       "rating_after": 488.4
       },
       {
-       "event_id": "ev-b7683fc755",
-       "date": "2026-05-01",
-       "placement": 4,
-       "points": 90.1,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 11,
+       "points": 64.7,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 488.4,
+       "rating_after": 489.3
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 15,
+       "points": 65.6,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 489.3,
+       "rating_after": 463.5
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 14,
+       "points": 53.7,
        "counts_for_points": true,
        "swiss_wins": 0,
-       "rating_before": 474.3,
-       "rating_after": 478.1
+       "rating_before": 463.5,
+       "rating_after": 409.9
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 11,
+       "points": 70.1,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 409.9,
+       "rating_after": 432.9
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 16,
+       "points": 70.4,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 432.9,
+       "rating_after": 395.6
       }
      ]
     },
     {
      "rank": 13,
-     "player_id": "pat",
-     "points": 132.7,
-     "swiss_wins": 0,
-     "tiebreak": "Elo",
-     "rating": 477.5,
-     "elo_rank": 15,
-     "peak_rating": 500.0,
-     "matches": 2,
-     "wins": 0,
-     "losses": 2,
-     "games_won": 2,
-     "games_lost": 4,
-     "sweeps": 0,
-     "events": 2,
-     "best_finish": 8,
+     "player_id": "tess",
+     "points": 357.6,
+     "swiss_wins": 9,
+     "tiebreak": null,
+     "rating": 493.4,
+     "elo_rank": 12,
+     "peak_rating": 541.4,
+     "matches": 18,
+     "wins": 9,
+     "losses": 9,
+     "games_won": 25,
+     "games_lost": 22,
+     "sweeps": 5,
+     "events": 5,
+     "best_finish": 5,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 8,
-       "points": 68.8,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 9,
+       "points": 64.7,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 2,
        "rating_before": 500.0,
-       "rating_after": 490.0
+       "rating_after": 535.7
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 16,
-       "points": 63.9,
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 5,
+       "points": 90.2,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 490.0,
-       "rating_after": 477.5
+       "swiss_wins": 3,
+       "rating_before": 535.7,
+       "rating_after": 530.8
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 6,
+       "points": 73.9,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 530.8,
+       "rating_after": 530.7
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 13,
+       "points": 70.4,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 530.7,
+       "rating_after": 501.3
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 11,
+       "points": 58.4,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 501.3,
+       "rating_after": 493.4
       }
      ]
     },
     {
      "rank": 14,
-     "player_id": "bob",
-     "points": 132.7,
-     "swiss_wins": 0,
-     "tiebreak": "Elo",
-     "rating": 456.5,
+     "player_id": "lee",
+     "points": 320.8,
+     "swiss_wins": 8,
+     "tiebreak": null,
+     "rating": 435.5,
      "elo_rank": 18,
-     "peak_rating": 500.0,
-     "matches": 2,
-     "wins": 0,
-     "losses": 2,
-     "games_won": 0,
-     "games_lost": 4,
-     "sweeps": 0,
-     "events": 2,
-     "best_finish": 7,
+     "peak_rating": 508.5,
+     "matches": 20,
+     "wins": 8,
+     "losses": 12,
+     "games_won": 22,
+     "games_lost": 29,
+     "sweeps": 3,
+     "events": 5,
+     "best_finish": 9,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 7,
-       "points": 68.8,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 9,
+       "points": 50.0,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 2,
        "rating_before": 500.0,
-       "rating_after": 480.0
+       "rating_after": 500.0
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 13,
-       "points": 63.9,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 10,
+       "points": 64.7,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 480.0,
-       "rating_after": 456.5
+       "swiss_wins": 2,
+       "rating_before": 500.0,
+       "rating_after": 489.5
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 10,
+       "points": 65.6,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 489.5,
+       "rating_after": 499.8
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 15,
+       "points": 70.1,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 499.8,
+       "rating_after": 455.6
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 15,
+       "points": 70.4,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 455.6,
+       "rating_after": 435.5
       }
      ]
     },
     {
      "rank": 15,
-     "player_id": "eli",
-     "points": 114.9,
-     "swiss_wins": 0,
+     "player_id": "quin",
+     "points": 308.6,
+     "swiss_wins": 7,
      "tiebreak": null,
-     "rating": 465.8,
-     "elo_rank": 17,
-     "peak_rating": 500.0,
-     "matches": 2,
-     "wins": 0,
-     "losses": 2,
-     "games_won": 1,
-     "games_lost": 4,
-     "sweeps": 0,
-     "events": 2,
-     "best_finish": 6,
+     "rating": 552.9,
+     "elo_rank": 7,
+     "peak_rating": 552.9,
+     "matches": 11,
+     "wins": 7,
+     "losses": 4,
+     "games_won": 17,
+     "games_lost": 11,
+     "sweeps": 4,
+     "events": 3,
+     "best_finish": 4,
      "history": [
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 17,
-       "points": 44.7,
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 7,
+       "points": 88.9,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 2,
        "rating_before": 500.0,
-       "rating_after": 475.1
+       "rating_after": 517.0
       },
       {
-       "event_id": "ev-92149cc2f9",
-       "date": "2026-04-01",
-       "placement": 6,
-       "points": 70.2,
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 7,
+       "points": 96.4,
        "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 475.1,
-       "rating_after": 465.8
+       "swiss_wins": 2,
+       "rating_before": 517.0,
+       "rating_after": 517.1
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 4,
+       "points": 123.3,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 517.1,
+       "rating_after": 552.9
       }
      ]
     },
     {
      "rank": 16,
-     "player_id": "kai",
-     "points": 113.9,
-     "swiss_wins": 0,
+     "player_id": "jo",
+     "points": 301.0,
+     "swiss_wins": 8,
      "tiebreak": null,
-     "rating": 469.0,
+     "rating": 473.1,
      "elo_rank": 16,
-     "peak_rating": 500.0,
-     "matches": 2,
-     "wins": 0,
-     "losses": 2,
-     "games_won": 1,
-     "games_lost": 4,
-     "sweeps": 0,
-     "events": 2,
-     "best_finish": 9,
+     "peak_rating": 578.4,
+     "matches": 16,
+     "wins": 8,
+     "losses": 8,
+     "games_won": 19,
+     "games_lost": 20,
+     "sweeps": 4,
+     "events": 4,
+     "best_finish": 4,
      "history": [
       {
-       "event_id": "ev-8645a0c71b",
-       "date": "2026-02-01",
-       "placement": 9,
-       "points": 50.0,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 4,
+       "points": 87.5,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 3,
        "rating_before": 500.0,
-       "rating_after": 480.0
+       "rating_after": 549.3
       },
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 10,
-       "points": 63.9,
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 4,
+       "points": 94.1,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 549.3,
+       "rating_after": 566.6
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 9,
+       "points": 70.1,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 566.6,
+       "rating_after": 535.4
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 17,
+       "points": 49.3,
        "counts_for_points": true,
        "swiss_wins": 0,
-       "rating_before": 480.0,
-       "rating_after": 469.0
+       "rating_before": 535.4,
+       "rating_after": 473.1
       }
      ]
     },
     {
      "rank": 17,
-     "player_id": "fay",
-     "points": 87.9,
-     "swiss_wins": 0,
+     "player_id": "hana",
+     "points": 291.7,
+     "swiss_wins": 8,
      "tiebreak": null,
-     "rating": 500.0,
+     "rating": 521.4,
      "elo_rank": 10,
-     "peak_rating": 512.6,
-     "matches": 2,
-     "wins": 1,
-     "losses": 1,
-     "games_won": 3,
-     "games_lost": 3,
-     "sweeps": 0,
-     "events": 1,
-     "best_finish": 6,
+     "peak_rating": 550.9,
+     "matches": 16,
+     "wins": 8,
+     "losses": 8,
+     "games_won": 21,
+     "games_lost": 19,
+     "sweeps": 5,
+     "events": 4,
+     "best_finish": 5,
      "history": [
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
-       "placement": 6,
-       "points": 87.9,
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 7,
+       "points": 68.8,
        "counts_for_points": true,
-       "swiss_wins": 0,
+       "swiss_wins": 2,
        "rating_before": 500.0,
-       "rating_after": 500.0
+       "rating_after": 502.5
+      },
+      {
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 5,
+       "points": 88.9,
+       "counts_for_points": true,
+       "swiss_wins": 3,
+       "rating_before": 502.5,
+       "rating_after": 550.9
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 10,
+       "points": 53.7,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 550.9,
+       "rating_after": 520.1
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 6,
+       "points": 80.3,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 520.1,
+       "rating_after": 521.4
       }
      ]
     },
     {
      "rank": 18,
-     "player_id": "jo",
-     "points": 63.9,
-     "swiss_wins": 0,
+     "player_id": "alice",
+     "points": 286.4,
+     "swiss_wins": 8,
      "tiebreak": null,
-     "rating": 500.3,
-     "elo_rank": 9,
-     "peak_rating": 524.9,
-     "matches": 2,
-     "wins": 1,
-     "losses": 1,
-     "games_won": 2,
-     "games_lost": 2,
-     "sweeps": 1,
-     "events": 1,
-     "best_finish": 9,
+     "rating": 483.2,
+     "elo_rank": 13,
+     "peak_rating": 534.6,
+     "matches": 16,
+     "wins": 8,
+     "losses": 8,
+     "games_won": 18,
+     "games_lost": 21,
+     "sweeps": 3,
+     "events": 4,
+     "best_finish": 8,
      "history": [
       {
-       "event_id": "ev-b5e497cced",
-       "date": "2026-03-01",
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
        "placement": 9,
-       "points": 63.9,
+       "points": 65.6,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 500.0,
+       "rating_after": 482.8
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 10,
+       "points": 70.1,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 482.8,
+       "rating_after": 501.9
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 9,
+       "points": 70.4,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 501.9,
+       "rating_after": 494.8
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 8,
+       "points": 80.3,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 494.8,
+       "rating_after": 483.2
+      }
+     ]
+    },
+    {
+     "rank": 19,
+     "player_id": "eli",
+     "points": 283.4,
+     "swiss_wins": 6,
+     "tiebreak": null,
+     "rating": 494.9,
+     "elo_rank": 11,
+     "peak_rating": 512.1,
+     "matches": 12,
+     "wins": 6,
+     "losses": 6,
+     "games_won": 14,
+     "games_lost": 16,
+     "sweeps": 2,
+     "events": 3,
+     "best_finish": 7,
+     "history": [
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 7,
+       "points": 90.2,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 500.0,
+       "rating_after": 509.1
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 8,
+       "points": 96.4,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 509.1,
+       "rating_after": 487.4
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 7,
+       "points": 96.8,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 487.4,
+       "rating_after": 494.9
+      }
+     ]
+    },
+    {
+     "rank": 20,
+     "player_id": "vic",
+     "points": 263.7,
+     "swiss_wins": 5,
+     "tiebreak": null,
+     "rating": 428.3,
+     "elo_rank": 19,
+     "peak_rating": 512.5,
+     "matches": 16,
+     "wins": 5,
+     "losses": 11,
+     "games_won": 16,
+     "games_lost": 26,
+     "sweeps": 1,
+     "events": 5,
+     "best_finish": 11,
+     "history": [
+      {
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 11,
+       "points": 50.0,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 500.0,
+       "rating_after": 489.2
+      },
+      {
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 19,
+       "points": 45.3,
+       "counts_for_points": true,
+       "swiss_wins": 0,
+       "rating_before": 489.2,
+       "rating_after": 448.6
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 12,
+       "points": 65.6,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 448.6,
+       "rating_after": 452.0
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 12,
+       "points": 53.7,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 452.0,
+       "rating_after": 438.9
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 17,
+       "points": 49.1,
+       "counts_for_points": true,
+       "swiss_wins": 0,
+       "rating_before": 438.9,
+       "rating_after": 428.3
+      }
+     ]
+    },
+    {
+     "rank": 21,
+     "player_id": "zed",
+     "points": 245.6,
+     "swiss_wins": 4,
+     "tiebreak": null,
+     "rating": 415.2,
+     "elo_rank": 21,
+     "peak_rating": 525.8,
+     "matches": 15,
+     "wins": 4,
+     "losses": 11,
+     "games_won": 12,
+     "games_lost": 22,
+     "sweeps": 4,
+     "events": 4,
+     "best_finish": 8,
+     "history": [
+      {
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 8,
+       "points": 68.8,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 500.0,
+       "rating_after": 500.7
+      },
+      {
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 16,
+       "points": 64.7,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 500.7,
+       "rating_after": 477.8
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 11,
+       "points": 53.7,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 477.8,
+       "rating_after": 447.0
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 15,
+       "points": 58.4,
+       "counts_for_points": true,
+       "swiss_wins": 0,
+       "rating_before": 447.0,
+       "rating_after": 415.2
+      }
+     ]
+    },
+    {
+     "rank": 22,
+     "player_id": "oz",
+     "points": 244.8,
+     "swiss_wins": 5,
+     "tiebreak": null,
+     "rating": 422.6,
+     "elo_rank": 20,
+     "peak_rating": 500.0,
+     "matches": 16,
+     "wins": 5,
+     "losses": 11,
+     "games_won": 15,
+     "games_lost": 24,
+     "sweeps": 3,
+     "events": 4,
+     "best_finish": 10,
+     "history": [
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 18,
+       "points": 45.9,
        "counts_for_points": true,
        "swiss_wins": 0,
        "rating_before": 500.0,
-       "rating_after": 500.3
+       "rating_after": 419.4
+      },
+      {
+       "event_id": "ev-sample4",
+       "date": "2026-06-06",
+       "placement": 14,
+       "points": 70.1,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 419.4,
+       "rating_after": 398.2
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 11,
+       "points": 70.4,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 398.2,
+       "rating_after": 410.7
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 10,
+       "points": 58.4,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 410.7,
+       "rating_after": 422.6
+      }
+     ]
+    },
+    {
+     "rank": 23,
+     "player_id": "yara",
+     "points": 219.3,
+     "swiss_wins": 3,
+     "tiebreak": null,
+     "rating": 370.8,
+     "elo_rank": 26,
+     "peak_rating": 500.0,
+     "matches": 16,
+     "wins": 3,
+     "losses": 13,
+     "games_won": 13,
+     "games_lost": 28,
+     "sweeps": 1,
+     "events": 4,
+     "best_finish": 13,
+     "history": [
+      {
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 13,
+       "points": 50.0,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 500.0,
+       "rating_after": 473.4
+      },
+      {
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 18,
+       "points": 45.3,
+       "counts_for_points": true,
+       "swiss_wins": 0,
+       "rating_before": 473.4,
+       "rating_after": 388.6
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 14,
+       "points": 65.6,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 388.6,
+       "rating_after": 377.6
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 13,
+       "points": 58.4,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 377.6,
+       "rating_after": 370.8
+      }
+     ]
+    },
+    {
+     "rank": 24,
+     "player_id": "dana",
+     "points": 210.2,
+     "swiss_wins": 4,
+     "tiebreak": null,
+     "rating": 409.8,
+     "elo_rank": 22,
+     "peak_rating": 500.0,
+     "matches": 16,
+     "wins": 4,
+     "losses": 12,
+     "games_won": 16,
+     "games_lost": 26,
+     "sweeps": 2,
+     "events": 4,
+     "best_finish": 11,
+     "history": [
+      {
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 14,
+       "points": 50.0,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 500.0,
+       "rating_after": 474.1
+      },
+      {
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 17,
+       "points": 45.3,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 474.1,
+       "rating_after": 442.7
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 11,
+       "points": 65.6,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 442.7,
+       "rating_after": 466.2
+      },
+      {
+       "event_id": "ev-sample5",
+       "date": "2026-07-11",
+       "placement": 18,
+       "points": 49.3,
+       "counts_for_points": true,
+       "swiss_wins": 0,
+       "rating_before": 466.2,
+       "rating_after": 409.8
+      }
+     ]
+    },
+    {
+     "rank": 25,
+     "player_id": "pat",
+     "points": 197.0,
+     "swiss_wins": 4,
+     "tiebreak": null,
+     "rating": 478.6,
+     "elo_rank": 14,
+     "peak_rating": 514.1,
+     "matches": 11,
+     "wins": 4,
+     "losses": 7,
+     "games_won": 12,
+     "games_lost": 14,
+     "sweeps": 4,
+     "events": 3,
+     "best_finish": 8,
+     "history": [
+      {
+       "event_id": "ev-sample1",
+       "date": "2026-03-07",
+       "placement": 14,
+       "points": 64.7,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 500.0,
+       "rating_after": 471.2
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 8,
+       "points": 73.9,
+       "counts_for_points": true,
+       "swiss_wins": 2,
+       "rating_before": 471.2,
+       "rating_after": 490.1
+      },
+      {
+       "event_id": "ev-sample6",
+       "date": "2026-08-08",
+       "placement": 12,
+       "points": 58.4,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 490.1,
+       "rating_after": 478.6
+      }
+     ]
+    },
+    {
+     "rank": 26,
+     "player_id": "ivan",
+     "points": 149.6,
+     "swiss_wins": 2,
+     "tiebreak": null,
+     "rating": 408.5,
+     "elo_rank": 23,
+     "peak_rating": 500.0,
+     "matches": 12,
+     "wins": 2,
+     "losses": 10,
+     "games_won": 10,
+     "games_lost": 21,
+     "sweeps": 1,
+     "events": 3,
+     "best_finish": 13,
+     "history": [
+      {
+       "event_id": "ev-sample0",
+       "date": "2026-02-07",
+       "placement": 16,
+       "points": 50.0,
+       "counts_for_points": true,
+       "swiss_wins": 0,
+       "rating_before": 500.0,
+       "rating_after": 435.0
+      },
+      {
+       "event_id": "ev-sample2",
+       "date": "2026-04-04",
+       "placement": 17,
+       "points": 45.9,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 435.0,
+       "rating_after": 408.5
+      },
+      {
+       "event_id": "ev-sample3",
+       "date": "2026-05-02",
+       "placement": 13,
+       "points": 53.7,
+       "counts_for_points": true,
+       "swiss_wins": 1,
+       "rating_before": 408.5,
+       "rating_after": 408.5
       }
      ]
     }
    ],
    "events": [
     {
-     "id": "ev-8645a0c71b",
-     "name": "AR Bey Weekly #1",
-     "date": "2026-02-01",
-     "num_players": 12,
+     "id": "ev-sample0",
+     "name": "NWAX Weekly #1",
+     "region": "NWAX",
+     "club_event_type": null,
+     "date": "2026-02-07",
+     "num_players": 16,
      "source": {
       "type": "challonge",
-      "id": "5000",
-      "url": "https://challonge.com/arw0",
-      "tournament_type": null
+      "id": "sample0",
+      "url": "",
+      "tournament_type": "swiss"
      },
-     "multiplier": 1.0,
-     "size_factor": 1.0,
+     "multiplier": 1.25,
+     "size_factor": 1.25,
      "strength_factor": 1.0,
      "points_tier": "Small",
      "points_tier_first": 125.0,
@@ -1086,27 +2092,27 @@
      "points_top_avg_rating": 500.0,
      "placements": [
       {
-       "player_id": "quin",
+       "player_id": "ray",
        "placement": 1,
        "points": 125.0
       },
       {
-       "player_id": "nia",
+       "player_id": "wes",
        "placement": 2,
        "points": 112.5
       },
       {
-       "player_id": "dana",
+       "player_id": "sam",
        "placement": 3,
        "points": 100.0
       },
       {
-       "player_id": "gus",
+       "player_id": "jo",
        "placement": 4,
        "points": 87.5
       },
       {
-       "player_id": "max",
+       "player_id": "fay",
        "placement": 5,
        "points": 68.8
       },
@@ -1114,783 +2120,3903 @@
        "player_id": "carl",
        "placement": 6,
        "points": 68.8
+      },
+      {
+       "player_id": "hana",
+       "placement": 7,
+       "points": 68.8
+      },
+      {
+       "player_id": "zed",
+       "placement": 8,
+       "points": 68.8
+      },
+      {
+       "player_id": "lee",
+       "placement": 9,
+       "points": 50.0
+      },
+      {
+       "player_id": "kai",
+       "placement": 10,
+       "points": 50.0
+      },
+      {
+       "player_id": "vic",
+       "placement": 11,
+       "points": 50.0
       },
       {
        "player_id": "bob",
-       "placement": 7,
-       "points": 68.8
-      },
-      {
-       "player_id": "pat",
-       "placement": 8,
-       "points": 68.8
-      },
-      {
-       "player_id": "kai",
-       "placement": 9,
-       "points": 50.0
-      },
-      {
-       "player_id": "oz",
-       "placement": 10,
-       "points": 50.0
-      },
-      {
-       "player_id": "hana",
-       "placement": 11,
-       "points": 50.0
-      },
-      {
-       "player_id": "ivan",
        "placement": 12,
        "points": 50.0
-      }
-     ],
-     "matches": [
-      {
-       "round": 1,
-       "player1_id": "carl",
-       "player2_id": "ivan",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "carl",
-       "counted": true,
-       "player1_change": 10.0,
-       "player2_change": -10.0
       },
       {
-       "round": 1,
-       "player1_id": "dana",
-       "player2_id": "hana",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "dana",
-       "counted": true,
-       "player1_change": 10.0,
-       "player2_change": -10.0
-      },
-      {
-       "round": 1,
-       "player1_id": "max",
-       "player2_id": "oz",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "max",
-       "counted": true,
-       "player1_change": 20.0,
-       "player2_change": -20.0
-      },
-      {
-       "round": 1,
-       "player1_id": "nia",
-       "player2_id": "kai",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "nia",
-       "counted": true,
-       "player1_change": 20.0,
-       "player2_change": -20.0
-      },
-      {
-       "round": 1,
-       "player1_id": "gus",
-       "player2_id": "pat",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "gus",
-       "counted": true,
-       "player1_change": 10.0,
-       "player2_change": -10.0
-      },
-      {
-       "round": 1,
-       "player1_id": "bob",
-       "player2_id": "quin",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "quin",
-       "counted": true,
-       "player1_change": -20.0,
-       "player2_change": 20.0
-      },
-      {
-       "round": 2,
-       "player1_id": "carl",
-       "player2_id": "dana",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "dana",
-       "counted": true,
-       "player1_change": -10.0,
-       "player2_change": 10.0
-      },
-      {
-       "round": 2,
-       "player1_id": "max",
-       "player2_id": "nia",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "nia",
-       "counted": true,
-       "player1_change": -20.0,
-       "player2_change": 20.0
-      },
-      {
-       "round": 2,
-       "player1_id": "gus",
-       "player2_id": "quin",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "quin",
-       "counted": true,
-       "player1_change": -9.42,
-       "player2_change": 9.42
-      },
-      {
-       "round": 3,
-       "player1_id": "dana",
-       "player2_id": "nia",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "nia",
-       "counted": true,
-       "player1_change": -18.85,
-       "player2_change": 18.85
-      },
-      {
-       "round": 4,
-       "player1_id": "nia",
-       "player2_id": "quin",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "quin",
-       "counted": true,
-       "player1_change": -21.69,
-       "player2_change": 21.69
-      }
-     ]
-    },
-    {
-     "id": "ev-b5e497cced",
-     "name": "AR Bey Weekly #2",
-     "date": "2026-03-01",
-     "num_players": 18,
-     "source": {
-      "type": "challonge",
-      "id": "5001",
-      "url": "https://challonge.com/arw1",
-      "tournament_type": null
-     },
-     "multiplier": 1.25,
-     "size_factor": 1.25,
-     "strength_factor": 1.0,
-     "points_tier": "Average",
-     "points_tier_first": 156.2,
-     "points_multiplier": 1.02,
-     "points_top_avg_rating": 511.2,
-     "placements": [
-      {
-       "player_id": "lee",
-       "placement": 1,
-       "points": 159.8
-      },
-      {
-       "player_id": "hana",
-       "placement": 2,
-       "points": 143.8
-      },
-      {
-       "player_id": "alice",
-       "placement": 3,
-       "points": 127.8
-      },
-      {
-       "player_id": "carl",
-       "placement": 4,
-       "points": 111.8
-      },
-      {
-       "player_id": "gus",
-       "placement": 5,
-       "points": 87.9
-      },
-      {
-       "player_id": "fay",
-       "placement": 6,
-       "points": 87.9
-      },
-      {
-       "player_id": "max",
-       "placement": 7,
-       "points": 87.9
-      },
-      {
-       "player_id": "ivan",
-       "placement": 8,
-       "points": 87.9
-      },
-      {
-       "player_id": "jo",
-       "placement": 9,
-       "points": 63.9
-      },
-      {
-       "player_id": "kai",
-       "placement": 10,
-       "points": 63.9
-      },
-      {
-       "player_id": "oz",
-       "placement": 11,
-       "points": 63.9
+       "player_id": "yara",
+       "placement": 13,
+       "points": 50.0
       },
       {
        "player_id": "dana",
-       "placement": 12,
-       "points": 63.9
-      },
-      {
-       "player_id": "bob",
-       "placement": 13,
-       "points": 63.9
-      },
-      {
-       "player_id": "nia",
        "placement": 14,
-       "points": 63.9
+       "points": 50.0
       },
       {
-       "player_id": "ray",
+       "player_id": "gus",
        "placement": 15,
-       "points": 63.9
+       "points": 50.0
       },
       {
-       "player_id": "pat",
+       "player_id": "ivan",
        "placement": 16,
-       "points": 63.9
-      },
-      {
-       "player_id": "eli",
-       "placement": 17,
-       "points": 44.7
-      },
-      {
-       "player_id": "quin",
-       "placement": 18,
-       "points": 44.7
+       "points": 50.0
       }
      ],
      "matches": [
       {
        "round": 1,
-       "player1_id": "quin",
-       "player2_id": "gus",
+       "player1_id": "kai",
+       "player2_id": "lee",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "kai",
+       "counted": true,
+       "player1_change": 12.5,
+       "player2_change": -12.5
+      },
+      {
+       "round": 1,
+       "player1_id": "zed",
+       "player2_id": "sam",
        "player1_games": 0,
        "player2_games": 2,
-       "winner_id": "gus",
+       "winner_id": "sam",
        "counted": true,
-       "player1_change": -28.54,
-       "player2_change": 28.54
+       "player1_change": -25.0,
+       "player2_change": 25.0
+      },
+      {
+       "round": 1,
+       "player1_id": "vic",
+       "player2_id": "ivan",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "vic",
+       "counted": true,
+       "player1_change": 12.5,
+       "player2_change": -12.5
+      },
+      {
+       "round": 1,
+       "player1_id": "ray",
+       "player2_id": "dana",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 12.5,
+       "player2_change": -12.5
+      },
+      {
+       "round": 1,
+       "player1_id": "carl",
+       "player2_id": "wes",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": -25.0,
+       "player2_change": 25.0
+      },
+      {
+       "round": 1,
+       "player1_id": "fay",
+       "player2_id": "gus",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": 25.0,
+       "player2_change": -25.0
       },
       {
        "round": 1,
        "player1_id": "jo",
-       "player2_id": "eli",
+       "player2_id": "yara",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "jo",
+       "counted": true,
+       "player1_change": 12.5,
+       "player2_change": -12.5
+      },
+      {
+       "round": 1,
+       "player1_id": "bob",
+       "player2_id": "hana",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "hana",
+       "counted": true,
+       "player1_change": -12.5,
+       "player2_change": 12.5
+      },
+      {
+       "round": 2,
+       "player1_id": "ray",
+       "player2_id": "sam",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 13.4,
+       "player2_change": -13.4
+      },
+      {
+       "round": 2,
+       "player1_id": "fay",
+       "player2_id": "wes",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": -25.0,
+       "player2_change": 25.0
+      },
+      {
+       "round": 2,
+       "player1_id": "jo",
+       "player2_id": "vic",
        "player1_games": 2,
        "player2_games": 0,
        "winner_id": "jo",
        "counted": true,
-       "player1_change": 24.94,
-       "player2_change": -24.94
+       "player1_change": 25.0,
+       "player2_change": -25.0
       },
       {
-       "round": 1,
-       "player1_id": "pat",
+       "round": 2,
+       "player1_id": "kai",
        "player2_id": "hana",
-       "player1_games": 1,
+       "player1_games": 0,
        "player2_games": 2,
        "winner_id": "hana",
        "counted": true,
-       "player1_change": -12.47,
-       "player2_change": 12.47
+       "player1_change": -25.0,
+       "player2_change": 25.0
       },
       {
-       "round": 1,
-       "player1_id": "ivan",
-       "player2_id": "ray",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "ivan",
-       "counted": true,
-       "player1_change": 25.66,
-       "player2_change": -25.66
-      },
-      {
-       "round": 1,
-       "player1_id": "nia",
-       "player2_id": "alice",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "alice",
-       "counted": true,
-       "player1_change": -27.6,
-       "player2_change": 27.6
-      },
-      {
-       "round": 1,
-       "player1_id": "max",
-       "player2_id": "bob",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "max",
-       "counted": true,
-       "player1_change": 23.51,
-       "player2_change": -23.51
-      },
-      {
-       "round": 1,
-       "player1_id": "fay",
+       "round": 2,
+       "player1_id": "bob",
        "player2_id": "dana",
        "player1_games": 2,
        "player2_games": 1,
-       "winner_id": "fay",
+       "winner_id": "bob",
        "counted": true,
-       "player1_change": 12.55,
-       "player2_change": -12.55
+       "player1_change": 12.5,
+       "player2_change": -12.5
       },
       {
-       "round": 1,
-       "player1_id": "oz",
+       "round": 2,
+       "player1_id": "gus",
+       "player2_id": "lee",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "lee",
+       "counted": true,
+       "player1_change": -11.6,
+       "player2_change": 11.6
+      },
+      {
+       "round": 2,
+       "player1_id": "zed",
+       "player2_id": "yara",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "zed",
+       "counted": true,
+       "player1_change": 25.9,
+       "player2_change": -25.9
+      },
+      {
+       "round": 2,
+       "player1_id": "ivan",
        "player2_id": "carl",
        "player1_games": 1,
        "player2_games": 2,
        "winner_id": "carl",
        "counted": true,
-       "player1_change": -11.04,
-       "player2_change": 11.04
+       "player1_change": -13.4,
+       "player2_change": 13.4
       },
       {
-       "round": 1,
-       "player1_id": "lee",
-       "player2_id": "kai",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "lee",
-       "counted": true,
-       "player1_change": 11.04,
-       "player2_change": -11.04
-      },
-      {
-       "round": 2,
-       "player1_id": "gus",
+       "round": 3,
+       "player1_id": "ray",
        "player2_id": "jo",
        "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 13.33,
+       "player2_change": -13.33
+      },
+      {
+       "round": 3,
+       "player1_id": "wes",
+       "player2_id": "hana",
+       "player1_games": 2,
        "player2_games": 0,
-       "winner_id": "gus",
+       "winner_id": "wes",
        "counted": true,
-       "player1_change": 24.64,
-       "player2_change": -24.64
+       "player1_change": 24.1,
+       "player2_change": -24.1
       },
       {
-       "round": 2,
-       "player1_id": "hana",
-       "player2_id": "ivan",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "hana",
-       "counted": true,
-       "player1_change": 13.42,
-       "player2_change": -13.42
-      },
-      {
-       "round": 2,
-       "player1_id": "alice",
-       "player2_id": "max",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "alice",
-       "counted": true,
-       "player1_change": 12.18,
-       "player2_change": -12.18
-      },
-      {
-       "round": 2,
-       "player1_id": "fay",
+       "round": 3,
+       "player1_id": "kai",
        "player2_id": "carl",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "kai",
+       "counted": true,
+       "player1_change": 12.56,
+       "player2_change": -12.56
+      },
+      {
+       "round": 3,
+       "player1_id": "lee",
+       "player2_id": "sam",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": -24.1,
+       "player2_change": 24.1
+      },
+      {
+       "round": 3,
+       "player1_id": "vic",
+       "player2_id": "fay",
        "player1_games": 1,
        "player2_games": 2,
-       "winner_id": "carl",
+       "winner_id": "fay",
        "counted": true,
-       "player1_change": -12.58,
-       "player2_change": 12.58
+       "player1_change": -11.6,
+       "player2_change": 11.6
+      },
+      {
+       "round": 3,
+       "player1_id": "bob",
+       "player2_id": "zed",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "zed",
+       "counted": true,
+       "player1_change": -24.94,
+       "player2_change": 24.94
+      },
+      {
+       "round": 3,
+       "player1_id": "ivan",
+       "player2_id": "dana",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "dana",
+       "counted": true,
+       "player1_change": -12.44,
+       "player2_change": 12.44
       },
       {
        "round": 3,
        "player1_id": "gus",
-       "player2_id": "hana",
-       "player1_games": 1,
+       "player2_id": "yara",
+       "player1_games": 0,
        "player2_games": 2,
-       "winner_id": "hana",
+       "winner_id": "yara",
        "counted": true,
-       "player1_change": -15.18,
-       "player2_change": 15.18
-      },
-      {
-       "round": 3,
-       "player1_id": "alice",
-       "player2_id": "carl",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "alice",
-       "counted": true,
-       "player1_change": 23.78,
-       "player2_change": -23.78
+       "player1_change": -25.13,
+       "player2_change": 25.13
       },
       {
        "round": 4,
-       "player1_id": "hana",
-       "player2_id": "alice",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "hana",
-       "counted": true,
-       "player1_change": 27.26,
-       "player2_change": -27.26
-      },
-      {
-       "round": 5,
-       "player1_id": "hana",
-       "player2_id": "lee",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "lee",
-       "counted": true,
-       "player1_change": -28.31,
-       "player2_change": 28.31
-      }
-     ]
-    },
-    {
-     "id": "ev-92149cc2f9",
-     "name": "AR Bey Weekly #3",
-     "date": "2026-04-01",
-     "num_players": 9,
-     "source": {
-      "type": "challonge",
-      "id": "5002",
-      "url": "https://challonge.com/arw2",
-      "tournament_type": null
-     },
-     "multiplier": 1.0,
-     "size_factor": 1.0,
-     "strength_factor": 1.0,
-     "points_tier": "Small",
-     "points_tier_first": 125.0,
-     "points_multiplier": 1.02,
-     "points_top_avg_rating": 510.3,
-     "placements": [
-      {
-       "player_id": "oz",
-       "placement": 1,
-       "points": 127.6
-      },
-      {
-       "player_id": "lee",
-       "placement": 2,
-       "points": 114.8
-      },
-      {
-       "player_id": "dana",
-       "placement": 3,
-       "points": 102.1
-      },
-      {
-       "player_id": "max",
-       "placement": 4,
-       "points": 89.3
-      },
-      {
-       "player_id": "carl",
-       "placement": 5,
-       "points": 70.2
-      },
-      {
-       "player_id": "eli",
-       "placement": 6,
-       "points": 70.2
-      },
-      {
-       "player_id": "nia",
-       "placement": 7,
-       "points": 70.2
-      },
-      {
-       "player_id": "quin",
-       "placement": 8,
-       "points": 70.2
-      },
-      {
-       "player_id": "alice",
-       "placement": 9,
-       "points": 51.0
-      }
-     ],
-     "matches": [
-      {
-       "round": 1,
-       "player1_id": "carl",
-       "player2_id": "alice",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "carl",
-       "counted": true,
-       "player1_change": 22.13,
-       "player2_change": -22.13
-      },
-      {
-       "round": 1,
-       "player1_id": "oz",
-       "player2_id": "quin",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "oz",
-       "counted": true,
-       "player1_change": 23.11,
-       "player2_change": -23.11
-      },
-      {
-       "round": 1,
-       "player1_id": "max",
-       "player2_id": "nia",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "max",
-       "counted": true,
-       "player1_change": 9.92,
-       "player2_change": -9.92
-      },
-      {
-       "round": 1,
-       "player1_id": "eli",
-       "player2_id": "dana",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "dana",
-       "counted": true,
-       "player1_change": -9.24,
-       "player2_change": 9.24
-      },
-      {
-       "round": 2,
-       "player1_id": "carl",
-       "player2_id": "oz",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "oz",
-       "counted": true,
-       "player1_change": -11.74,
-       "player2_change": 11.74
-      },
-      {
-       "round": 2,
-       "player1_id": "max",
-       "player2_id": "dana",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "dana",
-       "counted": true,
-       "player1_change": -11.37,
-       "player2_change": 11.37
-      },
-      {
-       "round": 3,
-       "player1_id": "oz",
-       "player2_id": "dana",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "oz",
-       "counted": true,
-       "player1_change": 10.33,
-       "player2_change": -10.33
-      },
-      {
-       "round": 4,
-       "player1_id": "oz",
-       "player2_id": "lee",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "oz",
-       "counted": true,
-       "player1_change": 11.47,
-       "player2_change": -11.47
-      }
-     ]
-    },
-    {
-     "id": "ev-b7683fc755",
-     "name": "AR Bey Weekly #4",
-     "date": "2026-05-01",
-     "num_players": 9,
-     "source": {
-      "type": "challonge",
-      "id": "5003",
-      "url": "https://challonge.com/arw3",
-      "tournament_type": null
-     },
-     "multiplier": 1.01,
-     "size_factor": 1.0,
-     "strength_factor": 1.01,
-     "points_tier": "Small",
-     "points_tier_first": 125.0,
-     "points_multiplier": 1.03,
-     "points_top_avg_rating": 514.9,
-     "placements": [
-      {
-       "player_id": "ivan",
-       "placement": 1,
-       "points": 128.7
-      },
-      {
-       "player_id": "carl",
-       "placement": 2,
-       "points": 115.9
-      },
-      {
-       "player_id": "quin",
-       "placement": 3,
-       "points": 103.0
-      },
-      {
-       "player_id": "ray",
-       "placement": 4,
-       "points": 90.1
-      },
-      {
-       "player_id": "alice",
-       "placement": 5,
-       "points": 70.8
-      },
-      {
-       "player_id": "oz",
-       "placement": 6,
-       "points": 70.8
-      },
-      {
-       "player_id": "lee",
-       "placement": 7,
-       "points": 70.8
-      },
-      {
-       "player_id": "max",
-       "placement": 8,
-       "points": 70.8
-      },
-      {
-       "player_id": "hana",
-       "placement": 9,
-       "points": 51.5
-      }
-     ],
-     "matches": [
-      {
-       "round": 1,
-       "player1_id": "hana",
-       "player2_id": "alice",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "alice",
-       "counted": true,
-       "player1_change": -21.08,
-       "player2_change": 21.08
-      },
-      {
-       "round": 1,
-       "player1_id": "max",
-       "player2_id": "carl",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "carl",
-       "counted": true,
-       "player1_change": -20.14,
-       "player2_change": 20.14
-      },
-      {
-       "round": 1,
-       "player1_id": "quin",
-       "player2_id": "lee",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "quin",
-       "counted": true,
-       "player1_change": 11.72,
-       "player2_change": -11.72
-      },
-      {
-       "round": 1,
-       "player1_id": "oz",
+       "player1_id": "wes",
        "player2_id": "ray",
        "player1_games": 0,
        "player2_games": 2,
        "winner_id": "ray",
        "counted": true,
-       "player1_change": -23.11,
-       "player2_change": 23.11
+       "player1_change": -27.5,
+       "player2_change": 27.5
       },
       {
-       "round": 2,
-       "player1_id": "alice",
-       "player2_id": "carl",
+       "round": 4,
+       "player1_id": "zed",
+       "player2_id": "jo",
        "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "jo",
+       "counted": true,
+       "player1_change": -25.12,
+       "player2_change": 25.12
+      },
+      {
+       "round": 4,
+       "player1_id": "fay",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": 11.67,
+       "player2_change": -11.67
+      },
+      {
+       "round": 4,
+       "player1_id": "hana",
+       "player2_id": "sam",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": -10.9,
+       "player2_change": 10.9
+      },
+      {
+       "round": 4,
+       "player1_id": "dana",
+       "player2_id": "vic",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "vic",
+       "counted": true,
+       "player1_change": -13.33,
+       "player2_change": 13.33
+      },
+      {
+       "round": 4,
+       "player1_id": "lee",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "lee",
+       "counted": true,
+       "player1_change": 25.0,
+       "player2_change": -25.0
+      },
+      {
+       "round": 4,
+       "player1_id": "yara",
+       "player2_id": "carl",
+       "player1_games": 1,
        "player2_games": 2,
        "winner_id": "carl",
        "counted": true,
-       "player1_change": -20.44,
-       "player2_change": 20.44
+       "player1_change": -13.28,
+       "player2_change": 13.28
       },
       {
-       "round": 2,
+       "round": 4,
+       "player1_id": "ivan",
+       "player2_id": "gus",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "gus",
+       "counted": true,
+       "player1_change": -26.68,
+       "player2_change": 26.68
+      }
+     ]
+    },
+    {
+     "id": "ev-sample1",
+     "name": "RVBA Kickoff",
+     "region": "RVBA",
+     "club_event_type": "1x",
+     "date": "2026-03-07",
+     "num_players": 19,
+     "source": {
+      "type": "challonge",
+      "id": "sample1",
+      "url": "",
+      "tournament_type": "swiss"
+     },
+     "multiplier": 1.27,
+     "size_factor": 1.25,
+     "strength_factor": 1.01,
+     "points_tier": "Average",
+     "points_tier_first": 156.2,
+     "points_multiplier": 1.03,
+     "points_top_avg_rating": 517.5,
+     "placements": [
+      {
+       "player_id": "ray",
+       "placement": 1,
+       "points": 161.7,
+       "club_id": "club-low-spin-club",
+       "club_tier": null,
+       "club_base_points": 6.0,
+       "club_multiplier": 1.0,
+       "club_points": 6.0
+      },
+      {
+       "player_id": "sam",
+       "placement": 2,
+       "points": 145.5,
+       "club_id": "club-team-thunder",
+       "club_tier": null,
+       "club_base_points": 5.0,
+       "club_multiplier": 1.0,
+       "club_points": 5.0
+      },
+      {
+       "player_id": "uma",
+       "placement": 3,
+       "points": 129.4,
+       "club_id": "club-vortex-crew",
+       "club_tier": null,
+       "club_base_points": 4.0,
+       "club_multiplier": 1.0,
+       "club_points": 4.0
+      },
+      {
+       "player_id": "nia",
+       "placement": 4,
+       "points": 113.2,
+       "club_id": "club-iron-tops",
+       "club_tier": null,
+       "club_base_points": 3.0,
+       "club_multiplier": 1.0,
+       "club_points": 3.0
+      },
+      {
+       "player_id": "hana",
+       "placement": 5,
+       "points": 88.9,
+       "club_id": "club-pocket-rockets",
+       "club_tier": null,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "carl",
+       "placement": 6,
+       "points": 88.9,
+       "club_id": "club-vortex-crew",
+       "club_tier": null,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "quin",
+       "placement": 7,
+       "points": 88.9,
+       "club_id": "club-pocket-rockets",
+       "club_tier": null,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "max",
+       "placement": 8,
+       "points": 88.9,
+       "club_id": "club-stadium-wolves",
+       "club_tier": null,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "tess",
+       "placement": 9,
+       "points": 64.7,
+       "club_id": "club-spin-kings",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "lee",
+       "placement": 10,
+       "points": 64.7,
+       "club_id": "club-vortex-crew",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "kai",
+       "placement": 11,
+       "points": 64.7,
+       "club_id": "club-spin-kings",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "gus",
+       "placement": 12,
+       "points": 64.7,
+       "club_id": "club-night-spinners",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "fay",
+       "placement": 13,
+       "points": 64.7,
+       "club_id": "club-blade-breakers",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "pat",
+       "placement": 14,
+       "points": 64.7,
+       "club_id": "club-night-spinners",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "bob",
+       "placement": 15,
+       "points": 64.7,
+       "club_id": "club-spin-kings",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "zed",
+       "placement": 16,
+       "points": 64.7,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "dana",
+       "placement": 17,
+       "points": 45.3,
+       "club_id": "club-stadium-wolves",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "yara",
+       "placement": 18,
+       "points": 45.3,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "vic",
+       "placement": 19,
+       "points": 45.3,
+       "club_id": "club-stadium-wolves",
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      }
+     ],
+     "matches": [
+      {
+       "round": 1,
        "player1_id": "quin",
-       "player2_id": "ray",
+       "player2_id": "zed",
        "player1_games": 2,
        "player2_games": 0,
        "winner_id": "quin",
        "counted": true,
-       "player1_change": 19.36,
-       "player2_change": -19.36
+       "player1_change": 25.38,
+       "player2_change": -25.38
       },
       {
-       "round": 3,
+       "round": 1,
+       "player1_id": "kai",
+       "player2_id": "max",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": -24.48,
+       "player2_change": 24.48
+      },
+      {
+       "round": 1,
        "player1_id": "carl",
-       "player2_id": "quin",
+       "player2_id": "lee",
        "player1_games": 2,
        "player2_games": 1,
        "winner_id": "carl",
        "counted": true,
-       "player1_change": 8.91,
-       "player2_change": -8.91
+       "player1_change": 13.46,
+       "player2_change": -13.46
+      },
+      {
+       "round": 1,
+       "player1_id": "nia",
+       "player2_id": "yara",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": 10.73,
+       "player2_change": -10.73
+      },
+      {
+       "round": 1,
+       "player1_id": "hana",
+       "player2_id": "tess",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "hana",
+       "counted": true,
+       "player1_change": 12.48,
+       "player2_change": -12.48
+      },
+      {
+       "round": 1,
+       "player1_id": "sam",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 23.63,
+       "player2_change": -23.63
+      },
+      {
+       "round": 1,
+       "player1_id": "uma",
+       "player2_id": "dana",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 23.44,
+       "player2_change": -23.44
+      },
+      {
+       "round": 1,
+       "player1_id": "gus",
+       "player2_id": "vic",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "gus",
+       "counted": true,
+       "player1_change": 27.09,
+       "player2_change": -27.09
+      },
+      {
+       "round": 1,
+       "player1_id": "ray",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 17.13,
+       "player2_change": -17.13
+      },
+      {
+       "round": 2,
+       "player1_id": "gus",
+       "player2_id": "nia",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": -11.3,
+       "player2_change": 11.3
+      },
+      {
+       "round": 2,
+       "player1_id": "carl",
+       "player2_id": "hana",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "hana",
+       "counted": true,
+       "player1_change": -24.42,
+       "player2_change": 24.42
+      },
+      {
+       "round": 2,
+       "player1_id": "uma",
+       "player2_id": "quin",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 12.81,
+       "player2_change": -12.81
+      },
+      {
+       "round": 2,
+       "player1_id": "ray",
+       "player2_id": "max",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 21.04,
+       "player2_change": -21.04
+      },
+      {
+       "round": 2,
+       "player1_id": "sam",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 20.25,
+       "player2_change": -20.25
+      },
+      {
+       "round": 2,
+       "player1_id": "yara",
+       "player2_id": "kai",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "kai",
+       "counted": true,
+       "player1_change": -25.24,
+       "player2_change": 25.24
+      },
+      {
+       "round": 2,
+       "player1_id": "vic",
+       "player2_id": "dana",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "dana",
+       "counted": true,
+       "player1_change": -13.5,
+       "player2_change": 13.5
+      },
+      {
+       "round": 2,
+       "player1_id": "zed",
+       "player2_id": "pat",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "zed",
+       "counted": true,
+       "player1_change": 27.12,
+       "player2_change": -27.12
+      },
+      {
+       "round": 2,
+       "player1_id": "lee",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "lee",
+       "counted": true,
+       "player1_change": 8.79,
+       "player2_change": -8.79
+      },
+      {
+       "round": 3,
+       "player1_id": "hana",
+       "player2_id": "uma",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -12.89,
+       "player2_change": 12.89
+      },
+      {
+       "round": 3,
+       "player1_id": "nia",
+       "player2_id": "ray",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": -19.4,
+       "player2_change": 19.4
+      },
+      {
+       "round": 3,
+       "player1_id": "sam",
+       "player2_id": "quin",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 7.08,
+       "player2_change": -7.08
+      },
+      {
+       "round": 3,
+       "player1_id": "carl",
+       "player2_id": "kai",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "kai",
+       "counted": true,
+       "player1_change": -24.53,
+       "player2_change": 24.53
+      },
+      {
+       "round": 3,
+       "player1_id": "dana",
+       "player2_id": "max",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": -9.81,
+       "player2_change": 9.81
+      },
+      {
+       "round": 3,
+       "player1_id": "lee",
+       "player2_id": "zed",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "lee",
+       "counted": true,
+       "player1_change": 13.18,
+       "player2_change": -13.18
+      },
+      {
+       "round": 3,
+       "player1_id": "gus",
+       "player2_id": "fay",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": -12.76,
+       "player2_change": 12.76
+      },
+      {
+       "round": 3,
+       "player1_id": "bob",
+       "player2_id": "yara",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "bob",
+       "counted": true,
+       "player1_change": 26.3,
+       "player2_change": -26.3
+      },
+      {
+       "round": 3,
+       "player1_id": "tess",
+       "player2_id": "pat",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": 24.26,
+       "player2_change": -24.26
+      },
+      {
+       "round": 4,
+       "player1_id": "ray",
+       "player2_id": "uma",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 19.93,
+       "player2_change": -19.93
+      },
+      {
+       "round": 4,
+       "player1_id": "sam",
+       "player2_id": "lee",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 18.98,
+       "player2_change": -18.98
+      },
+      {
+       "round": 4,
+       "player1_id": "max",
+       "player2_id": "nia",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": -13.44,
+       "player2_change": 13.44
+      },
+      {
+       "round": 4,
+       "player1_id": "kai",
+       "player2_id": "hana",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "hana",
+       "counted": true,
+       "player1_change": -24.39,
+       "player2_change": 24.39
+      },
+      {
+       "round": 4,
+       "player1_id": "quin",
+       "player2_id": "zed",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "quin",
+       "counted": true,
+       "player1_change": 11.48,
+       "player2_change": -11.48
+      },
+      {
+       "round": 4,
+       "player1_id": "gus",
+       "player2_id": "dana",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "gus",
+       "counted": true,
+       "player1_change": 11.67,
+       "player2_change": -11.67
       },
       {
        "round": 4,
        "player1_id": "carl",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 12.43,
+       "player2_change": -12.43
+      },
+      {
+       "round": 4,
+       "player1_id": "tess",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": 23.9,
+       "player2_change": -23.9
+      },
+      {
+       "round": 4,
+       "player1_id": "pat",
+       "player2_id": "yara",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "pat",
+       "counted": true,
+       "player1_change": 22.61,
+       "player2_change": -22.61
+      }
+     ]
+    },
+    {
+     "id": "ev-sample2",
+     "name": "RVBA Spring Showdown",
+     "region": "RVBA",
+     "club_event_type": "2x",
+     "date": "2026-04-04",
+     "num_players": 18,
+     "source": {
+      "type": "challonge",
+      "id": "sample2",
+      "url": "",
+      "tournament_type": "swiss"
+     },
+     "multiplier": 1.27,
+     "size_factor": 1.25,
+     "strength_factor": 1.02,
+     "points_tier": "Average",
+     "points_tier_first": 156.2,
+     "points_multiplier": 1.05,
+     "points_top_avg_rating": 524.7,
+     "placements": [
+      {
+       "player_id": "carl",
+       "placement": 1,
+       "points": 164.0,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 6.0,
+       "club_multiplier": 1.5,
+       "club_points": 9.0
+      },
+      {
+       "player_id": "uma",
+       "placement": 2,
+       "points": 147.6,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 5.0,
+       "club_multiplier": 1.5,
+       "club_points": 7.5
+      },
+      {
+       "player_id": "nia",
+       "placement": 3,
+       "points": 131.2,
+       "club_id": "club-iron-tops",
+       "club_tier": 2,
+       "club_base_points": 4.0,
+       "club_multiplier": 2.0,
+       "club_points": 8.0
+      },
+      {
+       "player_id": "sam",
+       "placement": 4,
+       "points": 114.8,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 3.0,
+       "club_multiplier": 1.5,
+       "club_points": 4.5
+      },
+      {
+       "player_id": "tess",
+       "placement": 5,
+       "points": 90.2,
+       "club_id": "club-spin-kings",
+       "club_tier": 2,
+       "club_base_points": 2.0,
+       "club_multiplier": 2.0,
+       "club_points": 4.0
+      },
+      {
+       "player_id": "xan",
+       "placement": 6,
+       "points": 90.2,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 2.0,
+       "club_multiplier": 2.0,
+       "club_points": 4.0
+      },
+      {
+       "player_id": "eli",
+       "placement": 7,
+       "points": 90.2,
+       "club_id": "club-iron-tops",
+       "club_tier": 2,
+       "club_base_points": 2.0,
+       "club_multiplier": 2.0,
+       "club_points": 4.0
+      },
+      {
+       "player_id": "fay",
+       "placement": 8,
+       "points": 90.2,
+       "club_id": "club-blade-breakers",
+       "club_tier": 3,
+       "club_base_points": 2.0,
+       "club_multiplier": 2.5,
+       "club_points": 5.0
+      },
+      {
+       "player_id": "alice",
+       "placement": 9,
+       "points": 65.6,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.5,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "lee",
+       "placement": 10,
+       "points": 65.6,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.5,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "dana",
+       "placement": 11,
+       "points": 65.6,
+       "club_id": "club-stadium-wolves",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "vic",
+       "placement": 12,
+       "points": 65.6,
+       "club_id": "club-stadium-wolves",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "bob",
+       "placement": 13,
+       "points": 65.6,
+       "club_id": "club-spin-kings",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "yara",
+       "placement": 14,
+       "points": 65.6,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "kai",
+       "placement": 15,
+       "points": 65.6,
+       "club_id": "club-spin-kings",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "gus",
+       "placement": 16,
+       "points": 65.6,
+       "club_id": "club-night-spinners",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "ivan",
+       "placement": 17,
+       "points": 45.9,
+       "club_id": "club-low-spin-club",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.5,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "oz",
+       "placement": 18,
+       "points": 45.9,
+       "club_id": "club-blade-breakers",
+       "club_tier": 3,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.5,
+       "club_points": 2.5
+      }
+     ],
+     "matches": [
+      {
+       "round": 1,
+       "player1_id": "carl",
+       "player2_id": "yara",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 19.84,
+       "player2_change": -19.84
+      },
+      {
+       "round": 1,
+       "player1_id": "bob",
+       "player2_id": "tess",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": -5.74,
+       "player2_change": 5.74
+      },
+      {
+       "round": 1,
+       "player1_id": "sam",
+       "player2_id": "eli",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 17.19,
+       "player2_change": -17.19
+      },
+      {
+       "round": 1,
+       "player1_id": "kai",
+       "player2_id": "dana",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "kai",
+       "counted": true,
+       "player1_change": 22.02,
+       "player2_change": -22.02
+      },
+      {
+       "round": 1,
+       "player1_id": "alice",
+       "player2_id": "oz",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "alice",
+       "counted": true,
+       "player1_change": 12.71,
+       "player2_change": -12.71
+      },
+      {
+       "round": 1,
+       "player1_id": "fay",
+       "player2_id": "ivan",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": 10.28,
+       "player2_change": -10.28
+      },
+      {
+       "round": 1,
+       "player1_id": "gus",
+       "player2_id": "uma",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -21.81,
+       "player2_change": 21.81
+      },
+      {
+       "round": 1,
+       "player1_id": "xan",
+       "player2_id": "lee",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 11.94,
+       "player2_change": -11.94
+      },
+      {
+       "round": 1,
+       "player1_id": "vic",
+       "player2_id": "nia",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": -20.54,
+       "player2_change": 20.54
+      },
+      {
+       "round": 2,
+       "player1_id": "carl",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 14.56,
+       "player2_change": -14.56
+      },
+      {
+       "round": 2,
+       "player1_id": "xan",
+       "player2_id": "tess",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 27.56,
+       "player2_change": -27.56
+      },
+      {
+       "round": 2,
+       "player1_id": "sam",
+       "player2_id": "uma",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -18.64,
+       "player2_change": 18.64
+      },
+      {
+       "round": 2,
+       "player1_id": "nia",
+       "player2_id": "alice",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": 10.96,
+       "player2_change": -10.96
+      },
+      {
+       "round": 2,
+       "player1_id": "fay",
+       "player2_id": "dana",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "dana",
+       "counted": true,
+       "player1_change": -29.61,
+       "player2_change": 29.61
+      },
+      {
+       "round": 2,
+       "player1_id": "vic",
+       "player2_id": "oz",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "vic",
+       "counted": true,
+       "player1_change": 16.99,
+       "player2_change": -16.99
+      },
+      {
+       "round": 2,
+       "player1_id": "eli",
+       "player2_id": "yara",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "eli",
+       "counted": true,
+       "player1_change": 4.65,
+       "player2_change": -4.65
+      },
+      {
+       "round": 2,
+       "player1_id": "bob",
+       "player2_id": "ivan",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "bob",
+       "counted": true,
+       "player1_change": 24.86,
+       "player2_change": -24.86
+      },
+      {
+       "round": 2,
+       "player1_id": "lee",
+       "player2_id": "gus",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "lee",
+       "counted": true,
+       "player1_change": 11.26,
+       "player2_change": -11.26
+      },
+      {
+       "round": 3,
+       "player1_id": "nia",
+       "player2_id": "xan",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": 24.82,
+       "player2_change": -24.82
+      },
+      {
+       "round": 3,
+       "player1_id": "carl",
+       "player2_id": "uma",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 14.16,
+       "player2_change": -17.7
+      },
+      {
+       "round": 3,
+       "player1_id": "dana",
+       "player2_id": "alice",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "dana",
+       "counted": true,
+       "player1_change": 23.32,
+       "player2_change": -29.15
+      },
+      {
+       "round": 3,
+       "player1_id": "fay",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": 12.95,
+       "player2_change": -12.95
+      },
+      {
+       "round": 3,
+       "player1_id": "sam",
+       "player2_id": "eli",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 3.02,
+       "player2_change": -3.77
+      },
+      {
+       "round": 3,
+       "player1_id": "lee",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "lee",
+       "counted": true,
+       "player1_change": 18.48,
+       "player2_change": -18.48
+      },
+      {
+       "round": 3,
+       "player1_id": "vic",
+       "player2_id": "tess",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": -7.74,
+       "player2_change": 7.74
+      },
+      {
+       "round": 3,
+       "player1_id": "yara",
+       "player2_id": "oz",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "yara",
+       "counted": true,
+       "player1_change": 16.19,
+       "player2_change": -20.24
+      },
+      {
+       "round": 3,
+       "player1_id": "gus",
+       "player2_id": "ivan",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "gus",
+       "counted": true,
+       "player1_change": 17.61,
+       "player2_change": -22.01
+      },
+      {
+       "round": 4,
+       "player1_id": "carl",
+       "player2_id": "nia",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 23.68,
+       "player2_change": -29.6
+      },
+      {
+       "round": 4,
+       "player1_id": "sam",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 11.76,
+       "player2_change": -11.76
+      },
+      {
+       "round": 4,
+       "player1_id": "uma",
+       "player2_id": "lee",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 9.46,
+       "player2_change": -7.57
+      },
+      {
+       "round": 4,
+       "player1_id": "dana",
+       "player2_id": "tess",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": -7.37,
+       "player2_change": 9.22
+      },
+      {
+       "round": 4,
+       "player1_id": "xan",
+       "player2_id": "yara",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 3.34,
+       "player2_change": -2.67
+      },
+      {
+       "round": 4,
+       "player1_id": "eli",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "eli",
+       "counted": true,
+       "player1_change": 25.42,
+       "player2_change": -20.34
+      },
+      {
+       "round": 4,
+       "player1_id": "alice",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "alice",
+       "counted": true,
+       "player1_change": 10.23,
+       "player2_change": -8.18
+      },
+      {
+       "round": 4,
+       "player1_id": "gus",
+       "player2_id": "vic",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "vic",
+       "counted": true,
+       "player1_change": -11.73,
+       "player2_change": 14.67
+      },
+      {
+       "round": 4,
+       "player1_id": "oz",
        "player2_id": "ivan",
        "player1_games": 0,
        "player2_games": 2,
        "winner_id": "ivan",
        "counted": true,
-       "player1_change": -18.77,
-       "player2_change": 23.46
+       "player1_change": -30.62,
+       "player2_change": 30.62
+      }
+     ]
+    },
+    {
+     "id": "ev-sample3",
+     "name": "NWAX Weekly #2",
+     "region": "NWAX",
+     "club_event_type": null,
+     "date": "2026-05-02",
+     "num_players": 14,
+     "source": {
+      "type": "challonge",
+      "id": "sample3",
+      "url": "",
+      "tournament_type": "swiss"
+     },
+     "multiplier": 1.03,
+     "size_factor": 1.0,
+     "strength_factor": 1.03,
+     "points_tier": "Small",
+     "points_tier_first": 125.0,
+     "points_multiplier": 1.07,
+     "points_top_avg_rating": 537.5,
+     "placements": [
+      {
+       "player_id": "uma",
+       "placement": 1,
+       "points": 134.4
+      },
+      {
+       "player_id": "wes",
+       "placement": 2,
+       "points": 120.9
+      },
+      {
+       "player_id": "nia",
+       "placement": 3,
+       "points": 107.5
+      },
+      {
+       "player_id": "jo",
+       "placement": 4,
+       "points": 94.1
+      },
+      {
+       "player_id": "max",
+       "placement": 5,
+       "points": 73.9
+      },
+      {
+       "player_id": "tess",
+       "placement": 6,
+       "points": 73.9
+      },
+      {
+       "player_id": "xan",
+       "placement": 7,
+       "points": 73.9
+      },
+      {
+       "player_id": "pat",
+       "placement": 8,
+       "points": 73.9
+      },
+      {
+       "player_id": "gus",
+       "placement": 9,
+       "points": 53.7
+      },
+      {
+       "player_id": "hana",
+       "placement": 10,
+       "points": 53.7
+      },
+      {
+       "player_id": "zed",
+       "placement": 11,
+       "points": 53.7
+      },
+      {
+       "player_id": "vic",
+       "placement": 12,
+       "points": 53.7
+      },
+      {
+       "player_id": "ivan",
+       "placement": 13,
+       "points": 53.7
+      },
+      {
+       "player_id": "kai",
+       "placement": 14,
+       "points": 53.7
+      }
+     ],
+     "matches": [
+      {
+       "round": 1,
+       "player1_id": "kai",
+       "player2_id": "pat",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "pat",
+       "counted": true,
+       "player1_change": -16.07,
+       "player2_change": 20.09
+      },
+      {
+       "round": 1,
+       "player1_id": "xan",
+       "player2_id": "tess",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 11.03,
+       "player2_change": -11.03
+      },
+      {
+       "round": 1,
+       "player1_id": "max",
+       "player2_id": "vic",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "vic",
+       "counted": true,
+       "player1_change": -23.36,
+       "player2_change": 18.69
+      },
+      {
+       "round": 1,
+       "player1_id": "uma",
+       "player2_id": "jo",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 19.83,
+       "player2_change": -19.83
+      },
+      {
+       "round": 1,
+       "player1_id": "zed",
+       "player2_id": "ivan",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "ivan",
+       "counted": true,
+       "player1_change": -14.32,
+       "player2_change": 14.32
+      },
+      {
+       "round": 1,
+       "player1_id": "gus",
+       "player2_id": "nia",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": -12.26,
+       "player2_change": 15.32
+      },
+      {
+       "round": 1,
+       "player1_id": "hana",
+       "player2_id": "wes",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": -10.53,
+       "player2_change": 10.53
+      },
+      {
+       "round": 2,
+       "player1_id": "ivan",
+       "player2_id": "uma",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -1.5,
+       "player2_change": 2.0
+      },
+      {
+       "round": 2,
+       "player1_id": "xan",
+       "player2_id": "pat",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "pat",
+       "counted": true,
+       "player1_change": -22.77,
+       "player2_change": 22.77
+      },
+      {
+       "round": 2,
+       "player1_id": "nia",
+       "player2_id": "vic",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": 15.49,
+       "player2_change": -12.39
+      },
+      {
+       "round": 2,
+       "player1_id": "wes",
+       "player2_id": "tess",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": 8.07,
+       "player2_change": -8.07
+      },
+      {
+       "round": 2,
+       "player1_id": "zed",
+       "player2_id": "max",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": -19.78,
+       "player2_change": 19.78
+      },
+      {
+       "round": 2,
+       "player1_id": "jo",
+       "player2_id": "hana",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "jo",
+       "counted": true,
+       "player1_change": 21.2,
+       "player2_change": -21.2
+      },
+      {
+       "round": 2,
+       "player1_id": "gus",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "gus",
+       "counted": true,
+       "player1_change": 16.78,
+       "player2_change": -16.78
+      },
+      {
+       "round": 3,
+       "player1_id": "wes",
+       "player2_id": "nia",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": -20.05,
+       "player2_change": 16.04
+      },
+      {
+       "round": 3,
+       "player1_id": "pat",
+       "player2_id": "uma",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -16.51,
+       "player2_change": 13.21
+      },
+      {
+       "round": 3,
+       "player1_id": "max",
+       "player2_id": "gus",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": 7.96,
+       "player2_change": -6.37
+      },
+      {
+       "round": 3,
+       "player1_id": "ivan",
+       "player2_id": "jo",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "jo",
+       "counted": true,
+       "player1_change": -2.37,
+       "player2_change": 2.96
+      },
+      {
+       "round": 3,
+       "player1_id": "vic",
+       "player2_id": "xan",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": -5.96,
+       "player2_change": 7.46
+      },
+      {
+       "round": 3,
+       "player1_id": "zed",
+       "player2_id": "hana",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "hana",
+       "counted": true,
+       "player1_change": -12.92,
+       "player2_change": 12.92
+      },
+      {
+       "round": 3,
+       "player1_id": "kai",
+       "player2_id": "tess",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": -4.45,
+       "player2_change": 5.56
+      },
+      {
+       "round": 4,
+       "player1_id": "nia",
+       "player2_id": "uma",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -16.12,
+       "player2_change": 16.12
+      },
+      {
+       "round": 4,
+       "player1_id": "xan",
+       "player2_id": "max",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": -21.11,
+       "player2_change": 21.11
+      },
+      {
+       "round": 4,
+       "player1_id": "wes",
+       "player2_id": "pat",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": 7.48,
+       "player2_change": -7.48
+      },
+      {
+       "round": 4,
+       "player1_id": "jo",
+       "player2_id": "ivan",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "jo",
+       "counted": true,
+       "player1_change": 12.96,
+       "player2_change": -10.37
+      },
+      {
+       "round": 4,
+       "player1_id": "vic",
+       "player2_id": "tess",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": -13.4,
+       "player2_change": 13.4
+      },
+      {
+       "round": 4,
+       "player1_id": "hana",
+       "player2_id": "gus",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "gus",
+       "counted": true,
+       "player1_change": -12.01,
+       "player2_change": 12.01
+      },
+      {
+       "round": 4,
+       "player1_id": "zed",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "zed",
+       "counted": true,
+       "player1_change": 16.22,
+       "player2_change": -16.22
+      }
+     ]
+    },
+    {
+     "id": "ev-sample4",
+     "name": "RVBA Silly Saturday",
+     "region": "RVBA",
+     "club_event_type": "silly",
+     "date": "2026-06-06",
+     "num_players": 17,
+     "source": {
+      "type": "challonge",
+      "id": "sample4",
+      "url": "",
+      "tournament_type": "swiss"
+     },
+     "multiplier": 1.3,
+     "size_factor": 1.25,
+     "strength_factor": 1.04,
+     "points_tier": "Average",
+     "points_tier_first": 156.2,
+     "points_multiplier": 1.12,
+     "points_top_avg_rating": 560.8,
+     "placements": [
+      {
+       "player_id": "uma",
+       "placement": 1,
+       "points": 175.3,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 3.5,
+       "club_multiplier": 1.0,
+       "club_points": 3.5
+      },
+      {
+       "player_id": "ray",
+       "placement": 2,
+       "points": 157.7,
+       "club_id": "club-low-spin-club",
+       "club_tier": 2,
+       "club_base_points": 3.0,
+       "club_multiplier": 1.0,
+       "club_points": 3.0
+      },
+      {
+       "player_id": "nia",
+       "placement": 3,
+       "points": 140.2,
+       "club_id": "club-iron-tops",
+       "club_tier": 1,
+       "club_base_points": 2.5,
+       "club_multiplier": 1.0,
+       "club_points": 2.5
+      },
+      {
+       "player_id": "fay",
+       "placement": 4,
+       "points": 122.7,
+       "club_id": "club-blade-breakers",
+       "club_tier": 2,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "xan",
+       "placement": 5,
+       "points": 96.4,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 1.5,
+       "club_multiplier": 1.0,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "carl",
+       "placement": 6,
+       "points": 96.4,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 1.5,
+       "club_multiplier": 1.0,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "quin",
+       "placement": 7,
+       "points": 96.4,
+       "club_id": "club-pocket-rockets",
+       "club_tier": 2,
+       "club_base_points": 1.5,
+       "club_multiplier": 1.0,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "eli",
+       "placement": 8,
+       "points": 96.4,
+       "club_id": "club-iron-tops",
+       "club_tier": 1,
+       "club_base_points": 1.5,
+       "club_multiplier": 1.0,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "jo",
+       "placement": 9,
+       "points": 70.1,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "alice",
+       "placement": 10,
+       "points": 70.1,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "kai",
+       "placement": 11,
+       "points": 70.1,
+       "club_id": "club-spin-kings",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "max",
+       "placement": 12,
+       "points": 70.1,
+       "club_id": "club-stadium-wolves",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "bob",
+       "placement": 13,
+       "points": 70.1,
+       "club_id": "club-spin-kings",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "oz",
+       "placement": 14,
+       "points": 70.1,
+       "club_id": "club-blade-breakers",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "lee",
+       "placement": 15,
+       "points": 70.1,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "gus",
+       "placement": 16,
+       "points": 70.1,
+       "club_id": "club-night-spinners",
+       "club_tier": 3,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "vic",
+       "placement": 17,
+       "points": 49.1,
+       "club_id": "club-stadium-wolves",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      }
+     ],
+     "matches": [
+      {
+       "round": 1,
+       "player1_id": "ray",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 2.0,
+       "player2_change": 1.83
+      },
+      {
+       "round": 1,
+       "player1_id": "uma",
+       "player2_id": "alice",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 13.4,
+       "player2_change": -16.75
+      },
+      {
+       "round": 1,
+       "player1_id": "oz",
+       "player2_id": "gus",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "oz",
+       "counted": true,
+       "player1_change": 29.28,
+       "player2_change": -23.42
+      },
+      {
+       "round": 1,
+       "player1_id": "bob",
+       "player2_id": "nia",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": -2.29,
+       "player2_change": 2.29
+      },
+      {
+       "round": 1,
+       "player1_id": "carl",
+       "player2_id": "lee",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 18.54,
+       "player2_change": -18.54
+      },
+      {
+       "round": 1,
+       "player1_id": "vic",
+       "player2_id": "jo",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "jo",
+       "counted": true,
+       "player1_change": -3.09,
+       "player2_change": 3.87
+      },
+      {
+       "round": 1,
+       "player1_id": "max",
+       "player2_id": "eli",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": 24.84,
+       "player2_change": -24.84
+      },
+      {
+       "round": 1,
+       "player1_id": "xan",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 9.86,
+       "player2_change": -7.88
+      },
+      {
+       "round": 2,
+       "player1_id": "jo",
+       "player2_id": "xan",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "jo",
+       "counted": true,
+       "player1_change": 8.0,
+       "player2_change": -8.0
+      },
+      {
+       "round": 2,
+       "player1_id": "max",
+       "player2_id": "carl",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": -25.55,
+       "player2_change": 20.44
+      },
+      {
+       "round": 2,
+       "player1_id": "uma",
+       "player2_id": "ray",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 11.64,
+       "player2_change": -14.54
+      },
+      {
+       "round": 2,
+       "player1_id": "nia",
+       "player2_id": "oz",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": 13.54,
+       "player2_change": -16.93
+      },
+      {
+       "round": 2,
+       "player1_id": "lee",
+       "player2_id": "alice",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "alice",
+       "counted": true,
+       "player1_change": -21.75,
+       "player2_change": 27.19
+      },
+      {
+       "round": 2,
+       "player1_id": "vic",
+       "player2_id": "eli",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "eli",
+       "counted": true,
+       "player1_change": -7.54,
+       "player2_change": 9.42
+      },
+      {
+       "round": 2,
+       "player1_id": "fay",
+       "player2_id": "gus",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": 10.24,
+       "player2_change": -10.24
+      },
+      {
+       "round": 2,
+       "player1_id": "quin",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "quin",
+       "counted": true,
+       "player1_change": 19.54,
+       "player2_change": -15.63
+      },
+      {
+       "round": 3,
+       "player1_id": "carl",
+       "player2_id": "nia",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "nia",
+       "counted": true,
+       "player1_change": -20.12,
+       "player2_change": 20.12
+      },
+      {
+       "round": 3,
+       "player1_id": "uma",
+       "player2_id": "jo",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 17.33,
+       "player2_change": -17.33
+      },
+      {
+       "round": 3,
+       "player1_id": "xan",
+       "player2_id": "max",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 22.65,
+       "player2_change": -22.65
+      },
+      {
+       "round": 3,
+       "player1_id": "alice",
+       "player2_id": "oz",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "alice",
+       "counted": true,
+       "player1_change": 21.49,
+       "player2_change": -21.49
+      },
+      {
+       "round": 3,
+       "player1_id": "quin",
+       "player2_id": "fay",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": -32.24,
+       "player2_change": 25.79
+      },
+      {
+       "round": 3,
+       "player1_id": "eli",
+       "player2_id": "ray",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": -16.22,
+       "player2_change": 12.97
+      },
+      {
+       "round": 3,
+       "player1_id": "lee",
+       "player2_id": "bob",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "bob",
+       "counted": true,
+       "player1_change": -23.64,
+       "player2_change": 23.64
+      },
+      {
+       "round": 3,
+       "player1_id": "kai",
+       "player2_id": "gus",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "kai",
+       "counted": true,
+       "player1_change": 11.45,
+       "player2_change": -11.45
+      },
+      {
+       "round": 4,
+       "player1_id": "uma",
+       "player2_id": "nia",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 18.13,
+       "player2_change": -18.13
+      },
+      {
+       "round": 4,
+       "player1_id": "ray",
+       "player2_id": "carl",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 15.7,
+       "player2_change": -15.7
+      },
+      {
+       "round": 4,
+       "player1_id": "alice",
+       "player2_id": "xan",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": -12.85,
+       "player2_change": 10.28
+      },
+      {
+       "round": 4,
+       "player1_id": "fay",
+       "player2_id": "jo",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": 25.72,
+       "player2_change": -25.72
+      },
+      {
+       "round": 4,
+       "player1_id": "max",
+       "player2_id": "quin",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "quin",
+       "counted": true,
+       "player1_change": -10.28,
+       "player2_change": 12.85
+      },
+      {
+       "round": 4,
+       "player1_id": "oz",
+       "player2_id": "kai",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "kai",
+       "counted": true,
+       "player1_change": -12.06,
+       "player2_change": 9.65
+      },
+      {
+       "round": 4,
+       "player1_id": "eli",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "eli",
+       "counted": true,
+       "player1_change": 9.95,
+       "player2_change": -7.96
+      },
+      {
+       "round": 4,
+       "player1_id": "lee",
+       "player2_id": "gus",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "lee",
+       "counted": true,
+       "player1_change": 19.74,
+       "player2_change": -19.74
+      }
+     ]
+    },
+    {
+     "id": "ev-sample5",
+     "name": "RVBA Summer Clash",
+     "region": "RVBA",
+     "club_event_type": "1x",
+     "date": "2026-07-11",
+     "num_players": 18,
+     "source": {
+      "type": "challonge",
+      "id": "sample5",
+      "url": "",
+      "tournament_type": "swiss"
+     },
+     "multiplier": 1.32,
+     "size_factor": 1.25,
+     "strength_factor": 1.05,
+     "points_tier": "Average",
+     "points_tier_first": 156.2,
+     "points_multiplier": 1.13,
+     "points_top_avg_rating": 563.5,
+     "placements": [
+      {
+       "player_id": "uma",
+       "placement": 1,
+       "points": 176.1,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 6.0,
+       "club_multiplier": 1.0,
+       "club_points": 6.0
+      },
+      {
+       "player_id": "carl",
+       "placement": 2,
+       "points": 158.5,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 5.0,
+       "club_multiplier": 1.0,
+       "club_points": 5.0
+      },
+      {
+       "player_id": "wes",
+       "placement": 3,
+       "points": 140.9,
+       "club_id": "club-iron-tops",
+       "club_tier": 1,
+       "club_base_points": 4.0,
+       "club_multiplier": 1.0,
+       "club_points": 4.0
+      },
+      {
+       "player_id": "quin",
+       "placement": 4,
+       "points": 123.3,
+       "club_id": "club-pocket-rockets",
+       "club_tier": 2,
+       "club_base_points": 3.0,
+       "club_multiplier": 1.25,
+       "club_points": 3.75
+      },
+      {
+       "player_id": "sam",
+       "placement": 5,
+       "points": 96.8,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "xan",
+       "placement": 6,
+       "points": 96.8,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "eli",
+       "placement": 7,
+       "points": 96.8,
+       "club_id": "club-iron-tops",
+       "club_tier": 1,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "max",
+       "placement": 8,
+       "points": 96.8,
+       "club_id": "club-stadium-wolves",
+       "club_tier": 2,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.25,
+       "club_points": 2.5
+      },
+      {
+       "player_id": "alice",
+       "placement": 9,
+       "points": 70.4,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "bob",
+       "placement": 10,
+       "points": 70.4,
+       "club_id": "club-spin-kings",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "oz",
+       "placement": 11,
+       "points": 70.4,
+       "club_id": "club-blade-breakers",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.25,
+       "club_points": 1.25
+      },
+      {
+       "player_id": "gus",
+       "placement": 12,
+       "points": 70.4,
+       "club_id": "club-night-spinners",
+       "club_tier": 3,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.5,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "tess",
+       "placement": 13,
+       "points": 70.4,
+       "club_id": "club-spin-kings",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "fay",
+       "placement": 14,
+       "points": 70.4,
+       "club_id": "club-blade-breakers",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.25,
+       "club_points": 1.25
+      },
+      {
+       "player_id": "lee",
+       "placement": 15,
+       "points": 70.4,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "kai",
+       "placement": 16,
+       "points": 70.4,
+       "club_id": "club-spin-kings",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "jo",
+       "placement": 17,
+       "points": 49.3,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
+      },
+      {
+       "player_id": "dana",
+       "placement": 18,
+       "points": 49.3,
+       "club_id": "club-stadium-wolves",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.25,
+       "club_points": 1.25
+      }
+     ],
+     "matches": [
+      {
+       "round": 1,
+       "player1_id": "xan",
+       "player2_id": "oz",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 13.57,
+       "player2_change": -16.96
+      },
+      {
+       "round": 1,
+       "player1_id": "tess",
+       "player2_id": "sam",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": -4.67,
+       "player2_change": 4.67
+      },
+      {
+       "round": 1,
+       "player1_id": "carl",
+       "player2_id": "lee",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 5.43,
+       "player2_change": -5.43
+      },
+      {
+       "round": 1,
+       "player1_id": "wes",
+       "player2_id": "quin",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": 10.48,
+       "player2_change": -10.48
+      },
+      {
+       "round": 1,
+       "player1_id": "max",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": 11.27,
+       "player2_change": -11.27
+      },
+      {
+       "round": 1,
+       "player1_id": "jo",
+       "player2_id": "uma",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -13.12,
+       "player2_change": 13.12
+      },
+      {
+       "round": 1,
+       "player1_id": "dana",
+       "player2_id": "eli",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "eli",
+       "counted": true,
+       "player1_change": -19.77,
+       "player2_change": 24.71
+      },
+      {
+       "round": 1,
+       "player1_id": "alice",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "alice",
+       "counted": true,
+       "player1_change": 7.66,
+       "player2_change": -6.13
+      },
+      {
+       "round": 1,
+       "player1_id": "kai",
+       "player2_id": "gus",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "gus",
+       "counted": true,
+       "player1_change": -12.65,
+       "player2_change": 12.65
+      },
+      {
+       "round": 2,
+       "player1_id": "eli",
+       "player2_id": "uma",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -14.13,
+       "player2_change": 11.31
+      },
+      {
+       "round": 2,
+       "player1_id": "max",
+       "player2_id": "carl",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": -7.88,
+       "player2_change": 7.88
+      },
+      {
+       "round": 2,
+       "player1_id": "sam",
+       "player2_id": "wes",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 16.78,
+       "player2_change": -20.98
+      },
+      {
+       "round": 2,
+       "player1_id": "xan",
+       "player2_id": "gus",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 13.49,
+       "player2_change": -13.49
+      },
+      {
+       "round": 2,
+       "player1_id": "alice",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "alice",
+       "counted": true,
+       "player1_change": 25.04,
+       "player2_change": -20.03
+      },
+      {
+       "round": 2,
+       "player1_id": "tess",
+       "player2_id": "lee",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "lee",
+       "counted": true,
+       "player1_change": -15.05,
+       "player2_change": 15.05
+      },
+      {
+       "round": 2,
+       "player1_id": "jo",
+       "player2_id": "bob",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "bob",
+       "counted": true,
+       "player1_change": -26.96,
+       "player2_change": 26.96
+      },
+      {
+       "round": 2,
+       "player1_id": "oz",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "oz",
+       "counted": true,
+       "player1_change": 29.25,
+       "player2_change": -23.4
+      },
+      {
+       "round": 2,
+       "player1_id": "dana",
+       "player2_id": "quin",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "quin",
+       "counted": true,
+       "player1_change": -6.91,
+       "player2_change": 8.64
+      },
+      {
+       "round": 3,
+       "player1_id": "xan",
+       "player2_id": "alice",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 19.85,
+       "player2_change": -19.85
+      },
+      {
+       "round": 3,
+       "player1_id": "sam",
+       "player2_id": "uma",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": -7.74,
+       "player2_change": 7.74
+      },
+      {
+       "round": 3,
+       "player1_id": "carl",
+       "player2_id": "lee",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 15.74,
+       "player2_change": -15.74
+      },
+      {
+       "round": 3,
+       "player1_id": "gus",
+       "player2_id": "eli",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "eli",
+       "counted": true,
+       "player1_change": -4.57,
+       "player2_change": 4.57
+      },
+      {
+       "round": 3,
+       "player1_id": "max",
+       "player2_id": "wes",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": -7.69,
+       "player2_change": 7.69
+      },
+      {
+       "round": 3,
+       "player1_id": "oz",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "oz",
+       "counted": true,
+       "player1_change": 12.85,
+       "player2_change": -12.85
+      },
+      {
+       "round": 3,
+       "player1_id": "quin",
+       "player2_id": "kai",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "quin",
+       "counted": true,
+       "player1_change": 17.67,
+       "player2_change": -14.14
+      },
+      {
+       "round": 3,
+       "player1_id": "dana",
+       "player2_id": "tess",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": -16.78,
+       "player2_change": 16.78
+      },
+      {
+       "round": 3,
+       "player1_id": "jo",
+       "player2_id": "fay",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": -11.89,
+       "player2_change": 11.89
+      },
+      {
+       "round": 4,
+       "player1_id": "uma",
+       "player2_id": "xan",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 13.47,
+       "player2_change": -13.47
+      },
+      {
+       "round": 4,
+       "player1_id": "carl",
+       "player2_id": "oz",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "carl",
+       "counted": true,
+       "player1_change": 12.63,
+       "player2_change": -12.63
+      },
+      {
+       "round": 4,
+       "player1_id": "eli",
+       "player2_id": "wes",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": -7.68,
+       "player2_change": 7.68
+      },
+      {
+       "round": 4,
+       "player1_id": "alice",
+       "player2_id": "quin",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "quin",
+       "counted": true,
+       "player1_change": -19.95,
+       "player2_change": 19.95
+      },
+      {
+       "round": 4,
+       "player1_id": "sam",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 12.04,
+       "player2_change": -12.04
+      },
+      {
+       "round": 4,
+       "player1_id": "gus",
+       "player2_id": "lee",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "gus",
+       "counted": true,
+       "player1_change": 13.96,
+       "player2_change": -13.96
+      },
+      {
+       "round": 4,
+       "player1_id": "tess",
+       "player2_id": "bob",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "bob",
+       "counted": true,
+       "player1_change": -26.47,
+       "player2_change": 26.47
+      },
+      {
+       "round": 4,
+       "player1_id": "max",
+       "player2_id": "jo",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": 10.29,
+       "player2_change": -10.29
+      },
+      {
+       "round": 4,
+       "player1_id": "dana",
+       "player2_id": "kai",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "kai",
+       "counted": true,
+       "player1_change": -12.94,
+       "player2_change": 12.94
+      }
+     ]
+    },
+    {
+     "id": "ev-sample6",
+     "name": "RVBA Championship",
+     "region": "RVBA",
+     "club_event_type": "2x",
+     "date": "2026-08-08",
+     "num_players": 15,
+     "source": {
+      "type": "challonge",
+      "id": "sample6",
+      "url": "",
+      "tournament_type": "swiss"
+     },
+     "multiplier": 1.07,
+     "size_factor": 1.0,
+     "strength_factor": 1.07,
+     "points_tier": "Small",
+     "points_tier_first": 125.0,
+     "points_multiplier": 1.17,
+     "points_top_avg_rating": 584.0,
+     "placements": [
+      {
+       "player_id": "wes",
+       "placement": 1,
+       "points": 146.0,
+       "club_id": "club-iron-tops",
+       "club_tier": 1,
+       "club_base_points": 6.0,
+       "club_multiplier": 1.5,
+       "club_points": 9.0
+      },
+      {
+       "player_id": "uma",
+       "placement": 2,
+       "points": 131.4,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
+       "club_base_points": 5.0,
+       "club_multiplier": 1.5,
+       "club_points": 7.5
+      },
+      {
+       "player_id": "ray",
+       "placement": 3,
+       "points": 116.8,
+       "club_id": "club-low-spin-club",
+       "club_tier": 2,
+       "club_base_points": 4.0,
+       "club_multiplier": 2.0,
+       "club_points": 8.0
+      },
+      {
+       "player_id": "max",
+       "placement": 4,
+       "points": 102.2,
+       "club_id": "club-stadium-wolves",
+       "club_tier": 2,
+       "club_base_points": 3.0,
+       "club_multiplier": 2.0,
+       "club_points": 6.0
+      },
+      {
+       "player_id": "sam",
+       "placement": 5,
+       "points": 80.3,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.5,
+       "club_points": 3.0
+      },
+      {
+       "player_id": "hana",
+       "placement": 6,
+       "points": 80.3,
+       "club_id": "club-pocket-rockets",
+       "club_tier": 2,
+       "club_base_points": 2.0,
+       "club_multiplier": 2.0,
+       "club_points": 4.0
+      },
+      {
+       "player_id": "fay",
+       "placement": 7,
+       "points": 80.3,
+       "club_id": "club-blade-breakers",
+       "club_tier": 2,
+       "club_base_points": 2.0,
+       "club_multiplier": 2.0,
+       "club_points": 4.0
+      },
+      {
+       "player_id": "alice",
+       "placement": 8,
+       "points": 80.3,
+       "club_id": "club-team-thunder",
+       "club_tier": 1,
+       "club_base_points": 2.0,
+       "club_multiplier": 1.5,
+       "club_points": 3.0
+      },
+      {
+       "player_id": "xan",
+       "placement": 9,
+       "points": 58.4,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "oz",
+       "placement": 10,
+       "points": 58.4,
+       "club_id": "club-blade-breakers",
+       "club_tier": 2,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "tess",
+       "placement": 11,
+       "points": 58.4,
+       "club_id": "club-spin-kings",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.5,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "pat",
+       "placement": 12,
+       "points": 58.4,
+       "club_id": "club-night-spinners",
+       "club_tier": 3,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.5,
+       "club_points": 2.5
+      },
+      {
+       "player_id": "yara",
+       "placement": 13,
+       "points": 58.4,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      },
+      {
+       "player_id": "bob",
+       "placement": 14,
+       "points": 58.4,
+       "club_id": "club-spin-kings",
+       "club_tier": 1,
+       "club_base_points": 1.0,
+       "club_multiplier": 1.5,
+       "club_points": 1.5
+      },
+      {
+       "player_id": "zed",
+       "placement": 15,
+       "points": 58.4,
+       "club_id": null,
+       "club_tier": null,
+       "club_base_points": 1.0,
+       "club_multiplier": 2.0,
+       "club_points": 2.0
+      }
+     ],
+     "matches": [
+      {
+       "round": 1,
+       "player1_id": "wes",
+       "player2_id": "bob",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": 4.01,
+       "player2_change": -4.01
+      },
+      {
+       "round": 1,
+       "player1_id": "xan",
+       "player2_id": "zed",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 3.15,
+       "player2_change": -3.15
+      },
+      {
+       "round": 1,
+       "player1_id": "uma",
+       "player2_id": "sam",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 5.5,
+       "player2_change": -5.5
+      },
+      {
+       "round": 1,
+       "player1_id": "ray",
+       "player2_id": "fay",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 2.0,
+       "player2_change": -0.11
+      },
+      {
+       "round": 1,
+       "player1_id": "hana",
+       "player2_id": "oz",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "hana",
+       "counted": true,
+       "player1_change": 3.35,
+       "player2_change": -3.35
+      },
+      {
+       "round": 1,
+       "player1_id": "yara",
+       "player2_id": "max",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": -2.87,
+       "player2_change": 2.87
+      },
+      {
+       "round": 1,
+       "player1_id": "alice",
+       "player2_id": "pat",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "alice",
+       "counted": true,
+       "player1_change": 8.34,
+       "player2_change": -10.43
+      },
+      {
+       "round": 2,
+       "player1_id": "xan",
+       "player2_id": "hana",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "xan",
+       "counted": true,
+       "player1_change": 6.58,
+       "player2_change": -6.58
+      },
+      {
+       "round": 2,
+       "player1_id": "uma",
+       "player2_id": "ray",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": -20.18,
+       "player2_change": 20.18
+      },
+      {
+       "round": 2,
+       "player1_id": "max",
+       "player2_id": "wes",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": -14.17,
+       "player2_change": 14.17
+      },
+      {
+       "round": 2,
+       "player1_id": "alice",
+       "player2_id": "sam",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": -10.3,
+       "player2_change": 10.3
+      },
+      {
+       "round": 2,
+       "player1_id": "yara",
+       "player2_id": "oz",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "oz",
+       "counted": true,
+       "player1_change": -15.55,
+       "player2_change": 15.55
+      },
+      {
+       "round": 2,
+       "player1_id": "fay",
+       "player2_id": "tess",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "tess",
+       "counted": true,
+       "player1_change": -15.73,
+       "player2_change": 15.73
+      },
+      {
+       "round": 2,
+       "player1_id": "pat",
+       "player2_id": "zed",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "pat",
+       "counted": true,
+       "player1_change": 19.24,
+       "player2_change": -15.39
+      },
+      {
+       "round": 3,
+       "player1_id": "ray",
+       "player2_id": "xan",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "ray",
+       "counted": true,
+       "player1_change": 11.81,
+       "player2_change": -11.81
+      },
+      {
+       "round": 3,
+       "player1_id": "wes",
+       "player2_id": "alice",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": 13.14,
+       "player2_change": -13.14
+      },
+      {
+       "round": 3,
+       "player1_id": "max",
+       "player2_id": "sam",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": 25.1,
+       "player2_change": -25.1
+      },
+      {
+       "round": 3,
+       "player1_id": "oz",
+       "player2_id": "tess",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "oz",
+       "counted": true,
+       "player1_change": 13.11,
+       "player2_change": -13.11
+      },
+      {
+       "round": 3,
+       "player1_id": "uma",
+       "player2_id": "hana",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 8.71,
+       "player2_change": -8.71
+      },
+      {
+       "round": 3,
+       "player1_id": "pat",
+       "player2_id": "yara",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "yara",
+       "counted": true,
+       "player1_change": -18.91,
+       "player2_change": 15.13
+      },
+      {
+       "round": 3,
+       "player1_id": "bob",
+       "player2_id": "fay",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": -8.68,
+       "player2_change": 8.68
+      },
+      {
+       "round": 4,
+       "player1_id": "wes",
+       "player2_id": "ray",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "wes",
+       "counted": true,
+       "player1_change": 13.63,
+       "player2_change": -13.63
+      },
+      {
+       "round": 4,
+       "player1_id": "oz",
+       "player2_id": "max",
+       "player1_games": 0,
+       "player2_games": 2,
+       "winner_id": "max",
+       "counted": true,
+       "player1_change": -13.49,
+       "player2_change": 13.49
+      },
+      {
+       "round": 4,
+       "player1_id": "uma",
+       "player2_id": "xan",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "uma",
+       "counted": true,
+       "player1_change": 10.01,
+       "player2_change": -10.01
+      },
+      {
+       "round": 4,
+       "player1_id": "sam",
+       "player2_id": "pat",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "sam",
+       "counted": true,
+       "player1_change": 2.0,
+       "player2_change": -1.38
+      },
+      {
+       "round": 4,
+       "player1_id": "fay",
+       "player2_id": "tess",
+       "player1_games": 2,
+       "player2_games": 1,
+       "winner_id": "fay",
+       "counted": true,
+       "player1_change": 10.47,
+       "player2_change": -10.47
+      },
+      {
+       "round": 4,
+       "player1_id": "yara",
+       "player2_id": "alice",
+       "player1_games": 1,
+       "player2_games": 2,
+       "winner_id": "alice",
+       "counted": true,
+       "player1_change": -3.53,
+       "player2_change": 3.53
+      },
+      {
+       "round": 4,
+       "player1_id": "hana",
+       "player2_id": "zed",
+       "player1_games": 2,
+       "player2_games": 0,
+       "winner_id": "hana",
+       "counted": true,
+       "player1_change": 13.29,
+       "player2_change": -13.29
       }
      ]
     }
+   ],
+   "club_standings": [
+    {
+     "rank": 1,
+     "tier": 1,
+     "club_id": "club-vortex-crew",
+     "points": 50.5,
+     "firsts": 3,
+     "seconds": 3,
+     "thirds": 1,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 9,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "uma",
+       "points": 28.5
+      },
+      {
+       "player_id": "carl",
+       "points": 17.5
+      },
+      {
+       "player_id": "lee",
+       "points": 4.5
+      }
+     ]
+    },
+    {
+     "rank": 2,
+     "tier": 1,
+     "club_id": "club-iron-tops",
+     "points": 34.0,
+     "firsts": 1,
+     "seconds": 0,
+     "thirds": 3,
+     "fourths": 1,
+     "fifths": 0,
+     "top8": 8,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "nia",
+       "points": 13.5
+      },
+      {
+       "player_id": "wes",
+       "points": 13.0
+      },
+      {
+       "player_id": "eli",
+       "points": 7.5
+      }
+     ]
+    },
+    {
+     "rank": 3,
+     "tier": 1,
+     "club_id": "club-team-thunder",
+     "points": 23.0,
+     "firsts": 0,
+     "seconds": 1,
+     "thirds": 0,
+     "fourths": 1,
+     "fifths": 2,
+     "top8": 5,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "sam",
+       "points": 14.5
+      },
+      {
+       "player_id": "alice",
+       "points": 6.5
+      },
+      {
+       "player_id": "jo",
+       "points": 2.0
+      }
+     ]
+    },
+    {
+     "rank": 4,
+     "tier": 1,
+     "club_id": "club-blade-breakers",
+     "points": 20.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 1,
+     "fifths": 0,
+     "top8": 3,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "fay",
+       "points": 13.25
+      },
+      {
+       "player_id": "oz",
+       "points": 6.75
+      }
+     ]
+    },
+    {
+     "rank": 5,
+     "tier": 2,
+     "club_id": "club-stadium-wolves",
+     "points": 19.75,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 1,
+     "fifths": 0,
+     "top8": 3,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "max",
+       "points": 11.5
+      },
+      {
+       "player_id": "dana",
+       "points": 4.25
+      },
+      {
+       "player_id": "vic",
+       "points": 4.0
+      }
+     ]
+    },
+    {
+     "rank": 6,
+     "tier": 2,
+     "club_id": "club-spin-kings",
+     "points": 19.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 0,
+     "fifths": 1,
+     "top8": 1,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "tess",
+       "points": 7.5
+      },
+      {
+       "player_id": "bob",
+       "points": 6.5
+      },
+      {
+       "player_id": "kai",
+       "points": 5.0
+      }
+     ]
+    },
+    {
+     "rank": 7,
+     "tier": 2,
+     "club_id": "club-low-spin-club",
+     "points": 18.5,
+     "firsts": 1,
+     "seconds": 1,
+     "thirds": 1,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 3,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "ray",
+       "points": 17.0
+      },
+      {
+       "player_id": "ivan",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "rank": 8,
+     "tier": 2,
+     "club_id": "club-pocket-rockets",
+     "points": 13.25,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 1,
+     "fifths": 1,
+     "top8": 5,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "quin",
+       "points": 7.25
+      },
+      {
+       "player_id": "hana",
+       "points": 6.0
+      }
+     ]
+    },
+    {
+     "rank": 9,
+     "tier": 3,
+     "club_id": "club-night-spinners",
+     "points": 9.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 0,
+     "tiebreak": null,
+     "members": [
+      {
+       "player_id": "gus",
+       "points": 5.5
+      },
+      {
+       "player_id": "pat",
+       "points": 3.5
+      }
+     ]
+    }
+   ],
+   "club_free_agents": [
+    {
+     "player_id": "xan",
+     "points": 9.5
+    },
+    {
+     "player_id": "yara",
+     "points": 5.0
+    },
+    {
+     "player_id": "zed",
+     "points": 3.0
+    }
    ]
-  },
-  {
-   "id": "2025",
-   "name": "2025 Season",
-   "start_date": "2025-01-01",
-   "end_date": "2025-12-31",
-   "standings": [],
-   "events": []
   }
  ]
 }

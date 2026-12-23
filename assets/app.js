@@ -16,6 +16,7 @@
   var usingSample = false;
   var playersById = {};
   var eventsById = {};     // per season: eventsById[seasonId][eventId]
+  var clubsById = {};
   var seasonId = null;     // currently selected season
 
   // ------------------------------------------------------------ helpers
@@ -157,6 +158,7 @@
     var head = sampleBanner() + '<a class="back" href="' + href("") + '">&larr; Rankings</a>' +
       '<div class="page-head"><div><h1>' + esc(p.name) + "</h1>" +
       (p.aliases && p.aliases.length ? '<div class="muted small">Also played as: ' + esc(p.aliases.join(", ")) + "</div>" : "") +
+      (hasClubData() ? '<div class="small">RVBA team: ' + clink(p.club_id) + "</div>" : "") +
       "</div>" + seasonPicker() + "</div>";
 
     if (!st) {
@@ -331,16 +333,18 @@
     var s = season();
     document.title = "Events - " + D.league.name;
     if (!s) { app.innerHTML = sampleBanner() + emptySeason(); return; }
+    var hasRegions = s.events.some(function (e) { return e.region; });
     var rows = s.events.slice().reverse().map(function (ev) {
       var winner = (ev.placements || []).find(function (p) { return p.placement === 1; });
       return "<tr><td>" + fmtDate(ev.date) + "</td><td>" + elink(ev) + "</td>" +
         '<td class="num">' + fmt(ev.num_players) + "</td><td>" + esc(ev.points_tier || "-") + "</td>" +
         '<td class="num">' + fmt(ev.points_multiplier, 2) + "x</td>" +
-        "<td>" + (winner ? plink(winner.player_id) : "-") + "</td></tr>";
+        "<td>" + (winner ? plink(winner.player_id) : "-") + "</td>" +
+        (hasRegions ? "<td>" + esc(ev.region || "") + (ev.club_event_type ? ' <span class="muted small">' + esc(EVENT_TYPE_LABEL[ev.club_event_type] || "") + "</span>" : "") + "</td>" : "") + "</tr>";
     }).join("");
     app.innerHTML = sampleBanner() +
       '<div class="page-head"><div><h1>Events</h1><div class="muted">' + esc(s.name) + " &middot; " + s.events.length + " events</div></div>" + seasonPicker() + "</div>" +
-      '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th class="num">Players</th><th>Tier</th><th class="num">Elo mult.</th><th>Winner</th></tr></thead><tbody>' +
+      '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th class="num">Players</th><th>Tier</th><th class="num">Elo mult.</th><th>Winner</th>' + (hasRegions ? "<th>Region</th>" : "") + "</tr></thead><tbody>" +
       (rows || '<tr><td colspan="6" class="muted">No events yet this season.</td></tr>') + "</tbody></table></div>";
     wireSeasonPicker();
   }
@@ -368,8 +372,10 @@
       return '<div class="stat"><div class="label">' + esc(x.label) + '</div><div class="value">' + esc(x.value) + "</div>" +
         (x.sub ? '<div class="sub">' + esc(x.sub) + "</div>" : "") + "</div>";
     }).join("");
+    var isRvba = !!ev.club_event_type;
     var pRows = (ev.placements || []).slice().sort(function (a, b) { return a.placement - b.placement; }).map(function (p) {
-      return "<tr><td>" + placeBadge(p.placement) + "</td><td>" + plink(p.player_id) + '</td><td class="num">' + fmt(p.points, 1) + "</td></tr>";
+      return "<tr><td>" + placeBadge(p.placement) + "</td><td>" + plink(p.player_id) + '</td><td class="num">' + fmt(p.points, 1) + "</td>" +
+        (isRvba ? "<td>" + clink(p.club_id) + '</td><td class="num">' + fmtPts(p.club_points) + "</td>" : "") + "</tr>";
     }).join("");
     var mRows = (ev.matches || []).map(function (m) {
       var score = m.player1_games != null && m.player2_games != null ? m.player1_games + "-" + m.player2_games : "no score";
@@ -384,12 +390,14 @@
     }).join("");
     app.innerHTML = sampleBanner() + '<a class="back" href="' + href("events") + '">&larr; Events</a>' +
       '<div class="page-head"><div><h1>' + esc(ev.name) + "</h1>" +
-      '<div class="muted small">' + esc(s.name) + (src.tournament_type ? " &middot; " + esc(src.tournament_type) : "") +
+      '<div class="muted small">' + esc(s.name) + (ev.region ? " &middot; " + esc(ev.region) : "") +
+      (isRvba ? " &middot; " + esc(EVENT_TYPE_LABEL[ev.club_event_type] || ev.club_event_type) + " event" : "") + (src.tournament_type ? " &middot; " + esc(src.tournament_type) : "") +
       (src.url && /^https:\/\//.test(src.url) ? ' &middot; <a href="' + esc(src.url) + '" rel="noopener" target="_blank">View bracket</a>' : "") +
       "</div></div></div>" +
       '<div class="stats">' + info + "</div>" +
       "<h2>Final placements</h2>" +
-      '<div class="card table-wrap"><table><thead><tr><th>Place</th><th>Player</th><th class="num">Points</th></tr></thead><tbody>' + pRows + "</tbody></table></div>" +
+      '<div class="card table-wrap"><table><thead><tr><th>Place</th><th>Player</th><th class="num">Points</th>' +
+      (isRvba ? '<th>Team at event</th><th class="num">Team points</th>' : "") + "</tr></thead><tbody>" + pRows + "</tbody></table></div>" +
       (mRows ? "<h2>Matches</h2>" + '<div class="card table-wrap"><table><thead><tr><th>Round</th><th>Player 1</th><th>Score</th><th>Player 2</th></tr></thead><tbody>' + mRows + "</tbody></table></div>" : "");
   }
 
@@ -451,6 +459,271 @@
       esc(c.provisional_matches || 10) + " matches. Elo does not decide the ranking order except as the last tiebreaker.</p></div>";
   }
 
+  // ------------------------------------------------------------ RVBA teams (clubs)
+  // Data comes from the app's club export (app 1.10.0+, scoring as of 1.11.0):
+  // top-level "clubs" and "club_config", per season "club_standings" and "club_free_agents",
+  // and on RVBA events each placement's club_* fields.
+  var CLUB_DEFAULTS = {   // same as the app's clubs.DEFAULT_CONFIG; used only if the file has none
+    participation: 1,
+    placement_bonus: { "1": 5, "2": 4, "3": 3, "4": 2, "5": 1, "6": 1, "7": 1, "8": 1 },
+    tier_size: 4,
+    tier_multipliers: { "1": { silly: 1, "1x": 1, "2x": 1.5 }, "2": { silly: 1, "1x": 1.25, "2x": 2 }, "3": { silly: 1, "1x": 1.5, "2x": 2.5 } },
+    plain_multipliers: { silly: 1, "1x": 1, "2x": 2 },
+    free_agent_tier: 0
+  };
+  var EVENT_TYPE_LABEL = { "2x": "2x", "1x": "1x", silly: "Silly" };
+
+  function clubCfg() {
+    var c = {}, k;
+    for (k in CLUB_DEFAULTS) c[k] = CLUB_DEFAULTS[k];
+    var given = D.club_config || {};
+    for (k in given) c[k] = given[k];
+    return c;
+  }
+  function hasClubData() { return !!(D.clubs && D.clubs.length); }
+  function clubDot(cid) {
+    var c = clubsById[cid];
+    var col = c && c.color && /^#[0-9a-fA-F]{3,8}$/.test(c.color) ? c.color : "var(--line)";
+    return '<span class="dot" style="background:' + col + '"></span>';
+  }
+  function clubName(cid) { var c = clubsById[cid]; return c ? c.name : "Free agent"; }
+  function clink(cid) {
+    if (!cid || !clubsById[cid]) return '<span class="muted">Free agent</span>';
+    return clubDot(cid) + '<a href="' + href("team/" + encodeURIComponent(cid)) + '">' + esc(clubName(cid)) + "</a>";
+  }
+  function tierBadge(t) {
+    return t ? '<span class="tier t' + esc(t) + '">Tier ' + esc(t) + "</span>" : '<span class="muted">-</span>';
+  }
+  function fmtPts(n) {
+    if (n == null || isNaN(n)) return "-";
+    return String(Math.round(n * 100) / 100);
+  }
+  function teamTabs(active) {
+    return '<div class="subnav"><a href="' + href("teams") + '"' + (active === "rank" ? ' class="active"' : "") + ">Team rankings</a>" +
+      '<a href="' + href("teams/about") + '"' + (active === "about" ? ' class="active"' : "") + ">How it works</a></div>";
+  }
+  function noClubData() {
+    return '<div class="notice"><strong>Team rankings are coming soon.</strong> They appear after the rankings are published ' +
+      "from version 1.11.1 or newer of the ArkansasBeyRank app.</div>";
+  }
+  function rvbaEvents(s) {
+    return s.events.filter(function (e) { return e.club_event_type; });
+  }
+
+  function renderTeams() {
+    setNav("teams");
+    document.title = "RVBA Teams - " + D.league.name;
+    var s = season();
+    var head = sampleBanner() + '<div class="page-head"><div><h1>RVBA Teams</h1>' +
+      (s ? '<div class="muted">' + esc(s.name) + "</div>" : "") + "</div>" + seasonPicker() + "</div>" + teamTabs("rank");
+    if (!hasClubData() || !s || !s.club_standings) { app.innerHTML = head + noClubData(); wireSeasonPicker(); return; }
+    var rows = s.club_standings.map(function (c) {
+      return '<tr class="clickable" data-href="' + href("team/" + encodeURIComponent(c.club_id)) + '">' +
+        '<td class="rank">' + esc(c.rank) + "</td>" +
+        '<td class="player">' + clink(c.club_id) + "</td>" +
+        "<td>" + tierBadge(c.tier) + "</td>" +
+        '<td class="num">' + fmtPts(c.points) + "</td>" +
+        '<td class="num">' + (c.members || []).length + "</td></tr>";
+    }).join("");
+    var fa = (s.club_free_agents || []).map(function (f) {
+      return "<tr><td class=\"player\">" + plink(f.player_id) + '</td><td class="num">' + fmtPts(f.points) + "</td></tr>";
+    }).join("");
+    var n = rvbaEvents(s).length;
+    app.innerHTML = head +
+      '<p class="muted small">' + n + " RVBA event" + (n === 1 ? "" : "s") + " this season. Tap a team for its members and results.</p>" +
+      '<div class="card table-wrap"><table id="teamtable"><thead><tr><th>Rank</th><th>Team</th><th>Tier</th>' +
+      '<th class="num">Points</th><th class="num">Members</th></tr></thead><tbody>' +
+      (rows || '<tr><td colspan="5" class="muted">No teams yet.</td></tr>') + "</tbody></table></div>" +
+      (fa ? "<h2>Free agents</h2>" +
+        '<p class="muted small">Players with RVBA points who are not on a team. Their points count for a team if they join one.</p>' +
+        '<div class="card table-wrap"><table><thead><tr><th>Player</th><th class="num">Points</th></tr></thead><tbody>' + fa + "</tbody></table></div>" : "") +
+      '<p class="muted small">Ties on points are broken by 1st place finishes, then 2nd, 3rd, 4th, 5th, then top 8 finishes. ' +
+      '<a href="' + href("teams/about") + '">How team points work</a></p>';
+    wireSeasonPicker();
+    wireRowLinks("#teamtable");
+  }
+
+  function wireRowLinks(scope) {
+    app.querySelectorAll(scope + " tbody tr[data-href]").forEach(function (tr) {
+      tr.addEventListener("click", function (e) {
+        if (e.target.closest("a")) return;
+        location.hash = tr.getAttribute("data-href").slice(1);
+      });
+    });
+  }
+
+  function renderTeam(cid) {
+    setNav("teams");
+    var c = clubsById[cid];
+    var s = season();
+    var back = sampleBanner() + '<a class="back" href="' + href("teams") + '">&larr; Team rankings</a>';
+    if (!c) { app.innerHTML = back + '<div class="notice">Team not found.</div>'; return; }
+    document.title = c.name + " - RVBA Teams - " + D.league.name;
+    var st = s && (s.club_standings || []).find(function (x) { return x.club_id === cid; });
+    var head = back + '<div class="page-head"><div><h1>' + clubDot(cid) + esc(c.name) + "</h1>" +
+      '<div class="muted">RVBA team' + (s ? " &middot; " + esc(s.name) : "") + "</div></div>" + seasonPicker() + "</div>";
+    if (!st) { app.innerHTML = head + '<div class="notice">' + esc(c.name) + " has no standing in this season.</div>"; wireSeasonPicker(); return; }
+
+    var memberIds = (st.members || []).map(function (m) { return m.player_id; });
+    var isMember = {};
+    memberIds.forEach(function (id) { isMember[id] = true; });
+    // every RVBA result of the current members this season (points follow the player)
+    var results = [], perPlayer = {}, perEvent = [];
+    rvbaEvents(s).forEach(function (ev) {
+      var evPts = 0, entered = 0, best = null;
+      (ev.placements || []).forEach(function (pl) {
+        if (!isMember[pl.player_id]) return;
+        results.push({ ev: ev, pl: pl });
+        var pp = perPlayer[pl.player_id] || (perPlayer[pl.player_id] = { events: 0, best: null });
+        pp.events++;
+        if (pl.placement != null && (pp.best == null || pl.placement < pp.best)) pp.best = pl.placement;
+        evPts += pl.club_points || 0; entered++;
+        if (pl.placement != null && (best == null || pl.placement < best)) best = pl.placement;
+      });
+      if (entered) perEvent.push({ ev: ev, pts: evPts, entered: entered, best: best });
+    });
+
+    var total = (s.club_standings || []).length;
+    var stats = [
+      { label: "Rank", value: "#" + st.rank, sub: "of " + total + " teams", hero: true },
+      { label: "Points", value: fmtPts(st.points), sub: st.tiebreak ? "Tiebreak: " + st.tiebreak : "this season", hero: true },
+      { label: "Tier", value: "Tier " + st.tier, sub: tierMultText(st.tier) },
+      { label: "Members", value: String(memberIds.length) },
+      { label: "RVBA events entered", value: String(perEvent.length), sub: results.length + " player entries" },
+      { label: "1st place finishes", value: String(st.firsts) },
+      { label: "2nd / 3rd", value: st.seconds + " / " + st.thirds },
+      { label: "4th / 5th", value: st.fourths + " / " + st.fifths },
+      { label: "Top 8 finishes", value: String(st.top8) }
+    ].map(function (x) {
+      return '<div class="stat' + (x.hero ? " hero" : "") + '"><div class="label">' + esc(x.label) +
+        '</div><div class="value">' + esc(x.value) + "</div>" +
+        (x.sub ? '<div class="sub">' + esc(x.sub) + "</div>" : "") + "</div>";
+    }).join("");
+
+    var standingById = {};
+    s.standings.forEach(function (x) { standingById[x.player_id] = x; });
+    var mRows = (st.members || []).map(function (m) {
+      var pp = perPlayer[m.player_id] || { events: 0, best: null };
+      var share = st.points ? Math.round((m.points / st.points) * 100) + "%" : "-";
+      var sr = standingById[m.player_id];
+      return '<tr><td class="player">' + plink(m.player_id) + "</td>" +
+        '<td class="num">' + fmtPts(m.points) + "</td>" +
+        '<td class="num muted">' + share + "</td>" +
+        '<td class="num">' + pp.events + "</td>" +
+        "<td>" + (pp.best != null ? placeBadge(pp.best) : "-") + "</td>" +
+        '<td class="num">' + (sr ? "#" + sr.rank : "-") + "</td></tr>";
+    }).join("");
+
+    var eRows = perEvent.slice().reverse().map(function (x) {
+      return "<tr><td>" + fmtDate(x.ev.date) + "</td><td>" + elink(x.ev) + "</td><td>" + esc(EVENT_TYPE_LABEL[x.ev.club_event_type] || x.ev.club_event_type) + "</td>" +
+        '<td class="num">' + x.entered + "</td><td>" + (x.best != null ? placeBadge(x.best) : "-") + "</td>" +
+        '<td class="num">' + fmtPts(x.pts) + "</td></tr>";
+    }).join("");
+
+    var rRows = results.slice().reverse().map(function (r) {
+      var pl = r.pl, ev = r.ev;
+      var other = pl.club_id && pl.club_id !== cid ? ' <span class="muted small">(was ' + esc(clubName(pl.club_id)) + ")</span>"
+        : (!pl.club_id ? ' <span class="muted small">(free agent then)</span>' : "");
+      return "<tr><td>" + fmtDate(ev.date) + "</td><td>" + elink(ev) + "</td><td>" + plink(pl.player_id) + other + "</td>" +
+        "<td>" + placeBadge(pl.placement) + "</td>" +
+        '<td class="num">' + fmtPts(pl.club_base_points) + "</td>" +
+        '<td class="num">x' + fmtPts(pl.club_multiplier) + (pl.club_tier ? ' <span class="muted small">T' + esc(pl.club_tier) + "</span>" : "") + "</td>" +
+        '<td class="num"><strong>' + fmtPts(pl.club_points) + "</strong></td></tr>";
+    }).join("");
+
+    app.innerHTML = head +
+      '<div class="stats">' + stats + "</div>" +
+      "<h2>Members</h2>" +
+      '<p class="muted small">A team\'s points are the season RVBA points of its current members.</p>' +
+      '<div class="card table-wrap"><table><thead><tr><th>Player</th><th class="num">Points</th><th class="num">Share</th>' +
+      '<th class="num">RVBA events</th><th>Best finish</th><th class="num">State rank</th></tr></thead><tbody>' +
+      (mRows || '<tr><td colspan="6" class="muted">No members.</td></tr>') + "</tbody></table></div>" +
+      (eRows ? "<h2>Events</h2>" +
+        '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th>Type</th><th class="num">Members entered</th>' +
+        '<th>Best finish</th><th class="num">Team points</th></tr></thead><tbody>' + eRows + "</tbody></table></div>" : "") +
+      (rRows ? '<details class="matches"><summary>Show every member result (' + results.length + ")</summary>" +
+        '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th>Player</th><th>Place</th>' +
+        '<th class="num">Base</th><th class="num">Multiplier</th><th class="num">Points</th></tr></thead><tbody>' + rRows +
+        "</tbody></table></div></details>" : "");
+    wireSeasonPicker();
+  }
+
+  function tierMultText(t) {
+    var m = (clubCfg().tier_multipliers || {})[String(t)];
+    if (!m) return "";
+    return "1x events x" + fmtPts(m["1x"]) + ", 2x events x" + fmtPts(m["2x"]);
+  }
+
+  function renderTeamsAbout() {
+    setNav("teams");
+    document.title = "How team points work - RVBA Teams - " + D.league.name;
+    var c = clubCfg();
+    var part = Number(c.participation) || 0;
+    var bonus = c.placement_bonus || {};
+    function base(rank, type) {
+      var b = Number(bonus[String(rank)] || 0);
+      return part + (type === "silly" ? b / 2 : b);
+    }
+    // group finishes that share the same bonus (e.g. 5th-8th)
+    var ranks = Object.keys(bonus).map(Number).sort(function (a, b) { return a - b; });
+    var bands = [];
+    ranks.forEach(function (r) {
+      var last = bands[bands.length - 1];
+      if (last && Number(bonus[String(last[1])]) === Number(bonus[String(r)]) && last[1] === r - 1) last[1] = r;
+      else bands.push([r, r]);
+    });
+    var baseRows = bands.map(function (b) {
+      var label = b[0] === b[1] ? ordinal(b[0]) : ordinal(b[0]) + "-" + ordinal(b[1]);
+      return "<tr><td>" + label + '</td><td class="num">' + fmtPts(base(b[0], "1x")) + '</td><td class="num">' + fmtPts(base(b[0], "silly")) + "</td></tr>";
+    }).join("") + "<tr><td>Everyone else</td><td class=\"num\">" + fmtPts(part) + '</td><td class="num">' + fmtPts(part) + "</td></tr>";
+    var tm = c.tier_multipliers || {}, pm = c.plain_multipliers || {};
+    var size = Number(c.tier_size) || 4;
+    var tierDesc = { "1": "top " + size + " teams", "2": "next " + size, "3": "everyone else" };
+    var multRows = ["1", "2", "3"].map(function (t) {
+      var m = tm[t] || {};
+      return "<tr><td>" + tierBadge(t) + ' <span class="muted small">' + tierDesc[t] + "</span></td>" +
+        '<td class="num">x' + fmtPts(m.silly) + '</td><td class="num">x' + fmtPts(m["1x"]) + '</td><td class="num">x' + fmtPts(m["2x"]) + "</td></tr>";
+    }).join("") +
+      "<tr><td>Free agents, and everyone at the season's first RVBA event</td>" +
+      '<td class="num">x' + fmtPts(pm.silly) + '</td><td class="num">x' + fmtPts(pm["1x"]) + '</td><td class="num">x' + fmtPts(pm["2x"]) + "</td></tr>";
+    var t3 = tm["3"] || {}, t1 = tm["1"] || {}, t2 = tm["2"] || {};
+    var b1 = base(1, "1x"), b5 = base(5, "1x");
+    app.innerHTML = sampleBanner() +
+      '<div class="page-head"><div><h1>RVBA Teams</h1></div></div>' + teamTabs("about") +
+      '<div class="prose">' +
+      "<h2>How team points work</h2>" +
+      "<p>Every RVBA tournament gives points to every player who enters. A team's score is the total of its members' points for the season. " +
+      "These points are separate from the state rankings: RVBA events still count for the state rankings in the normal way.</p>" +
+      "<h2>1. Points for your finish</h2>" +
+      "<p>Everyone gets " + fmtPts(part) + " point" + (part === 1 ? "" : "s") + " for entering. The top 8 also get a bonus for where they finished. " +
+      "At a Silly tournament the bonus is cut in half.</p>" +
+      '<div class="card table-wrap"><table><thead><tr><th>Finish</th><th class="num">1x and 2x events</th><th class="num">Silly events</th></tr></thead><tbody>' +
+      baseRows + "</tbody></table></div>" +
+      "<h2>2. Team tier multiplier</h2>" +
+      "<p>Those points are then multiplied based on the team's <strong>tier</strong> and the type of event. Lower tiers get a bigger boost, " +
+      "so smaller teams can catch up. The tier multiplier replaces the normal 2x: a Tier 1 team gets x" + fmtPts(t1["2x"]) + " at a 2x event, not x2.</p>" +
+      '<div class="card table-wrap"><table><thead><tr><th>Tier</th><th class="num">Silly</th><th class="num">1x</th><th class="num">2x</th></tr></thead><tbody>' +
+      multRows + "</tbody></table></div>" +
+      "<p><strong>Examples:</strong> a Tier 3 player who wins a 2x event gets " + fmtPts(b1) + " x " + fmtPts(t3["2x"]) + " = " + fmtPts(b1 * t3["2x"]) + " points. " +
+      "A Tier 2 player who finishes 5th at a 1x event gets " + fmtPts(b5) + " x " + fmtPts(t2["1x"]) + " = " + fmtPts(b5 * t2["1x"]) + ". " +
+      "Anyone who wins the season's first 2x event gets " + fmtPts(b1) + " x " + fmtPts(pm["2x"]) + " = " + fmtPts(b1 * pm["2x"]) + ".</p>" +
+      "<h2>3. How tiers are set</h2>" +
+      "<ul><li>Tiers come from the team rankings: the top " + size + " teams are Tier 1, the next " + size + " are Tier 2, and the rest are Tier 3.</li>" +
+      "<li>Each event uses the tiers from the team rankings just before that event. At the season's first RVBA event there are no rankings yet, " +
+      "so everyone gets the normal multiplier.</li>" +
+      "<li>Points are locked in when the event is scored. If a team moves up or down a tier later, its old points don't change.</li></ul>" +
+      "<h2>4. Team totals</h2>" +
+      "<ul><li>A team's total is the sum of the season points of its <strong>current</strong> members.</li>" +
+      "<li>Points follow the player. If a player switches teams, their points go with them. A free agent keeps their points, and they count for a team once the player joins it.</li></ul>" +
+      "<h2>Tiebreakers</h2>" +
+      "<p>If two or more teams have the same points, they are ordered by these rules, one at a time:</p>" +
+      "<ol><li>Most <strong>1st place</strong> finishes by the team's members (at RVBA events this season).</li>" +
+      "<li>Then most <strong>2nd place</strong> finishes.</li><li>Then most <strong>3rd</strong>, then <strong>4th</strong>, then <strong>5th</strong> place finishes.</li>" +
+      "<li>Then most <strong>top 8</strong> finishes.</li></ol>" +
+      "<p>Teams that are still tied after all of these share the same rank, and both get the better tier.</p>" +
+      "</div>";
+  }
+
   // ------------------------------------------------------------ router
   function parseHash() {
     var h = location.hash.replace(/^#\/?/, "");
@@ -474,6 +747,9 @@
     else if (p[0] === "events") renderEvents();
     else if (p[0] === "event" && p[1]) renderEvent(p[1]);
     else if (p[0] === "about") renderAbout();
+    else if (p[0] === "teams" && p[1] === "about") renderTeamsAbout();
+    else if (p[0] === "teams") renderTeams();
+    else if (p[0] === "team" && p[1]) renderTeam(p[1]);
     else renderRankings();
     window.scrollTo(0, 0);
   }
@@ -495,6 +771,8 @@
     });
     playersById = {};
     (D.players || []).forEach(function (p) { playersById[p.id] = p; });
+    clubsById = {};
+    (D.clubs || []).forEach(function (c) { clubsById[c.id] = c; });
     eventsById = {};
     (D.seasons || []).forEach(function (s) {
       var m = {};
