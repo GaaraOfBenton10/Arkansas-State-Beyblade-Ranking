@@ -684,16 +684,17 @@
     }).join("") + "<tr><td>Everyone else</td><td class=\"num\">" + fmtPts(part) + '</td><td class="num">' + fmtPts(part) + "</td></tr>";
     var tm = c.tier_multipliers || {}, pm = c.plain_multipliers || {};
     var size = Number(c.tier_size) || 4;
-    var tierDesc = { "1": "top " + size + " clubs", "2": "next " + size, "3": "everyone else" };
-    var multRows = ["1", "2", "3"].map(function (t) {
+    var tierDesc = { "1": "top " + size + " clubs", "2": "next " + size + " clubs", "3": "all other clubs" };
+    function fmtX(n) { return n == null ? "-" : Number(n).toFixed(n * 100 % 10 ? 2 : 1); }
+    var tierCards = ["1", "2", "3"].map(function (t) {
       var m = tm[t] || {};
-      return "<tr><td>" + tierBadge(t) + ' <span class="muted small">' + tierDesc[t] + "</span></td>" +
-        '<td class="num">x' + fmtPts(m.silly) + '</td><td class="num">x' + fmtPts(m["1x"]) + '</td><td class="num">x' + fmtPts(m["2x"]) + "</td></tr>";
-    }).join("") +
-      "<tr><td>Free agents, and everyone at the season's first RVBA event</td>" +
-      '<td class="num">x' + fmtPts(pm.silly) + '</td><td class="num">x' + fmtPts(pm["1x"]) + '</td><td class="num">x' + fmtPts(pm["2x"]) + "</td></tr>";
-    var t3 = tm["3"] || {}, t1 = tm["1"] || {}, t2 = tm["2"] || {};
-    var b1 = base(1, "1x"), b5 = base(5, "1x");
+      return '<div class="tier-card"><div class="tier-card-head">' + tierBadge(t) + ' <span class="muted small">' + tierDesc[t] + "</span></div>" +
+        '<table><tbody>' +
+        '<tr><td>Silly tournament</td><td class="num">x' + fmtX(m.silly) + "</td></tr>" +
+        '<tr><td>1x Tournament</td><td class="num">x' + fmtX(m["1x"]) + "</td></tr>" +
+        '<tr><td>2x Tournament</td><td class="num">x' + fmtX(m["2x"]) + "</td></tr>" +
+        "</tbody></table></div>";
+    }).join("");
     app.innerHTML = sampleBanner() +
       '<div class="page-head"><div><h1>RVBA Clubs</h1></div></div>' + teamTabs("about") +
       '<div class="prose">' +
@@ -705,20 +706,11 @@
       "At a Silly tournament the bonus is cut in half.</p>" +
       '<div class="card table-wrap"><table><thead><tr><th>Finish</th><th class="num">1x and 2x events</th><th class="num">Silly events</th></tr></thead><tbody>' +
       baseRows + "</tbody></table></div>" +
-      "<h2>2. Club tier multiplier</h2>" +
-      "<p>Those points are then multiplied based on the club's <strong>tier</strong> and the type of event. Lower tiers get a bigger boost, " +
-      "so smaller clubs can catch up. The tier multiplier replaces the normal 2x: a Tier 1 club gets x" + fmtPts(t1["2x"]) + " at a 2x event, not x2.</p>" +
-      '<div class="card table-wrap"><table><thead><tr><th>Tier</th><th class="num">Silly</th><th class="num">1x</th><th class="num">2x</th></tr></thead><tbody>' +
-      multRows + "</tbody></table></div>" +
-      "<p><strong>Examples:</strong> a Tier 3 player who wins a 2x event gets " + fmtPts(b1) + " x " + fmtPts(t3["2x"]) + " = " + fmtPts(b1 * t3["2x"]) + " points. " +
-      "A Tier 2 player who finishes 5th at a 1x event gets " + fmtPts(b5) + " x " + fmtPts(t2["1x"]) + " = " + fmtPts(b5 * t2["1x"]) + ". " +
-      "Anyone who wins the season's first 2x event gets " + fmtPts(b1) + " x " + fmtPts(pm["2x"]) + " = " + fmtPts(b1 * pm["2x"]) + ".</p>" +
-      "<h2>3. How tiers are set</h2>" +
-      "<ul><li>Tiers come from the club rankings: the top " + size + " clubs are Tier 1, the next " + size + " are Tier 2, and the rest are Tier 3.</li>" +
-      "<li>Each event uses the tiers from the club rankings just before that event. At the season's first RVBA event there are no rankings yet, " +
-      "so everyone gets the normal multiplier.</li>" +
-      "<li>Points are locked in when the event is scored. If a club moves up or down a tier later, its old points don't change.</li></ul>" +
-      "<h2>4. Club totals</h2>" +
+      "<h2>2. Club tier multipliers</h2>" +
+      '<div class="tier-cards">' + tierCards + "</div>" +
+      '<p class="muted small">Free agents, and everyone at the season\'s first RVBA event: Silly x' + fmtX(pm.silly) +
+      ", 1x x" + fmtX(pm["1x"]) + ", 2x x" + fmtX(pm["2x"]) + ".</p>" +
+      "<h2>3. Club totals</h2>" +
       "<ul><li>A club's total is the sum of the season points of its <strong>current</strong> members.</li>" +
       "<li>Points follow the player. If a player switches clubs, their points go with them. A free agent keeps their points, and they count for a club once the player joins it.</li></ul>" +
       "<h2>Tiebreakers</h2>" +

@@ -120,3 +120,8 @@ h1 .dot { width: 16px; height: 16px; margin-right: 10px; }
 .subnav a { padding: 8px 14px; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
 .subnav a:hover { text-decoration: none; color: var(--text); }
 .subnav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+.tier-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 8px; }
+.tier-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.tier-card-head { padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.tier-card .tier { font-size: 0.95rem; padding: 2px 12px; }
+.prose .tier-card table { margin: 0; }
