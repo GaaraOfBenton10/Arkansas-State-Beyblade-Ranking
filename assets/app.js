@@ -722,6 +722,30 @@
       "</div>";
   }
 
+  // ------------------------------------------------------------ Android app download
+  var APK_URL = "downloads/BeybladeRanks.apk";   // same address for every app version
+  var IN_APP = location.hostname === "appassets.androidplatform.net";   // the Android app shows this site itself
+  if (IN_APP) { var ga = document.getElementById("getapp"); if (ga) ga.remove(); }
+
+  function renderApp() {
+    setNav("app");
+    document.title = "Get the app - " + D.league.name;
+    if (IN_APP) { app.innerHTML = '<div class="notice">You already have the app.</div>'; return; }
+    app.innerHTML = sampleBanner() +
+      '<div class="page-head"><div><h1>Get the Android app</h1><div class="muted">Rankings, player stats and RVBA clubs on your phone. Free.</div></div></div>' +
+      '<p><a class="button" href="' + APK_URL + '" download>Download for Android</a></p>' +
+      '<p class="muted small">Needs Android 8 or newer. Not available for iPhone; iPhone users can add this website to their home screen instead.</p>' +
+      '<div class="prose"><h2>How to install</h2>' +
+      "<p>The app isn't on the Google Play Store, so Android will ask you to allow it the first time.</p>" +
+      "<ol><li>Open this page on your Android phone and tap <strong>Download for Android</strong>.</li>" +
+      "<li>When the download finishes, tap the file (or find <strong>BeybladeRanks.apk</strong> in your Downloads).</li>" +
+      "<li>If your phone says it can't install apps from this source, tap <strong>Settings</strong>, turn on <strong>Allow from this source</strong>, then go back.</li>" +
+      "<li>Tap <strong>Install</strong>, then <strong>Open</strong>.</li></ol>" +
+      "<p>If Google Play Protect warns that it doesn't recognize the app, tap <strong>More details</strong> and then <strong>Install anyway</strong>. " +
+      "This happens with apps that aren't from the Play Store.</p>" +
+      "<p>The app updates the rankings by itself. To get a new version of the app, download and install it again from this page; your phone keeps it as the same app.</p></div>";
+  }
+
   // ------------------------------------------------------------ router
   function parseHash() {
     var h = location.hash.replace(/^#\/?/, "");
@@ -748,6 +772,7 @@
     else if (p[0] === "events") renderEvents();
     else if (p[0] === "event" && p[1]) renderEvent(p[1]);
     else if (p[0] === "about") renderAbout();
+    else if (p[0] === "app") renderApp();
     else if (p[0] === "clubs" && p[1] === "about") renderTeamsAbout();
     else if (p[0] === "clubs") renderTeams();
     else if (p[0] === "club" && p[1]) renderTeam(p[1]);
