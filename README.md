@@ -80,3 +80,10 @@ the newest `main` branch from GitHub. New rankings and website changes both show
 
 Browsers keep `assets/app.js` and `assets/style.css` for a few minutes. When you change either one,
 bump the `?v=...` number after them in `index.html` so visitors get the new version right away.
+
+## Android app download
+
+The website's **Get the app** page links to `downloads/BeybladeRanks.apk`. To publish a new app version,
+replace that file with the new APK under the same name (on GitHub: open the `downloads` folder,
+**Add file** > **Upload files**, drop in the new APK renamed to `BeybladeRanks.apk`, **Commit changes**).
+The link never changes. The page is hidden inside the Android app itself.
