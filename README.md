@@ -46,9 +46,9 @@ After that, every update is:
 - **Rankings**: rank, player, placement points, events played. Search by name or alias.
 - **Player page**: rank, placement points, Swiss wins, tiebreak, Elo, peak Elo, match and game record, all-time wins, losses and win % against every opponent,
   sweeps, every tournament (marking which of the best 12 count), Elo chart, and every match (collapsed).
-- **RVBA Teams**: team rankings (rank, tier, points, members) and free agents. Each team has a page with
-  its members, points per event and every member result. A second tab explains team points, tiers and tiebreakers.
-  Teams appear once the app (1.11.1 or newer) pushes the rankings.
+- **RVBA Clubs**: club rankings (rank, tier, points, members) and free agents. Each club has a page with
+  its members, points per event and every member result. A second tab explains club points, tiers and tiebreakers.
+  Clubs appear once the app (1.11.1 or newer) pushes the rankings.
 - **Events**: every tournament in the season, with placements, points and matches.
 - **How it works**: the points and tiebreak rules, built from the settings in the data file.
 
