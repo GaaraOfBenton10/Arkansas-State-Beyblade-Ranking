@@ -67,6 +67,7 @@ the newest `main` branch from GitHub. New rankings and website changes both show
 - Test: `gradle -p android/test test`, after a build.
 - Raise `VERSION_NAME` and `VERSION_CODE` in `android/build.sh` for every release, and always sign with the same key.
   Never commit the key: this repository is public.
+- Release: replace `downloads/BeybladeRanks.apk` with the new APK, keeping that file name.
 
 ## Files
 

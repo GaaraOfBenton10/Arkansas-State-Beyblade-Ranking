@@ -6,8 +6,8 @@
 # update signed with the same key as the installed app, so keep that key safe and private.
 set -euo pipefail
 
-VERSION_NAME=1.0.0
-VERSION_CODE=1        # raise by 1 for every release
+VERSION_NAME=1.0.1
+VERSION_CODE=2        # raise by 1 for every release
 MIN_SDK=26
 TARGET_SDK=34
 

@@ -111,10 +111,10 @@ final class SiteStore {
         return files;
     }
 
-    /** Everything in the repository except hidden files, documents and this app's own source. */
+    /** Everything in the repository except hidden files, documents, and this app's source and APK. */
     private static boolean isSiteFile(String path) {
         return isSafe(path) && !path.startsWith(".") && !path.endsWith(".md")
-                && !path.startsWith("android/");
+                && !path.startsWith("android/") && !path.startsWith("downloads/");
     }
 
     private static boolean isSafe(String path) {

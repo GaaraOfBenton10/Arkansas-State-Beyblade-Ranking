@@ -86,11 +86,12 @@ public class SiteStoreTest {
     public void refreshReplacesTheCopyAndSurvivesRestart() throws IOException {
         SiteStore s = store();
         body = zip("index.html", "one", "data/rankings.json", rankings("1"), "assets/app.js", "js",
-                "android/build.sh", "skip", "README.md", "skip", ".nojekyll", "");
+                "android/build.sh", "skip", "downloads/BeybladeRanks.apk", "skip", "README.md", "skip", ".nojekyll", "");
         assertTrue(s.refresh());
         assertEquals("one", read(s, "index.html"));
         assertFalse("same files again", s.refresh());
         assertThrows(IOException.class, () -> s.open("README.md"));
+        assertThrows(IOException.class, () -> s.open("downloads/BeybladeRanks.apk"));
 
         body = zip("index.html", "one", "data/rankings.json", rankings("2"));
         assertTrue(s.refresh());
