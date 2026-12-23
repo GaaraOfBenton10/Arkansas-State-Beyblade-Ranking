@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Beyblade Ranks</string>
+    <string name="refresh">Refresh</string>
+    <string name="refreshing">Checking…</string>
+    <string name="rankings_date">Rankings from %1$s</string>
+    <string name="status_saved">Saved copy</string>
+    <string name="status_checking">Checking for new rankings…</string>
+    <string name="status_updated">Updated at %1$s</string>
+    <string name="status_current">Up to date, checked at %1$s</string>
+    <string name="status_failed">Couldn\'t update. Showing the saved copy.</string>
+</resources>

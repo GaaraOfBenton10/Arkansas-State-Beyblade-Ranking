@@ -57,11 +57,23 @@ Older seasons appear in a season picker when the file has more than one.
 Until the first real `data/rankings.json` is published, the site says "coming soon".
 Add `?sample` to the address to preview it with made-up players (`data/sample.json`).
 
+## Android app
+
+The `android/` folder holds the **Beyblade Ranks** app for Android 8 and newer. It shows this same website,
+saved on the phone so it also works without internet. Each time it opens, and when you tap **Refresh**, it downloads
+the newest `main` branch from GitHub. New rankings and website changes both show up in the app without a new version.
+
+- Build: `KEYSTORE=... KEYSTORE_PASS=... android/build.sh` (the script lists what it needs).
+- Test: `gradle -p android/test test`, after a build.
+- Raise `VERSION_NAME` and `VERSION_CODE` in `android/build.sh` for every release, and always sign with the same key.
+  Never commit the key: this repository is public.
+
 ## Files
 
 - `index.html`, `assets/app.js`, `assets/style.css`: the website
 - `data/rankings.json`: the published rankings (written by the app)
 - `data/sample.json`: made-up example data for previews
+- `android/`: the Android app
 - `DATA_FORMAT.md`: the JSON format the app publishes
 
 ## Editing the site files

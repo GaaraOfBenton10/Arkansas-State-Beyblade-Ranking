@@ -1,0 +1,6 @@
+out/
+.tools/
+.gradle/
+build/
+*.keystore
+*.jks

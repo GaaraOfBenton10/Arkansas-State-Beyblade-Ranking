@@ -1,0 +1,16 @@
+// Tests for the download and saved copy. Run android/build.sh first, then:  gradle -p android/test test
+plugins { id 'java' }
+
+repositories { mavenCentral() }
+
+dependencies {
+    testImplementation files('../out/work/classes')
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'   // Android has this built in
+}
+
+sourceSets.test.java.srcDirs = ['org']
+
+test {
+    testLogging { events 'passed', 'failed', 'skipped'; exceptionFormat 'full' }
+}

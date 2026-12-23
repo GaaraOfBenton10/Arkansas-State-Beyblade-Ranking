@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same colors as the dark theme in assets/style.css on the website. -->
+<resources>
+    <color name="header">#6e1625</color>
+    <color name="background">#111418</color>
+    <color name="card">#1a1f25</color>
+    <color name="text">#e8ebef</color>
+    <color name="muted">#9aa5b1</color>
+    <color name="line">#2b323a</color>
+    <color name="button">#9d2235</color>
+</resources>
