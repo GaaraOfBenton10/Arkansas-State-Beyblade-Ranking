@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same colors as assets/style.css on the website. -->
+<resources>
+    <color name="header">#9d2235</color>
+    <color name="background">#f6f7f9</color>
+    <color name="card">#ffffff</color>
+    <color name="text">#1b1f24</color>
+    <color name="muted">#5f6b7a</color>
+    <color name="line">#e2e6eb</color>
+    <color name="button">#9d2235</color>
+</resources>

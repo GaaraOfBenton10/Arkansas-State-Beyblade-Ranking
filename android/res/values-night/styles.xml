@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A dark parent theme also makes the web page use its dark colors. -->
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/header</item>
+        <item name="android:colorAccent">@color/button</item>
+        <item name="android:statusBarColor">@color/header</item>
+        <item name="android:navigationBarColor">@color/header</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>
