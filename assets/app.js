@@ -158,7 +158,8 @@
     var head = sampleBanner() + '<a class="back" href="' + href("") + '">&larr; Rankings</a>' +
       '<div class="page-head"><div><h1>' + esc(p.name) + "</h1>" +
       (p.aliases && p.aliases.length ? '<div class="muted small">Also played as: ' + esc(p.aliases.join(", ")) + "</div>" : "") +
-      (hasClubData() ? '<div class="small">RVBA club: ' + clink(p.club_id) + "</div>" : "") +
+      (hasClubData() ? '<div class="small">RVBA club: ' + clink(p.club_id) +
+        (p.club_id && p.club_since ? ' <span class="muted">since ' + fmtDate(p.club_since) + "</span>" : "") + "</div>" : "") +
       "</div>" + seasonPicker() + "</div>";
 
     if (!st) {
@@ -470,7 +471,7 @@
     tier_size: 4,
     tier_multipliers: { "1": { silly: 1, "1x": 1, "2x": 1.5 }, "2": { silly: 1, "1x": 1.25, "2x": 2 }, "3": { silly: 1, "1x": 1.5, "2x": 2.5 } },
     plain_multipliers: { silly: 1, "1x": 1, "2x": 2 },
-    free_agent_tier: 0
+    free_agent_points: 1
   };
   var EVENT_TYPE_LABEL = { "2x": "River Valley Showdown", "1x": "Saturday Showdown", silly: "Silly" };
 
@@ -608,6 +609,7 @@
 
     var standingById = {};
     s.standings.forEach(function (x) { standingById[x.player_id] = x; });
+    var showSince = (st.members || []).some(function (m) { return playersById[m.player_id] && "club_since" in playersById[m.player_id]; });
     var mRows = (st.members || []).map(function (m) {
       var pp = perPlayer[m.player_id] || { events: 0, best: null };
       var share = st.points ? Math.round((m.points / st.points) * 100) + "%" : "-";
@@ -617,7 +619,8 @@
         '<td class="num muted">' + share + "</td>" +
         '<td class="num">' + pp.events + "</td>" +
         "<td>" + (pp.best != null ? placeBadge(pp.best) : "-") + "</td>" +
-        '<td class="num">' + (sr ? "#" + sr.rank : "-") + "</td></tr>";
+        '<td class="num">' + (sr ? "#" + sr.rank : "-") + "</td>" +
+        (showSince ? "<td>" + memberSince(m.player_id) + "</td>" : "") + "</tr>";
     }).join("");
 
     var eRows = perEvent.slice().reverse().map(function (x) {
@@ -642,7 +645,7 @@
       "<h2>Members</h2>" +
       '<p class="muted small">A club\'s points are the season RVBA points of its current members.</p>' +
       '<div class="card table-wrap"><table><thead><tr><th>Player</th><th class="num">Points</th><th class="num">Share</th>' +
-      '<th class="num">RVBA events</th><th>Best finish</th><th class="num">State rank</th></tr></thead><tbody>' +
+      '<th class="num">RVBA events</th><th>Best finish</th><th class="num">State rank</th>' + (showSince ? "<th>Member since</th>" : "") + "</tr></thead><tbody>" +
       (mRows || '<tr><td colspan="6" class="muted">No members.</td></tr>') + "</tbody></table></div>" +
       (eRows ? "<h2>Events</h2>" +
         '<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Event</th><th>Type</th><th class="num">Members entered</th>' +
@@ -652,6 +655,11 @@
         '<th class="num">Base</th><th class="num">Multiplier</th><th class="num">Points</th></tr></thead><tbody>' + rRows +
         "</tbody></table></div></details>" : "");
     wireSeasonPicker();
+  }
+
+  function memberSince(pid) {
+    var p = playersById[pid];
+    return p && p.club_since ? fmtDate(p.club_since) : '<span class="muted">Start</span>';
   }
 
   function tierMultText(t) {
@@ -683,6 +691,7 @@
       return "<tr><td>" + label + '</td><td class="num">' + fmtPts(base(b[0], "1x")) + '</td><td class="num">' + fmtPts(base(b[0], "silly")) + "</td></tr>";
     }).join("") + "<tr><td>Everyone else</td><td class=\"num\">" + fmtPts(part) + '</td><td class="num">' + fmtPts(part) + "</td></tr>";
     var tm = c.tier_multipliers || {}, pm = c.plain_multipliers || {};
+    var fap = c.free_agent_points != null ? Number(c.free_agent_points) : 1;
     var size = Number(c.tier_size) || 4;
     var tierDesc = { "1": "top " + size + " clubs", "2": "next " + size + " clubs", "3": "all other clubs" };
     function fmtX(n) { return n == null ? "-" : Number(n).toFixed(n * 100 % 10 ? 2 : 1); }
@@ -702,17 +711,21 @@
       "<p>Every RVBA tournament gives points to every player who enters. A club's score is the total of its members' points for the season. " +
       "These points are separate from the state rankings: RVBA events still count for the state rankings in the normal way.</p>" +
       "<h2>1. Points for your finish</h2>" +
-      "<p>Everyone gets " + fmtPts(part) + " point" + (part === 1 ? "" : "s") + " for entering. The top 8 also get a bonus for where they finished. " +
+      "<p>Club members get " + fmtPts(part) + " point" + (part === 1 ? "" : "s") + " for entering. The top 8 also get a bonus for where they finished. " +
       "At a Silly tournament the bonus is cut in half.</p>" +
       '<div class="card table-wrap"><table><thead><tr><th>Finish</th><th class="num">Saturday Showdown and River Valley Showdown</th><th class="num">Silly tournament</th></tr></thead><tbody>' +
       baseRows + "</tbody></table></div>" +
+      '<div class="notice"><strong>Free agents</strong> (players not in a club) get ' + fmtPts(fap) + " point" + (fap === 1 ? "" : "s") +
+      " for each RVBA event they enter, no matter where they finish or what type of event it is. " +
+      "Placement points start on the day a player joins a club.</div>" +
       "<h2>2. Club tier multipliers</h2>" +
       '<div class="tier-cards">' + tierCards + "</div>" +
-      '<p class="muted small">Free agents, and everyone at the season\'s first RVBA event: Silly tournament x' + fmtX(pm.silly) +
+      '<p class="muted small">At the season\'s first RVBA event there are no tiers yet, so every club member gets: Silly tournament x' + fmtX(pm.silly) +
       ", Saturday Showdown x" + fmtX(pm["1x"]) + ", River Valley Showdown x" + fmtX(pm["2x"]) + ".</p>" +
       "<h2>3. Club totals</h2>" +
       "<ul><li>A club's total is the sum of the season points of its <strong>current</strong> members.</li>" +
-      "<li>Points follow the player. If a player switches clubs, their points go with them. A free agent keeps their points, and they count for a club once the player joins it.</li></ul>" +
+      "<li>Points follow the player. If a player switches clubs, their points go with them. " +
+      "Points a player earned as a free agent count for the club they join.</li></ul>" +
       "<h2>Tiebreakers</h2>" +
       "<p>If two or more clubs have the same points, they are ordered by these rules, one at a time:</p>" +
       "<ol><li>Most <strong>1st place</strong> finishes by the club's members (at RVBA events this season).</li>" +

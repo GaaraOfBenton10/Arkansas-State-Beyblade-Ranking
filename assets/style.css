@@ -127,3 +127,4 @@ h1 .dot { width: 16px; height: 16px; margin-right: 10px; }
 .prose .tier-card table { margin: 0; }
 .button { display: inline-block; background: var(--accent); color: #fff; font-weight: 700; padding: 12px 22px; border-radius: 10px; }
 .button:hover { text-decoration: none; filter: brightness(1.08); }
+.prose .notice { margin-top: 12px; }

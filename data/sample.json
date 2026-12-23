@@ -1,8 +1,8 @@
 {
  "schema": "arkansas-beyblade-ranking",
  "schema_version": 1,
- "generated_at": "2026-12-23T05:21:55Z",
- "generator": "ArkansasBeyRank Windows 1.11.1",
+ "generated_at": "2026-12-23T06:56:11Z",
+ "generator": "ArkansasBeyRank Windows 1.12.0",
  "league": {
   "name": "Arkansas State Beyblade Ranking"
  },
@@ -211,164 +211,336 @@
    "1x": 1.0,
    "2x": 2.0
   },
-  "free_agent_tier": 0
+  "free_agent_points": 1.0
  },
  "players": [
   {
    "id": "alice",
    "name": "Alice",
    "aliases": [],
-   "club_id": "club-team-thunder"
+   "club_id": "club-team-thunder",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-team-thunder",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "bob",
    "name": "Bob",
    "aliases": [],
-   "club_id": "club-spin-kings"
+   "club_id": "club-spin-kings",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-spin-kings",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "carl",
    "name": "Carl",
    "aliases": [],
-   "club_id": "club-vortex-crew"
+   "club_id": "club-vortex-crew",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-vortex-crew",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "dana",
    "name": "Dana",
    "aliases": [],
-   "club_id": "club-stadium-wolves"
+   "club_id": "club-stadium-wolves",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-stadium-wolves",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "eli",
    "name": "Eli",
    "aliases": [],
-   "club_id": "club-iron-tops"
+   "club_id": "club-iron-tops",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-iron-tops",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "fay",
    "name": "Fay",
    "aliases": [],
-   "club_id": "club-blade-breakers"
+   "club_id": "club-blade-breakers",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-blade-breakers",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "gus",
    "name": "Gus",
    "aliases": [],
-   "club_id": "club-night-spinners"
+   "club_id": "club-night-spinners",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-night-spinners",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "hana",
    "name": "Hana",
    "aliases": [],
-   "club_id": "club-pocket-rockets"
+   "club_id": "club-pocket-rockets",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-pocket-rockets",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "ivan",
    "name": "Ivan",
    "aliases": [],
-   "club_id": "club-low-spin-club"
+   "club_id": "club-low-spin-club",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-low-spin-club",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "jo",
    "name": "Jo",
    "aliases": [],
-   "club_id": "club-team-thunder"
+   "club_id": "club-team-thunder",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-team-thunder",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "kai",
    "name": "Kai",
    "aliases": [],
-   "club_id": "club-spin-kings"
+   "club_id": "club-spin-kings",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-spin-kings",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "lee",
    "name": "Lee",
    "aliases": [],
-   "club_id": "club-vortex-crew"
+   "club_id": "club-vortex-crew",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-vortex-crew",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "max",
    "name": "Max",
    "aliases": [],
-   "club_id": "club-stadium-wolves"
+   "club_id": "club-stadium-wolves",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-stadium-wolves",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "nia",
    "name": "Nia",
    "aliases": [],
-   "club_id": "club-iron-tops"
+   "club_id": "club-iron-tops",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-iron-tops",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "oz",
    "name": "Oz",
    "aliases": [],
-   "club_id": "club-blade-breakers"
+   "club_id": "club-blade-breakers",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-blade-breakers",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "pat",
    "name": "Pat",
    "aliases": [],
-   "club_id": "club-night-spinners"
+   "club_id": "club-night-spinners",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-night-spinners",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "quin",
    "name": "Quin",
    "aliases": [],
-   "club_id": "club-pocket-rockets"
+   "club_id": "club-pocket-rockets",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-pocket-rockets",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "ray",
    "name": "Ray",
    "aliases": [],
-   "club_id": "club-low-spin-club"
+   "club_id": "club-low-spin-club",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-low-spin-club",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "sam",
    "name": "Sam",
    "aliases": [],
-   "club_id": "club-team-thunder"
+   "club_id": "club-team-thunder",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-team-thunder",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "tess",
    "name": "Tess",
    "aliases": [],
-   "club_id": "club-spin-kings"
+   "club_id": "club-spin-kings",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-spin-kings",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "uma",
    "name": "Uma",
    "aliases": [],
-   "club_id": "club-vortex-crew"
+   "club_id": "club-vortex-crew",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-vortex-crew",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "vic",
    "name": "Vic",
    "aliases": [],
-   "club_id": "club-stadium-wolves"
+   "club_id": "club-stadium-wolves",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-stadium-wolves",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "wes",
    "name": "Wes",
    "aliases": [],
-   "club_id": "club-iron-tops"
+   "club_id": "club-iron-tops",
+   "club_since": null,
+   "club_history": [
+    {
+     "club_id": "club-iron-tops",
+     "from": ""
+    }
+   ]
   },
   {
    "id": "xan",
    "name": "Xan",
    "aliases": [],
-   "club_id": null
+   "club_id": "club-vortex-crew",
+   "club_since": "2026-05-01",
+   "club_history": [
+    {
+     "club_id": "club-vortex-crew",
+     "from": "2026-05-01"
+    }
+   ]
   },
   {
    "id": "yara",
    "name": "Yara",
    "aliases": [],
-   "club_id": null
+   "club_id": null,
+   "club_since": null,
+   "club_history": []
   },
   {
    "id": "zed",
    "name": "Zed",
    "aliases": [],
-   "club_id": null
+   "club_id": null,
+   "club_since": null,
+   "club_history": []
   }
  ],
  "seasons": [
@@ -3215,9 +3387,9 @@
        "points": 90.2,
        "club_id": null,
        "club_tier": null,
-       "club_base_points": 2.0,
-       "club_multiplier": 2.0,
-       "club_points": 4.0
+       "club_base_points": 1.0,
+       "club_multiplier": 1.0,
+       "club_points": 1.0
       },
       {
        "player_id": "eli",
@@ -3296,8 +3468,8 @@
        "club_id": null,
        "club_tier": null,
        "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
+       "club_multiplier": 1.0,
+       "club_points": 1.0
       },
       {
        "player_id": "kai",
@@ -4207,8 +4379,8 @@
        "player_id": "xan",
        "placement": 5,
        "points": 96.4,
-       "club_id": null,
-       "club_tier": null,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
        "club_base_points": 1.5,
        "club_multiplier": 1.0,
        "club_points": 1.5
@@ -4764,8 +4936,8 @@
        "player_id": "xan",
        "placement": 6,
        "points": 96.8,
-       "club_id": null,
-       "club_tier": null,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
        "club_base_points": 2.0,
        "club_multiplier": 1.0,
        "club_points": 2.0
@@ -5395,11 +5567,11 @@
        "player_id": "xan",
        "placement": 9,
        "points": 58.4,
-       "club_id": null,
-       "club_tier": null,
+       "club_id": "club-vortex-crew",
+       "club_tier": 1,
        "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
+       "club_multiplier": 1.5,
+       "club_points": 1.5
       },
       {
        "player_id": "oz",
@@ -5438,8 +5610,8 @@
        "club_id": null,
        "club_tier": null,
        "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
+       "club_multiplier": 1.0,
+       "club_points": 1.0
       },
       {
        "player_id": "bob",
@@ -5458,8 +5630,8 @@
        "club_id": null,
        "club_tier": null,
        "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
+       "club_multiplier": 1.0,
+       "club_points": 1.0
       }
      ],
      "matches": [
@@ -5779,13 +5951,13 @@
      "rank": 1,
      "tier": 1,
      "club_id": "club-vortex-crew",
-     "points": 50.5,
+     "points": 56.5,
      "firsts": 3,
      "seconds": 3,
      "thirds": 1,
      "fourths": 0,
-     "fifths": 0,
-     "top8": 9,
+     "fifths": 1,
+     "top8": 12,
      "tiebreak": null,
      "members": [
       {
@@ -5795,6 +5967,10 @@
       {
        "player_id": "carl",
        "points": 17.5
+      },
+      {
+       "player_id": "xan",
+       "points": 6.0
       },
       {
        "player_id": "lee",
@@ -6005,16 +6181,12 @@
    ],
    "club_free_agents": [
     {
-     "player_id": "xan",
-     "points": 9.5
-    },
-    {
      "player_id": "yara",
-     "points": 5.0
+     "points": 3.0
     },
     {
      "player_id": "zed",
-     "points": 3.0
+     "points": 2.0
     }
    ]
   }
