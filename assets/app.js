@@ -507,6 +507,7 @@
   }
   function teamTabs(active) {
     return '<div class="subnav"><a href="' + href("clubs") + '"' + (active === "rank" ? ' class="active"' : "") + ">Club rankings</a>" +
+      '<a href="' + href("clubs/dates") + '"' + (active === "dates" ? ' class="active"' : "") + ">Season Dates</a>" +
       '<a href="' + href("clubs/about") + '"' + (active === "about" ? ' class="active"' : "") + ">How it works</a></div>";
   }
   function noClubData() {
@@ -735,6 +736,106 @@
       "</div>";
   }
 
+  // ------------------------------------------------------------ RVBA club season dates
+  // From "club_season_dates" (app 1.13.0+). Until a push includes it, show the same defaults the app starts with.
+  var DEFAULT_CLUB_DATES = {
+    season: "2027",
+    items: [
+      { section: "Club Season", name: "Club Season Start", start: "2027-01-01", end: "", tbd: "" },
+      { section: "Club Season", name: "1st Club Draft", start: "2027-03-28", end: "2027-04-09", tbd: "" },
+      { section: "Club Season", name: "Midseason Invitational Points Cutoff", start: "2027-05-29", end: "", tbd: "" },
+      { section: "Club Season", name: "Midseason Invitational", start: "2027-06-30", end: "", tbd: "End of June (date TBD)" },
+      { section: "Club Season", name: "2nd Club Draft", start: "2027-08-29", end: "2027-09-10", tbd: "" },
+      { section: "Club Season", name: "End of Season Points Cutoff", start: "2027-10-30", end: "", tbd: "" },
+      { section: "Club Season", name: "End of Season Invitational", start: "2027-11-30", end: "", tbd: "November (date TBD)" }
+    ].concat(["2027-01-09", "2027-02-06", "2027-03-06", "2027-04-03", "2027-05-01", "2027-06-05",
+              "2027-07-03", "2027-08-07", "2027-09-04", "2027-10-02"].map(function (d, i) {
+      return { section: "River Valley Showdown Events", name: "River Valley Showdown #" + (i + 1), start: d, end: "", tbd: "" };
+    }))
+  };
+  var DATE_SECTIONS = ["Club Season", "River Valley Showdown Events"];
+
+  function todayIso() {
+    var t = new Date();
+    return t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0");
+  }
+  function isoDays(a, b) {   // whole days from a to b
+    function d(s) { var p = s.split("-"); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
+    return Math.round((d(b) - d(a)) / 86400000);
+  }
+  function dayParts(iso) {
+    var p = iso.split("-"), d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2]));
+    return {
+      wd: d.toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" }),
+      mon: d.toLocaleDateString("en-US", { month: "short", timeZone: "UTC" }),
+      day: d.getUTCDate(), year: d.getUTCFullYear()
+    };
+  }
+  function longDay(iso) {
+    var x = dayParts(iso);
+    return x.wd + ", " + x.mon + " " + x.day + ", " + x.year;
+  }
+  function dateText(it) {
+    if (it.tbd) return it.tbd;
+    if (!it.start) return "";
+    if (!it.end || it.end === it.start) return longDay(it.start);
+    var a = dayParts(it.start), b = dayParts(it.end);
+    if (a.year === b.year) return a.wd + ", " + a.mon + " " + a.day + " to " + b.wd + ", " + b.mon + " " + b.day + ", " + b.year;
+    return longDay(it.start) + " to " + longDay(it.end);
+  }
+  function dateStatus(it, today) {   // same wording as the app
+    if (!/^\d{4}-\d\d-\d\d$/.test(it.start || "")) return { cls: "", text: "" };
+    var end = it.end || it.start;
+    if (it.tbd) return isoDays(end, today) > 0 ? { cls: "past", text: "Done" } : { cls: "tbd", text: "Date TBD" };
+    if (it.start <= today && today <= end) return { cls: "now", text: end > it.start ? "Happening now" : "Today" };
+    if (end < today) return { cls: "past", text: "Done" };
+    var n = isoDays(today, it.start);
+    return { cls: "soon", text: n === 1 ? "Tomorrow" : "In " + n + " days" };
+  }
+
+  function renderClubDates() {
+    setNav("clubs");
+    document.title = "Season Dates - RVBA Clubs - " + D.league.name;
+    var cal = D.club_season_dates && (D.club_season_dates.items || []).length ? D.club_season_dates : DEFAULT_CLUB_DATES;
+    var today = todayIso();
+    var items = cal.items.slice();
+    var sections = DATE_SECTIONS.slice();
+    items.forEach(function (it) { if (sections.indexOf(it.section) < 0) sections.push(it.section); });
+    // the next thing coming up (not done, has a real date)
+    var next = items.filter(function (it) { return !it.tbd && (it.end || it.start) >= today; })
+      .sort(function (a, b) { return a.start.localeCompare(b.start); })[0];
+
+    var html = sections.map(function (sec) {
+      var list = items.filter(function (it) { return it.section === sec; })
+        .sort(function (a, b) { return (a.start || "9999").localeCompare(b.start || "9999") || a.name.localeCompare(b.name); });
+      if (!list.length) return "";
+      var isRvs = /River Valley Showdown/i.test(sec);
+      if (isRvs) {
+        return "<h2>" + esc(sec) + "</h2>" + '<div class="date-grid">' + list.map(function (it) {
+          var st = dateStatus(it, today), x = it.start && !it.tbd ? dayParts(it.start) : null;
+          return '<div class="date-chip ' + st.cls + (it === next ? " next" : "") + '">' +
+            (x ? '<div class="cal"><div class="mon">' + esc(x.mon) + '</div><div class="d">' + x.day + "</div></div>" : '<div class="cal"><div class="d">?</div></div>') +
+            '<div><div class="nm">' + esc(it.name) + '</div><div class="muted small">' + esc(x ? x.wd + ", " + x.mon + " " + x.day + ", " + x.year : dateText(it)) + "</div>" +
+            (st.text ? '<div class="status">' + esc(st.text) + "</div>" : "") + "</div></div>";
+        }).join("") + "</div>";
+      }
+      return "<h2>" + esc(sec) + "</h2>" + '<ol class="timeline">' + list.map(function (it) {
+        var st = dateStatus(it, today);
+        return '<li class="' + st.cls + (it === next ? " next" : "") + '"><div class="when">' + esc(dateText(it)) + "</div>" +
+          '<div class="what">' + esc(it.name) + "</div>" +
+          (st.text ? '<span class="status">' + esc(st.text) + "</span>" : "") + "</li>";
+      }).join("") + "</ol>";
+    }).join("");
+
+    app.innerHTML = sampleBanner() +
+      '<div class="page-head"><div><h1>RVBA Clubs</h1><div class="muted">' + esc(cal.season ? cal.season + " club season" : "Club season") + "</div></div></div>" +
+      teamTabs("dates") +
+      (next ? '<div class="next-up"><div class="label">Next up</div><div class="what">' + esc(next.name) + "</div>" +
+        '<div class="when">' + esc(dateText(next)) + " &middot; " + esc(dateStatus(next, today).text) + "</div></div>" : "") +
+      html +
+      '<p class="muted small">Dates can change. Check back here for the latest.</p>';
+  }
+
   // ------------------------------------------------------------ Android app download
   var APK_URL = "downloads/BeybladeRanks.apk";   // same address for every app version
   var IN_APP = location.hostname === "appassets.androidplatform.net";   // the Android app shows this site itself
@@ -787,6 +888,7 @@
     else if (p[0] === "about") renderAbout();
     else if (p[0] === "app") renderApp();
     else if (p[0] === "clubs" && p[1] === "about") renderTeamsAbout();
+    else if (p[0] === "clubs" && p[1] === "dates") renderClubDates();
     else if (p[0] === "clubs") renderTeams();
     else if (p[0] === "club" && p[1]) renderTeam(p[1]);
     else renderRankings();

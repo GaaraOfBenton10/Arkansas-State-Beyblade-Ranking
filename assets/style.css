@@ -128,3 +128,33 @@ h1 .dot { width: 16px; height: 16px; margin-right: 10px; }
 .button { display: inline-block; background: var(--accent); color: #fff; font-weight: 700; padding: 12px 22px; border-radius: 10px; }
 .button:hover { text-decoration: none; filter: brightness(1.08); }
 .prose .notice { margin-top: 12px; }
+/* club season dates */
+.subnav { overflow-x: auto; white-space: nowrap; }
+.next-up { background: var(--accent); color: #fff; border-radius: 12px; padding: 16px 18px; margin-bottom: 8px; }
+.next-up .label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.85; font-weight: 700; }
+.next-up .what { font-size: 1.3rem; font-weight: 700; }
+.next-up .when { opacity: 0.9; }
+.timeline { list-style: none; margin: 0; padding: 0 0 0 22px; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+.timeline li { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+.timeline li::before { content: ""; position: absolute; left: -21px; top: 18px; width: 12px; height: 12px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); }
+.timeline li.past { opacity: 0.6; }
+.timeline li.past::before { background: var(--line); border-color: var(--line); }
+.timeline li.now::before, .timeline li.next::before { background: var(--accent); }
+.timeline li.next, .date-chip.next { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.timeline .when { font-size: 0.85rem; color: var(--accent); font-weight: 700; }
+.timeline .what { font-size: 1.05rem; font-weight: 600; }
+.status { display: inline-block; margin-top: 4px; font-size: 0.75rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
+.timeline li .status { position: absolute; right: 12px; top: 12px; margin: 0; }
+.soon .status { background: var(--accent-soft); color: var(--accent); }
+.now .status { background: var(--accent); color: #fff; }
+.tbd .status { background: #fff3cd; color: #7a5b00; }
+.date-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.date-chip { display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.date-chip.past { opacity: 0.6; }
+.date-chip .cal { flex: none; width: 52px; text-align: center; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--card); }
+.date-chip .cal .mon { background: var(--accent); color: #fff; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; padding: 2px 0; }
+.date-chip .cal .d { font-size: 1.3rem; font-weight: 700; padding: 2px 0 4px; }
+.date-chip .nm { font-weight: 600; }
+@media (max-width: 560px) { .timeline li .status { position: static; } }
+@media (max-width: 560px) { .subnav a { padding: 8px 9px; font-size: 0.92rem; } }
