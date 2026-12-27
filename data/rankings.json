@@ -1,12 +1,12 @@
 {
  "schema": "arkansas-beyblade-ranking",
  "schema_version": 1,
- "generated_at": "2026-12-23T05:26:30Z",
- "generator": "ArkansasBeyRank Windows 1.11.1",
+ "generated_at": "2026-12-27T07:32:40Z",
+ "generator": "ArkansasBeyRank Windows 1.13.0",
  "league": {
   "name": "Arkansas State Beyblade Ranking"
  },
- "current_season_id": "test",
+ "current_season_id": "Arkansas2027Season",
  "elo_config": {
   "initial_rating": 500.0,
   "rating_floor": 100.0,
@@ -129,33 +129,7 @@
   "NWAX",
   "RVBA"
  ],
- "clubs": [
-  {
-   "id": "club-gambit",
-   "name": "Gambit",
-   "color": null
-  },
-  {
-   "id": "club-lupo",
-   "name": "lupo",
-   "color": null
-  },
-  {
-   "id": "club-medua",
-   "name": "medua",
-   "color": null
-  },
-  {
-   "id": "club-secret",
-   "name": "secret",
-   "color": null
-  },
-  {
-   "id": "club-trinity",
-   "name": "trinity",
-   "color": null
-  }
- ],
+ "clubs": [],
  "club_config": {
   "participation": 1.0,
   "placement_bonus": {
@@ -191,1347 +165,143 @@
    "1x": 1.0,
    "2x": 2.0
   },
-  "free_agent_tier": 0
+  "free_agent_points": 1.0
  },
- "players": [
-  {
-   "id": "beybreakr",
-   "name": "BeyBreakr",
-   "aliases": [],
-   "club_id": "club-trinity"
-  },
-  {
-   "id": "cosmictech",
-   "name": "cosmictech",
-   "aliases": [],
-   "club_id": null
-  },
-  {
-   "id": "drbeyblade",
-   "name": "DrBeyblade",
-   "aliases": [],
-   "club_id": "club-medua"
-  },
-  {
-   "id": "gaaraofbenton10",
-   "name": "GaaraOfBenton10",
-   "aliases": [],
-   "club_id": "club-secret"
-  },
-  {
-   "id": "glehgleen",
-   "name": "glehgleen",
-   "aliases": [],
-   "club_id": "club-medua"
-  },
-  {
-   "id": "kinggambit",
-   "name": "KingGambit",
-   "aliases": [],
-   "club_id": "club-gambit"
-  },
-  {
-   "id": "kirinxoxo",
-   "name": "Kirinxoxo",
-   "aliases": [],
-   "club_id": "club-secret"
-  },
-  {
-   "id": "leaplid",
-   "name": "Leaplid",
-   "aliases": [],
-   "club_id": "club-lupo"
-  },
-  {
-   "id": "mediaxero",
-   "name": "MediaXero",
-   "aliases": [],
-   "club_id": "club-medua"
-  },
-  {
-   "id": "nitrox0207",
-   "name": "Nitrox0207",
-   "aliases": [],
-   "club_id": "club-trinity"
-  },
-  {
-   "id": "overstrike",
-   "name": "overstrike",
-   "aliases": [],
-   "club_id": null
-  },
-  {
-   "id": "sand-pie",
-   "name": "Sand_pie",
-   "aliases": [],
-   "club_id": null
-  },
-  {
-   "id": "thecreaturr",
-   "name": "Thecreaturr",
-   "aliases": [],
-   "club_id": "club-gambit"
-  },
-  {
-   "id": "whoknows17",
-   "name": "WhoKnows17",
-   "aliases": [],
-   "club_id": "club-gambit"
-  },
-  {
-   "id": "xtreme-leo",
-   "name": "Xtreme Leo",
-   "aliases": [],
-   "club_id": null
-  }
- ],
+ "club_season_dates": {
+  "season": "2027",
+  "items": [
+   {
+    "section": "Club Season",
+    "name": "Club Season Start",
+    "start": "2027-01-01",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "Club Season",
+    "name": "1st Club Draft",
+    "start": "2027-03-28",
+    "end": "2027-04-09",
+    "tbd": ""
+   },
+   {
+    "section": "Club Season",
+    "name": "Midseason Invitational Points Cutoff",
+    "start": "2027-05-29",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "Club Season",
+    "name": "Midseason Invitational",
+    "start": "2027-06-30",
+    "end": "",
+    "tbd": "End of June (date TBD)"
+   },
+   {
+    "section": "Club Season",
+    "name": "2nd Club Draft",
+    "start": "2027-08-29",
+    "end": "2027-09-10",
+    "tbd": ""
+   },
+   {
+    "section": "Club Season",
+    "name": "End of Season Points Cutoff",
+    "start": "2027-10-30",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "Club Season",
+    "name": "End of Season Invitational",
+    "start": "2027-11-30",
+    "end": "",
+    "tbd": "November (date TBD)"
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #1",
+    "start": "2027-01-09",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #2",
+    "start": "2027-02-06",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #3",
+    "start": "2027-03-06",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #4",
+    "start": "2027-04-03",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #5",
+    "start": "2027-05-01",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #6",
+    "start": "2027-06-05",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #7",
+    "start": "2027-07-03",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #8",
+    "start": "2027-08-07",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #9",
+    "start": "2027-09-04",
+    "end": "",
+    "tbd": ""
+   },
+   {
+    "section": "River Valley Showdown Events",
+    "name": "River Valley Showdown #10",
+    "start": "2027-10-02",
+    "end": "",
+    "tbd": ""
+   }
+  ]
+ },
+ "players": [],
  "seasons": [
   {
-   "id": "test",
-   "name": "test",
-   "start_date": "2026-01-01",
-   "end_date": "2026-12-31",
-   "standings": [
-    {
-     "rank": 1,
-     "player_id": "nitrox0207",
-     "points": 125.0,
-     "swiss_wins": 4,
-     "tiebreak": null,
-     "rating": 609.6,
-     "elo_rank": 1,
-     "peak_rating": 609.6,
-     "matches": 8,
-     "wins": 7,
-     "losses": 1,
-     "games_won": 15,
-     "games_lost": 3,
-     "sweeps": 6,
-     "events": 1,
-     "best_finish": 1,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 1,
-       "points": 125.0,
-       "counts_for_points": true,
-       "swiss_wins": 4,
-       "rating_before": 500.0,
-       "rating_after": 609.6
-      }
-     ]
-    },
-    {
-     "rank": 2,
-     "player_id": "gaaraofbenton10",
-     "points": 112.5,
-     "swiss_wins": 3,
-     "tiebreak": null,
-     "rating": 518.5,
-     "elo_rank": 4,
-     "peak_rating": 535.2,
-     "matches": 8,
-     "wins": 5,
-     "losses": 3,
-     "games_won": 10,
-     "games_lost": 9,
-     "sweeps": 2,
-     "events": 1,
-     "best_finish": 2,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 2,
-       "points": 112.5,
-       "counts_for_points": true,
-       "swiss_wins": 3,
-       "rating_before": 500.0,
-       "rating_after": 518.5
-      }
-     ]
-    },
-    {
-     "rank": 3,
-     "player_id": "leaplid",
-     "points": 100.0,
-     "swiss_wins": 3,
-     "tiebreak": null,
-     "rating": 526.8,
-     "elo_rank": 3,
-     "peak_rating": 529.4,
-     "matches": 8,
-     "wins": 5,
-     "losses": 3,
-     "games_won": 12,
-     "games_lost": 9,
-     "sweeps": 2,
-     "events": 1,
-     "best_finish": 3,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 3,
-       "points": 100.0,
-       "counts_for_points": true,
-       "swiss_wins": 3,
-       "rating_before": 500.0,
-       "rating_after": 526.8
-      }
-     ]
-    },
-    {
-     "rank": 4,
-     "player_id": "beybreakr",
-     "points": 87.5,
-     "swiss_wins": 4,
-     "tiebreak": null,
-     "rating": 517.6,
-     "elo_rank": 5,
-     "peak_rating": 546.7,
-     "matches": 8,
-     "wins": 5,
-     "losses": 3,
-     "games_won": 11,
-     "games_lost": 9,
-     "sweeps": 2,
-     "events": 1,
-     "best_finish": 4,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 4,
-       "points": 87.5,
-       "counts_for_points": true,
-       "swiss_wins": 4,
-       "rating_before": 500.0,
-       "rating_after": 517.6
-      }
-     ]
-    },
-    {
-     "rank": 5,
-     "player_id": "glehgleen",
-     "points": 68.8,
-     "swiss_wins": 5,
-     "tiebreak": null,
-     "rating": 546.0,
-     "elo_rank": 2,
-     "peak_rating": 569.9,
-     "matches": 6,
-     "wins": 5,
-     "losses": 1,
-     "games_won": 10,
-     "games_lost": 5,
-     "sweeps": 2,
-     "events": 1,
-     "best_finish": 5,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 5,
-       "points": 68.8,
-       "counts_for_points": true,
-       "swiss_wins": 5,
-       "rating_before": 500.0,
-       "rating_after": 546.0
-      }
-     ]
-    },
-    {
-     "rank": 6,
-     "player_id": "drbeyblade",
-     "points": 68.8,
-     "swiss_wins": 3,
-     "tiebreak": "Elo",
-     "rating": 508.7,
-     "elo_rank": 7,
-     "peak_rating": 529.4,
-     "matches": 6,
-     "wins": 3,
-     "losses": 3,
-     "games_won": 9,
-     "games_lost": 8,
-     "sweeps": 1,
-     "events": 1,
-     "best_finish": 5,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 5,
-       "points": 68.8,
-       "counts_for_points": true,
-       "swiss_wins": 3,
-       "rating_before": 500.0,
-       "rating_after": 508.7
-      }
-     ]
-    },
-    {
-     "rank": 7,
-     "player_id": "kirinxoxo",
-     "points": 68.8,
-     "swiss_wins": 3,
-     "tiebreak": "Elo",
-     "rating": 490.2,
-     "elo_rank": 8,
-     "peak_rating": 520.0,
-     "matches": 6,
-     "wins": 3,
-     "losses": 3,
-     "games_won": 7,
-     "games_lost": 8,
-     "sweeps": 1,
-     "events": 1,
-     "best_finish": 5,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 5,
-       "points": 68.8,
-       "counts_for_points": true,
-       "swiss_wins": 3,
-       "rating_before": 500.0,
-       "rating_after": 490.2
-      }
-     ]
-    },
-    {
-     "rank": 8,
-     "player_id": "thecreaturr",
-     "points": 68.8,
-     "swiss_wins": 2,
-     "tiebreak": null,
-     "rating": 455.4,
-     "elo_rank": 13,
-     "peak_rating": 500.0,
-     "matches": 6,
-     "wins": 2,
-     "losses": 4,
-     "games_won": 5,
-     "games_lost": 10,
-     "sweeps": 0,
-     "events": 1,
-     "best_finish": 5,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 5,
-       "points": 68.8,
-       "counts_for_points": true,
-       "swiss_wins": 2,
-       "rating_before": 500.0,
-       "rating_after": 455.4
-      }
-     ]
-    },
-    {
-     "rank": 9,
-     "player_id": "sand-pie",
-     "points": 50.0,
-     "swiss_wins": 2,
-     "tiebreak": "H2H 1-0",
-     "rating": 489.6,
-     "elo_rank": 9,
-     "peak_rating": 519.4,
-     "matches": 5,
-     "wins": 2,
-     "losses": 3,
-     "games_won": 7,
-     "games_lost": 8,
-     "sweeps": 0,
-     "events": 1,
-     "best_finish": 9,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 9,
-       "points": 50.0,
-       "counts_for_points": true,
-       "swiss_wins": 2,
-       "rating_before": 500.0,
-       "rating_after": 489.6
-      }
-     ]
-    },
-    {
-     "rank": 10,
-     "player_id": "mediaxero",
-     "points": 50.0,
-     "swiss_wins": 2,
-     "tiebreak": "Elo",
-     "rating": 480.9,
-     "elo_rank": 10,
-     "peak_rating": 500.0,
-     "matches": 5,
-     "wins": 2,
-     "losses": 3,
-     "games_won": 4,
-     "games_lost": 6,
-     "sweeps": 2,
-     "events": 1,
-     "best_finish": 10,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 10,
-       "points": 50.0,
-       "counts_for_points": true,
-       "swiss_wins": 2,
-       "rating_before": 500.0,
-       "rating_after": 480.9
-      }
-     ]
-    },
-    {
-     "rank": 11,
-     "player_id": "overstrike",
-     "points": 50.0,
-     "swiss_wins": 2,
-     "tiebreak": "H2H 0-1",
-     "rating": 511.7,
-     "elo_rank": 6,
-     "peak_rating": 530.5,
-     "matches": 4,
-     "wins": 2,
-     "losses": 2,
-     "games_won": 5,
-     "games_lost": 4,
-     "sweeps": 2,
-     "events": 1,
-     "best_finish": 15,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 15,
-       "points": 50.0,
-       "counts_for_points": true,
-       "swiss_wins": 2,
-       "rating_before": 500.0,
-       "rating_after": 511.7
-      }
-     ]
-    },
-    {
-     "rank": 12,
-     "player_id": "cosmictech",
-     "points": 50.0,
-     "swiss_wins": 1,
-     "tiebreak": "H2H 1-0",
-     "rating": 474.9,
-     "elo_rank": 12,
-     "peak_rating": 500.0,
-     "matches": 4,
-     "wins": 1,
-     "losses": 3,
-     "games_won": 4,
-     "games_lost": 7,
-     "sweeps": 0,
-     "events": 1,
-     "best_finish": 12,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 12,
-       "points": 50.0,
-       "counts_for_points": true,
-       "swiss_wins": 1,
-       "rating_before": 500.0,
-       "rating_after": 474.9
-      }
-     ]
-    },
-    {
-     "rank": 13,
-     "player_id": "whoknows17",
-     "points": 50.0,
-     "swiss_wins": 1,
-     "tiebreak": "H2H 0-1",
-     "rating": 479.0,
-     "elo_rank": 11,
-     "peak_rating": 509.4,
-     "matches": 4,
-     "wins": 1,
-     "losses": 3,
-     "games_won": 4,
-     "games_lost": 6,
-     "sweeps": 1,
-     "events": 1,
-     "best_finish": 11,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 11,
-       "points": 50.0,
-       "counts_for_points": true,
-       "swiss_wins": 1,
-       "rating_before": 500.0,
-       "rating_after": 479.0
-      }
-     ]
-    },
-    {
-     "rank": 14,
-     "player_id": "xtreme-leo",
-     "points": 50.0,
-     "swiss_wins": 0,
-     "tiebreak": "Elo",
-     "rating": 451.2,
-     "elo_rank": 14,
-     "peak_rating": 500.0,
-     "matches": 4,
-     "wins": 0,
-     "losses": 4,
-     "games_won": 3,
-     "games_lost": 8,
-     "sweeps": 0,
-     "events": 1,
-     "best_finish": 13,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 13,
-       "points": 50.0,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 500.0,
-       "rating_after": 451.2
-      }
-     ]
-    },
-    {
-     "rank": 15,
-     "player_id": "kinggambit",
-     "points": 50.0,
-     "swiss_wins": 0,
-     "tiebreak": "Elo",
-     "rating": 440.1,
-     "elo_rank": 15,
-     "peak_rating": 500.0,
-     "matches": 4,
-     "wins": 0,
-     "losses": 4,
-     "games_won": 2,
-     "games_lost": 8,
-     "sweeps": 0,
-     "events": 1,
-     "best_finish": 14,
-     "history": [
-      {
-       "event_id": "ev-5b7f710224",
-       "date": "2026-12-06",
-       "placement": 14,
-       "points": 50.0,
-       "counts_for_points": true,
-       "swiss_wins": 0,
-       "rating_before": 500.0,
-       "rating_after": 440.1
-      }
-     ]
-    }
-   ],
-   "events": [
-    {
-     "id": "ev-5b7f710224",
-     "name": "RVBA: River Valley Showdown 3.0!",
-     "region": "RVBA",
-     "club_event_type": "2x",
-     "date": "2026-12-06",
-     "num_players": 15,
-     "source": {
-      "type": "challonge",
-      "id": "18811721",
-      "url": "https://challonge.com/483xe91i",
-      "tournament_type": "single elimination"
-     },
-     "multiplier": 1.0,
-     "size_factor": 1.0,
-     "strength_factor": 1.0,
-     "points_tier": "Small",
-     "points_tier_first": 125.0,
-     "points_multiplier": 1.0,
-     "points_top_avg_rating": 500.0,
-     "placements": [
-      {
-       "player_id": "nitrox0207",
-       "placement": 1,
-       "points": 125.0,
-       "club_id": "club-trinity",
-       "club_tier": null,
-       "club_base_points": 6.0,
-       "club_multiplier": 2.0,
-       "club_points": 12.0
-      },
-      {
-       "player_id": "gaaraofbenton10",
-       "placement": 2,
-       "points": 112.5,
-       "club_id": "club-secret",
-       "club_tier": null,
-       "club_base_points": 5.0,
-       "club_multiplier": 2.0,
-       "club_points": 10.0
-      },
-      {
-       "player_id": "leaplid",
-       "placement": 3,
-       "points": 100.0,
-       "club_id": "club-lupo",
-       "club_tier": null,
-       "club_base_points": 4.0,
-       "club_multiplier": 2.0,
-       "club_points": 8.0
-      },
-      {
-       "player_id": "beybreakr",
-       "placement": 4,
-       "points": 87.5,
-       "club_id": null,
-       "club_tier": null,
-       "club_base_points": 3.0,
-       "club_multiplier": 2.0,
-       "club_points": 6.0
-      },
-      {
-       "player_id": "glehgleen",
-       "placement": 5,
-       "points": 68.8,
-       "club_id": null,
-       "club_tier": null,
-       "club_base_points": 2.0,
-       "club_multiplier": 2.0,
-       "club_points": 4.0
-      },
-      {
-       "player_id": "drbeyblade",
-       "placement": 5,
-       "points": 68.8,
-       "club_id": null,
-       "club_tier": null,
-       "club_base_points": 2.0,
-       "club_multiplier": 2.0,
-       "club_points": 4.0
-      },
-      {
-       "player_id": "kirinxoxo",
-       "placement": 5,
-       "points": 68.8,
-       "club_id": "club-secret",
-       "club_tier": null,
-       "club_base_points": 2.0,
-       "club_multiplier": 2.0,
-       "club_points": 4.0
-      },
-      {
-       "player_id": "thecreaturr",
-       "placement": 5,
-       "points": 68.8,
-       "club_id": "club-gambit",
-       "club_tier": null,
-       "club_base_points": 2.0,
-       "club_multiplier": 2.0,
-       "club_points": 4.0
-      },
-      {
-       "player_id": "sand-pie",
-       "placement": 9,
-       "points": 50.0,
-       "club_id": null,
-       "club_tier": null,
-       "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
-      },
-      {
-       "player_id": "mediaxero",
-       "placement": 10,
-       "points": 50.0,
-       "club_id": null,
-       "club_tier": null,
-       "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
-      },
-      {
-       "player_id": "whoknows17",
-       "placement": 11,
-       "points": 50.0,
-       "club_id": "club-gambit",
-       "club_tier": null,
-       "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
-      },
-      {
-       "player_id": "cosmictech",
-       "placement": 12,
-       "points": 50.0,
-       "club_id": null,
-       "club_tier": null,
-       "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
-      },
-      {
-       "player_id": "xtreme-leo",
-       "placement": 13,
-       "points": 50.0,
-       "club_id": null,
-       "club_tier": null,
-       "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
-      },
-      {
-       "player_id": "kinggambit",
-       "placement": 14,
-       "points": 50.0,
-       "club_id": "club-gambit",
-       "club_tier": null,
-       "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
-      },
-      {
-       "player_id": "overstrike",
-       "placement": 15,
-       "points": 50.0,
-       "club_id": null,
-       "club_tier": null,
-       "club_base_points": 1.0,
-       "club_multiplier": 2.0,
-       "club_points": 2.0
-      }
-     ],
-     "matches": [
-      {
-       "round": 1,
-       "player1_id": "leaplid",
-       "player2_id": "thecreaturr",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "leaplid",
-       "counted": true,
-       "player1_change": 20.0,
-       "player2_change": -20.0
-      },
-      {
-       "round": 1,
-       "player1_id": "mediaxero",
-       "player2_id": "nitrox0207",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "nitrox0207",
-       "counted": true,
-       "player1_change": -20.0,
-       "player2_change": 20.0
-      },
-      {
-       "round": 1,
-       "player1_id": "xtreme-leo",
-       "player2_id": "glehgleen",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "glehgleen",
-       "counted": true,
-       "player1_change": -10.0,
-       "player2_change": 10.0
-      },
-      {
-       "round": 1,
-       "player1_id": "drbeyblade",
-       "player2_id": "whoknows17",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "drbeyblade",
-       "counted": true,
-       "player1_change": 10.0,
-       "player2_change": -10.0
-      },
-      {
-       "round": 1,
-       "player1_id": "gaaraofbenton10",
-       "player2_id": "beybreakr",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "beybreakr",
-       "counted": true,
-       "player1_change": -20.0,
-       "player2_change": 20.0
-      },
-      {
-       "round": 1,
-       "player1_id": "kirinxoxo",
-       "player2_id": "kinggambit",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "kirinxoxo",
-       "counted": true,
-       "player1_change": 20.0,
-       "player2_change": -20.0
-      },
-      {
-       "round": 1,
-       "player1_id": "sand-pie",
-       "player2_id": "overstrike",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "sand-pie",
-       "counted": true,
-       "player1_change": 10.0,
-       "player2_change": -10.0
-      },
-      {
-       "round": 2,
-       "player1_id": "kirinxoxo",
-       "player2_id": "beybreakr",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "beybreakr",
-       "counted": true,
-       "player1_change": -10.0,
-       "player2_change": 10.0
-      },
-      {
-       "round": 2,
-       "player1_id": "leaplid",
-       "player2_id": "glehgleen",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "glehgleen",
-       "counted": true,
-       "player1_change": -10.58,
-       "player2_change": 10.58
-      },
-      {
-       "round": 2,
-       "player1_id": "gaaraofbenton10",
-       "player2_id": "kinggambit",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "gaaraofbenton10",
-       "counted": true,
-       "player1_change": 10.0,
-       "player2_change": -10.0
-      },
-      {
-       "round": 2,
-       "player1_id": "drbeyblade",
-       "player2_id": "nitrox0207",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "nitrox0207",
-       "counted": true,
-       "player1_change": -9.42,
-       "player2_change": 9.42
-      },
-      {
-       "round": 2,
-       "player1_id": "xtreme-leo",
-       "player2_id": "thecreaturr",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "thecreaturr",
-       "counted": true,
-       "player1_change": -10.58,
-       "player2_change": 10.58
-      },
-      {
-       "round": 2,
-       "player1_id": "mediaxero",
-       "player2_id": "whoknows17",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "whoknows17",
-       "counted": true,
-       "player1_change": -19.42,
-       "player2_change": 19.42
-      },
-      {
-       "round": 2,
-       "player1_id": "sand-pie",
-       "player2_id": "cosmictech",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "sand-pie",
-       "counted": true,
-       "player1_change": 9.42,
-       "player2_change": -9.42
-      },
-      {
-       "round": 3,
-       "player1_id": "whoknows17",
-       "player2_id": "leaplid",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "leaplid",
-       "counted": true,
-       "player1_change": -20.0,
-       "player2_change": 20.0
-      },
-      {
-       "round": 3,
-       "player1_id": "gaaraofbenton10",
-       "player2_id": "overstrike",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "overstrike",
-       "counted": true,
-       "player1_change": -20.0,
-       "player2_change": 20.0
-      },
-      {
-       "round": 3,
-       "player1_id": "thecreaturr",
-       "player2_id": "drbeyblade",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "drbeyblade",
-       "counted": true,
-       "player1_change": -19.42,
-       "player2_change": 19.42
-      },
-      {
-       "round": 3,
-       "player1_id": "kirinxoxo",
-       "player2_id": "cosmictech",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "kirinxoxo",
-       "counted": true,
-       "player1_change": 8.88,
-       "player2_change": -8.88
-      },
-      {
-       "round": 3,
-       "player1_id": "xtreme-leo",
-       "player2_id": "mediaxero",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "mediaxero",
-       "counted": true,
-       "player1_change": -21.08,
-       "player2_change": 21.08
-      },
-      {
-       "round": 3,
-       "player1_id": "beybreakr",
-       "player2_id": "nitrox0207",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "beybreakr",
-       "counted": true,
-       "player1_change": 9.97,
-       "player2_change": -9.97
-      },
-      {
-       "round": 3,
-       "player1_id": "sand-pie",
-       "player2_id": "glehgleen",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "glehgleen",
-       "counted": true,
-       "player1_change": -9.93,
-       "player2_change": 9.93
-      },
-      {
-       "round": 4,
-       "player1_id": "leaplid",
-       "player2_id": "nitrox0207",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "nitrox0207",
-       "counted": true,
-       "player1_change": -20.57,
-       "player2_change": 20.57
-      },
-      {
-       "round": 4,
-       "player1_id": "kirinxoxo",
-       "player2_id": "overstrike",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "overstrike",
-       "counted": true,
-       "player1_change": -20.51,
-       "player2_change": 20.51
-      },
-      {
-       "round": 4,
-       "player1_id": "whoknows17",
-       "player2_id": "cosmictech",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "cosmictech",
-       "counted": true,
-       "player1_change": -10.45,
-       "player2_change": 10.45
-      },
-      {
-       "round": 4,
-       "player1_id": "beybreakr",
-       "player2_id": "glehgleen",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "glehgleen",
-       "counted": true,
-       "player1_change": -20.54,
-       "player2_change": 20.54
-      },
-      {
-       "round": 4,
-       "player1_id": "gaaraofbenton10",
-       "player2_id": "mediaxero",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "gaaraofbenton10",
-       "counted": true,
-       "player1_change": 20.67,
-       "player2_change": -20.67
-      },
-      {
-       "round": 4,
-       "player1_id": "thecreaturr",
-       "player2_id": "kinggambit",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "thecreaturr",
-       "counted": true,
-       "player1_change": 9.93,
-       "player2_change": -9.93
-      },
-      {
-       "round": 4,
-       "player1_id": "drbeyblade",
-       "player2_id": "sand-pie",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "drbeyblade",
-       "counted": true,
-       "player1_change": 9.4,
-       "player2_change": -9.4
-      },
-      {
-       "round": 5,
-       "player1_id": "leaplid",
-       "player2_id": "xtreme-leo",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "leaplid",
-       "counted": true,
-       "player1_change": 7.11,
-       "player2_change": -7.11
-      },
-      {
-       "round": 5,
-       "player1_id": "beybreakr",
-       "player2_id": "drbeyblade",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "beybreakr",
-       "counted": true,
-       "player1_change": 10.57,
-       "player2_change": -10.57
-      },
-      {
-       "round": 5,
-       "player1_id": "nitrox0207",
-       "player2_id": "cosmictech",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "nitrox0207",
-       "counted": true,
-       "player1_change": 17.26,
-       "player2_change": -17.26
-      },
-      {
-       "round": 5,
-       "player1_id": "thecreaturr",
-       "player2_id": "kirinxoxo",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "kirinxoxo",
-       "counted": true,
-       "player1_change": -9.01,
-       "player2_change": 9.01
-      },
-      {
-       "round": 5,
-       "player1_id": "glehgleen",
-       "player2_id": "overstrike",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "glehgleen",
-       "counted": true,
-       "player1_change": 18.82,
-       "player2_change": -18.82
-      },
-      {
-       "round": 5,
-       "player1_id": "mediaxero",
-       "player2_id": "kinggambit",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "mediaxero",
-       "counted": true,
-       "player1_change": 19.95,
-       "player2_change": -19.95
-      },
-      {
-       "round": 5,
-       "player1_id": "gaaraofbenton10",
-       "player2_id": "sand-pie",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "gaaraofbenton10",
-       "counted": true,
-       "player1_change": 10.54,
-       "player2_change": -10.54
-      },
-      {
-       "round": 1,
-       "player1_id": "drbeyblade",
-       "player2_id": "leaplid",
-       "player1_games": 1,
-       "player2_games": 2,
-       "winner_id": "leaplid",
-       "counted": true,
-       "player1_change": -10.16,
-       "player2_change": 10.16
-      },
-      {
-       "round": 1,
-       "player1_id": "glehgleen",
-       "player2_id": "gaaraofbenton10",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "gaaraofbenton10",
-       "counted": true,
-       "player1_change": -23.9,
-       "player2_change": 23.9
-      },
-      {
-       "round": 1,
-       "player1_id": "beybreakr",
-       "player2_id": "thecreaturr",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "beybreakr",
-       "counted": true,
-       "player1_change": 16.7,
-       "player2_change": -16.7
-      },
-      {
-       "round": 1,
-       "player1_id": "nitrox0207",
-       "player2_id": "kirinxoxo",
-       "player1_games": 2,
-       "player2_games": 0,
-       "winner_id": "nitrox0207",
-       "counted": true,
-       "player1_change": 17.15,
-       "player2_change": -17.15
-      },
-      {
-       "round": 2,
-       "player1_id": "gaaraofbenton10",
-       "player2_id": "leaplid",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "gaaraofbenton10",
-       "counted": true,
-       "player1_change": 10.06,
-       "player2_change": -10.06
-      },
-      {
-       "round": 2,
-       "player1_id": "beybreakr",
-       "player2_id": "nitrox0207",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "nitrox0207",
-       "counted": true,
-       "player1_change": -18.41,
-       "player2_change": 18.41
-      },
-      {
-       "round": 0,
-       "player1_id": "leaplid",
-       "player2_id": "beybreakr",
-       "player1_games": 2,
-       "player2_games": 1,
-       "winner_id": "leaplid",
-       "counted": true,
-       "player1_change": 10.7,
-       "player2_change": -10.7
-      },
-      {
-       "round": 3,
-       "player1_id": "gaaraofbenton10",
-       "player2_id": "nitrox0207",
-       "player1_games": 0,
-       "player2_games": 2,
-       "winner_id": "nitrox0207",
-       "counted": true,
-       "player1_change": -16.71,
-       "player2_change": 16.71
-      }
-     ]
-    }
-   ],
-   "club_standings": [
-    {
-     "rank": 1,
-     "tier": 1,
-     "club_id": "club-trinity",
-     "points": 18.0,
-     "firsts": 1,
-     "seconds": 0,
-     "thirds": 0,
-     "fourths": 1,
-     "fifths": 0,
-     "top8": 2,
-     "tiebreak": null,
-     "members": [
-      {
-       "player_id": "nitrox0207",
-       "points": 12.0
-      },
-      {
-       "player_id": "beybreakr",
-       "points": 6.0
-      }
-     ]
-    },
-    {
-     "rank": 2,
-     "tier": 1,
-     "club_id": "club-secret",
-     "points": 14.0,
-     "firsts": 0,
-     "seconds": 1,
-     "thirds": 0,
-     "fourths": 0,
-     "fifths": 1,
-     "top8": 2,
-     "tiebreak": null,
-     "members": [
-      {
-       "player_id": "gaaraofbenton10",
-       "points": 10.0
-      },
-      {
-       "player_id": "kirinxoxo",
-       "points": 4.0
-      }
-     ]
-    },
-    {
-     "rank": 3,
-     "tier": 1,
-     "club_id": "club-medua",
-     "points": 10.0,
-     "firsts": 0,
-     "seconds": 0,
-     "thirds": 0,
-     "fourths": 0,
-     "fifths": 2,
-     "top8": 2,
-     "tiebreak": null,
-     "members": [
-      {
-       "player_id": "drbeyblade",
-       "points": 4.0
-      },
-      {
-       "player_id": "glehgleen",
-       "points": 4.0
-      },
-      {
-       "player_id": "mediaxero",
-       "points": 2.0
-      }
-     ]
-    },
-    {
-     "rank": 4,
-     "tier": 1,
-     "club_id": "club-lupo",
-     "points": 8.0,
-     "firsts": 0,
-     "seconds": 0,
-     "thirds": 1,
-     "fourths": 0,
-     "fifths": 0,
-     "top8": 1,
-     "tiebreak": "3rd finishes",
-     "members": [
-      {
-       "player_id": "leaplid",
-       "points": 8.0
-      }
-     ]
-    },
-    {
-     "rank": 5,
-     "tier": 2,
-     "club_id": "club-gambit",
-     "points": 8.0,
-     "firsts": 0,
-     "seconds": 0,
-     "thirds": 0,
-     "fourths": 0,
-     "fifths": 1,
-     "top8": 1,
-     "tiebreak": "3rd finishes",
-     "members": [
-      {
-       "player_id": "thecreaturr",
-       "points": 4.0
-      },
-      {
-       "player_id": "kinggambit",
-       "points": 2.0
-      },
-      {
-       "player_id": "whoknows17",
-       "points": 2.0
-      }
-     ]
-    }
-   ],
-   "club_free_agents": [
-    {
-     "player_id": "cosmictech",
-     "points": 2.0
-    },
-    {
-     "player_id": "overstrike",
-     "points": 2.0
-    },
-    {
-     "player_id": "sand-pie",
-     "points": 2.0
-    },
-    {
-     "player_id": "xtreme-leo",
-     "points": 2.0
-    }
-   ]
+   "id": "Arkansas2027Season",
+   "name": "Arkansas 2027 Season",
+   "start_date": "2027-01-01",
+   "end_date": "2027-12-31",
+   "standings": [],
+   "events": [],
+   "club_standings": [],
+   "club_free_agents": []
   }
  ]
 }
