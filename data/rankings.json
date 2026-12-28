@@ -1,7 +1,7 @@
 {
  "schema": "arkansas-beyblade-ranking",
  "schema_version": 1,
- "generated_at": "2026-12-28T21:23:55Z",
+ "generated_at": "2026-12-28T22:07:12Z",
  "generator": "ArkansasBeyRank Windows 1.14.0",
  "league": {
   "name": "Arkansas State Beyblade Ranking"
@@ -130,6 +130,11 @@
   "RVBA"
  ],
  "clubs": [
+  {
+   "id": "club-chill",
+   "name": "Chill",
+   "color": null
+  },
   {
    "id": "club-draconic",
    "name": "Draconic",
@@ -335,6 +340,19 @@
    ]
   },
   {
+   "id": "comsictech",
+   "name": "ComsicTech",
+   "aliases": [],
+   "club_id": "club-chill",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-chill",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
    "id": "drbeyblade",
    "name": "DrBeyblade",
    "aliases": [],
@@ -437,6 +455,45 @@
      "from": "2026-12-28"
     }
    ]
+  },
+  {
+   "id": "sand-pie",
+   "name": "Sand_pie",
+   "aliases": [],
+   "club_id": "club-chill",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-chill",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "theoriginalzanzi",
+   "name": "TheOriginalZanzi",
+   "aliases": [],
+   "club_id": "club-chill",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-chill",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "xtreme-leo",
+   "name": "Xtreme Leo",
+   "aliases": [],
+   "club_id": "club-chill",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-chill",
+     "from": "2026-12-28"
+    }
+   ]
   }
  ],
  "seasons": [
@@ -448,6 +505,37 @@
    "standings": [],
    "events": [],
    "club_standings": [
+    {
+     "rank": 1,
+     "tier": 1,
+     "club_id": "club-chill",
+     "points": 0.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 0,
+     "tiebreak": "fully tied",
+     "members": [
+      {
+       "player_id": "comsictech",
+       "points": 0.0
+      },
+      {
+       "player_id": "sand-pie",
+       "points": 0.0
+      },
+      {
+       "player_id": "theoriginalzanzi",
+       "points": 0.0
+      },
+      {
+       "player_id": "xtreme-leo",
+       "points": 0.0
+      }
+     ]
+    },
     {
      "rank": 1,
      "tier": 1,
