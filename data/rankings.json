@@ -1,7 +1,7 @@
 {
  "schema": "arkansas-beyblade-ranking",
  "schema_version": 1,
- "generated_at": "2026-12-28T21:22:52Z",
+ "generated_at": "2026-12-28T21:23:55Z",
  "generator": "ArkansasBeyRank Windows 1.14.0",
  "league": {
   "name": "Arkansas State Beyblade Ranking"
@@ -387,6 +387,19 @@
    ]
   },
   {
+   "id": "kirinxoxo",
+   "name": "Kirinxoxo",
+   "aliases": [],
+   "club_id": "club-quasar",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-quasar",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
    "id": "leaplid",
    "name": "Leaplid",
    "aliases": [],
@@ -481,6 +494,10 @@
       },
       {
        "player_id": "gaaraofbenton10",
+       "points": 0.0
+      },
+      {
+       "player_id": "kirinxoxo",
        "points": 0.0
       },
       {
