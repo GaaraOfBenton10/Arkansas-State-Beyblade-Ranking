@@ -1,8 +1,8 @@
 {
  "schema": "arkansas-beyblade-ranking",
  "schema_version": 1,
- "generated_at": "2026-12-27T07:32:40Z",
- "generator": "ArkansasBeyRank Windows 1.13.0",
+ "generated_at": "2026-12-28T21:22:52Z",
+ "generator": "ArkansasBeyRank Windows 1.14.0",
  "league": {
   "name": "Arkansas State Beyblade Ranking"
  },
@@ -129,7 +129,23 @@
   "NWAX",
   "RVBA"
  ],
- "clubs": [],
+ "clubs": [
+  {
+   "id": "club-draconic",
+   "name": "Draconic",
+   "color": null
+  },
+  {
+   "id": "club-quasar",
+   "name": "Quasar",
+   "color": null
+  },
+  {
+   "id": "club-trinity",
+   "name": "Trinity",
+   "color": null
+  }
+ ],
  "club_config": {
   "participation": 1.0,
   "placement_bonus": {
@@ -291,7 +307,125 @@
    }
   ]
  },
- "players": [],
+ "players": [
+  {
+   "id": "barbatos",
+   "name": "Barbatos",
+   "aliases": [],
+   "club_id": "club-quasar",
+   "club_since": "2026-12-27",
+   "club_history": [
+    {
+     "club_id": "club-quasar",
+     "from": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "beybreakr",
+   "name": "BeyBreakr",
+   "aliases": [],
+   "club_id": "club-trinity",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-trinity",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "drbeyblade",
+   "name": "DrBeyblade",
+   "aliases": [],
+   "club_id": "club-draconic",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-draconic",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "gaaraofbenton10",
+   "name": "GaaraOfBenton10",
+   "aliases": [],
+   "club_id": "club-quasar",
+   "club_since": "2026-12-27",
+   "club_history": [
+    {
+     "club_id": "club-quasar",
+     "from": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "glehgleen",
+   "name": "glehgleen",
+   "aliases": [],
+   "club_id": "club-draconic",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-draconic",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "jaykev",
+   "name": "JayKev",
+   "aliases": [],
+   "club_id": "club-trinity",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-trinity",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "leaplid",
+   "name": "Leaplid",
+   "aliases": [],
+   "club_id": "club-quasar",
+   "club_since": "2026-12-27",
+   "club_history": [
+    {
+     "club_id": "club-quasar",
+     "from": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "mediaxero",
+   "name": "MediaXero",
+   "aliases": [],
+   "club_id": "club-draconic",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-draconic",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "nitrox0207",
+   "name": "Nitrox0207",
+   "aliases": [],
+   "club_id": "club-trinity",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-trinity",
+     "from": "2026-12-28"
+    }
+   ]
+  }
+ ],
  "seasons": [
   {
    "id": "Arkansas2027Season",
@@ -300,7 +434,89 @@
    "end_date": "2027-12-31",
    "standings": [],
    "events": [],
-   "club_standings": [],
+   "club_standings": [
+    {
+     "rank": 1,
+     "tier": 1,
+     "club_id": "club-draconic",
+     "points": 0.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 0,
+     "tiebreak": "fully tied",
+     "members": [
+      {
+       "player_id": "drbeyblade",
+       "points": 0.0
+      },
+      {
+       "player_id": "glehgleen",
+       "points": 0.0
+      },
+      {
+       "player_id": "mediaxero",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "rank": 1,
+     "tier": 1,
+     "club_id": "club-quasar",
+     "points": 0.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 0,
+     "tiebreak": "fully tied",
+     "members": [
+      {
+       "player_id": "barbatos",
+       "points": 0.0
+      },
+      {
+       "player_id": "gaaraofbenton10",
+       "points": 0.0
+      },
+      {
+       "player_id": "leaplid",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "rank": 1,
+     "tier": 1,
+     "club_id": "club-trinity",
+     "points": 0.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 0,
+     "tiebreak": "fully tied",
+     "members": [
+      {
+       "player_id": "beybreakr",
+       "points": 0.0
+      },
+      {
+       "player_id": "jaykev",
+       "points": 0.0
+      },
+      {
+       "player_id": "nitrox0207",
+       "points": 0.0
+      }
+     ]
+    }
+   ],
    "club_free_agents": []
   }
  ]
