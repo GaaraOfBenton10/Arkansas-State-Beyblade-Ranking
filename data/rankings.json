@@ -1,7 +1,7 @@
 {
  "schema": "arkansas-beyblade-ranking",
  "schema_version": 1,
- "generated_at": "2026-12-28T22:07:12Z",
+ "generated_at": "2026-12-29T05:44:50Z",
  "generator": "ArkansasBeyRank Windows 1.14.0",
  "league": {
   "name": "Arkansas State Beyblade Ranking"
@@ -353,6 +353,19 @@
    ]
   },
   {
+   "id": "cranberrypunch",
+   "name": "Cranberrypunch",
+   "aliases": [],
+   "club_id": "club-trinity",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-trinity",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
    "id": "drbeyblade",
    "name": "DrBeyblade",
    "aliases": [],
@@ -609,6 +622,10 @@
      "members": [
       {
        "player_id": "beybreakr",
+       "points": 0.0
+      },
+      {
+       "player_id": "cranberrypunch",
        "points": 0.0
       },
       {
