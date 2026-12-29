@@ -1,7 +1,7 @@
 {
  "schema": "arkansas-beyblade-ranking",
  "schema_version": 1,
- "generated_at": "2026-12-29T05:44:50Z",
+ "generated_at": "2026-12-29T05:50:08Z",
  "generator": "ArkansasBeyRank Windows 1.14.0",
  "league": {
   "name": "Arkansas State Beyblade Ranking"
@@ -138,6 +138,16 @@
   {
    "id": "club-draconic",
    "name": "Draconic",
+   "color": null
+  },
+  {
+   "id": "club-ember-requiem",
+   "name": "Ember Requiem",
+   "color": null
+  },
+  {
+   "id": "club-grave-shakers",
+   "name": "Grave Shakers",
    "color": null
   },
   {
@@ -314,6 +324,19 @@
  },
  "players": [
   {
+   "id": "123runts4",
+   "name": "123runts4",
+   "aliases": [],
+   "club_id": "club-grave-shakers",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-grave-shakers",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
    "id": "barbatos",
    "name": "Barbatos",
    "aliases": [],
@@ -418,6 +441,19 @@
    ]
   },
   {
+   "id": "kendallwolf",
+   "name": "KendallWolf",
+   "aliases": [],
+   "club_id": "club-ember-requiem",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-ember-requiem",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
    "id": "kirinxoxo",
    "name": "Kirinxoxo",
    "aliases": [],
@@ -457,6 +493,19 @@
    ]
   },
   {
+   "id": "mint-leaves",
+   "name": "Mint Leaves",
+   "aliases": [],
+   "club_id": "club-ember-requiem",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-ember-requiem",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
    "id": "nitrox0207",
    "name": "Nitrox0207",
    "aliases": [],
@@ -465,6 +514,32 @@
    "club_history": [
     {
      "club_id": "club-trinity",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "protogon",
+   "name": "Protogon",
+   "aliases": [],
+   "club_id": "club-grave-shakers",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-grave-shakers",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "reddawn-blader",
+   "name": "Reddawn_blader",
+   "aliases": [],
+   "club_id": "club-ember-requiem",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-ember-requiem",
      "from": "2026-12-28"
     }
    ]
@@ -491,6 +566,19 @@
    "club_history": [
     {
      "club_id": "club-chill",
+     "from": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "wanna-be-shinigami",
+   "name": "Wanna_be_Shinigami",
+   "aliases": [],
+   "club_id": "club-grave-shakers",
+   "club_since": "2026-12-28",
+   "club_history": [
+    {
+     "club_id": "club-grave-shakers",
      "from": "2026-12-28"
     }
    ]
@@ -572,6 +660,60 @@
       },
       {
        "player_id": "mediaxero",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "rank": 1,
+     "tier": 1,
+     "club_id": "club-ember-requiem",
+     "points": 0.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 0,
+     "tiebreak": "fully tied",
+     "members": [
+      {
+       "player_id": "kendallwolf",
+       "points": 0.0
+      },
+      {
+       "player_id": "mint-leaves",
+       "points": 0.0
+      },
+      {
+       "player_id": "reddawn-blader",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "rank": 1,
+     "tier": 1,
+     "club_id": "club-grave-shakers",
+     "points": 0.0,
+     "firsts": 0,
+     "seconds": 0,
+     "thirds": 0,
+     "fourths": 0,
+     "fifths": 0,
+     "top8": 0,
+     "tiebreak": "fully tied",
+     "members": [
+      {
+       "player_id": "123runts4",
+       "points": 0.0
+      },
+      {
+       "player_id": "protogon",
+       "points": 0.0
+      },
+      {
+       "player_id": "wanna-be-shinigami",
        "points": 0.0
       }
      ]
